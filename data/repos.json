@@ -392,6 +392,27 @@
     "track": "ai",
     "url": "https://github.com/2noise/ChatTTS"
   },
+  "3441293738/creatorhub": {
+    "category": "marketing",
+    "created_at": "2026-07-03",
+    "description": "多平台内容监控·采集·搬运 一个 Web 面板管起抖音 / 小红书 / 快手 / 视频号 / TikTok / 哔哩哔哩 / Instagram / 海外小红书(rednote) / X(Twitter) / Facebook / YouTube",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 4276,
+    "summary": "本地运行的多平台内容工作台：一个面板管理抖音、小红书、快手、视频号、TikTok、B 站、YouTube 等账号，做监控、采集、下载和跨平台发布。",
+    "summary_en": "A locally run multi-platform content console for Douyin, Xiaohongshu, Kuaishou, Shipinhao, TikTok, Bilibili, YouTube and more: monitoring, scraping, downloading and cross-posting.",
+    "summary_v": 2,
+    "tags": [
+      "content-monitoring",
+      "douyin",
+      "xiaohongshu",
+      "tiktok",
+      "crawler"
+    ],
+    "track": "ai",
+    "url": "https://github.com/3441293738/creatorhub"
+  },
   "53AI/53AIHub": {
     "category": "rag",
     "created_at": "2025-04-24",
@@ -959,6 +980,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill"
+  },
+  "Affitor/affiliate-skills": {
+    "category": "marketing",
+    "created_at": "2026-03-15",
+    "description": "50 AI agent skills for affiliate marketing. Research trending content, write data-backed posts, generate infographics, build landing pages, deploy — full flywheel with social intelligence. Works with Claude Code, Pi, ChatGPT, Gemini, Cursor, Windsurf, any AI.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 820,
+    "summary": "50 多个联盟营销 skill：选联盟计划、找热门内容、写带数据的帖子、做信息图和落地页、部署和追踪，适配 Claude Code、ChatGPT 等。",
+    "summary_en": "50+ affiliate-marketing skills: research programs, scout trending content, write data-backed posts, make infographics and landing pages, deploy and track, for Claude Code, ChatGPT and more.",
+    "summary_v": 2,
+    "tags": [
+      "affiliate-marketing",
+      "agent-skills",
+      "content-marketing",
+      "seo",
+      "claude-code"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Affitor/affiliate-skills"
   },
   "AgentDeskAI/browser-tools-mcp": {
     "category": "mcp",
@@ -1785,6 +1827,27 @@
     "track": "skills",
     "url": "https://github.com/ArabelaTso/Skills-4-SE"
   },
+  "ArcReel/ArcReel": {
+    "category": "media",
+    "created_at": "2026-02-07",
+    "description": "AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 6830,
+    "summary": "可自部署的 AI 视频工作台：把小说、剧本或商品素材转成角色、场景、分镜和短视频，可导出剪映草稿，支持多供应商和费用追踪。",
+    "summary_en": "A self-hosted AI video workspace that turns novels, scripts or product assets into characters, scenes, storyboards and short videos, exporting CapCut drafts, with multi-provider and cost tracking.",
+    "summary_v": 2,
+    "tags": [
+      "novel-to-video",
+      "storyboard",
+      "short-drama",
+      "capcut",
+      "self-hosted"
+    ],
+    "track": "ai",
+    "url": "https://github.com/ArcReel/ArcReel"
+  },
   "ArcadeAI/arcade-mcp": {
     "category": "mcp",
     "created_at": "2024-04-26",
@@ -1981,6 +2044,27 @@
     ],
     "track": "ai",
     "url": "https://github.com/Atmosphere/atmosphere"
+  },
+  "Auriti-Labs/geo-optimizer-skill": {
+    "category": "marketing",
+    "created_at": "2026-02-18",
+    "description": "Open-source GEO engine by Auriti Labs, behind GeoReady (geoready.dev): audits how ready a site is for AI answer engines (crawler access, structured data, content, discovery) and samples citations. CLI, Python, MCP.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 1408,
+    "summary": "开源 GEO/AEO 工具：给网站打 0–100 分，检查对 ChatGPT、Perplexity 等 AI 搜索的友好度（爬虫权限、结构化数据、内容），并抽样引用情况。",
+    "summary_en": "An open-source GEO/AEO engine that scores a website 0–100 on readiness for AI answer engines like ChatGPT and Perplexity (crawler access, structured data, content) and samples citations.",
+    "summary_v": 2,
+    "tags": [
+      "generative-engine-optimization",
+      "answer-engine-optimization",
+      "llms-txt",
+      "schema-markup",
+      "seo"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Auriti-Labs/geo-optimizer-skill"
   },
   "Austin1serb/Anthropic-Leaked-Source-Code": {
     "category": "other",
@@ -2895,6 +2979,27 @@
     "track": "ai",
     "url": "https://github.com/ClickHouse/ClickHouse"
   },
+  "Clipcat-ai/clipcat-skill": {
+    "category": "media",
+    "created_at": "2026-03-17",
+    "description": "AI TikTok Video Generator for Shop Sellers - find viral inspiration, replicate winning videos and publish to TikTok. | Codex, ChatGPT, Claude Code, OpenClaw",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 603,
+    "summary": "给 TikTok Shop 卖家用的 agent skill：找爆款带货视频、复刻同款并发布到 TikTok，支持 Codex、Claude Code、OpenClaw。",
+    "summary_en": "An agent skill for TikTok Shop sellers to find winning shoppable videos, replicate them and publish to TikTok; works with Codex, Claude Code and OpenClaw.",
+    "summary_v": 2,
+    "tags": [
+      "tiktok-shop-video",
+      "viral-video-replication",
+      "ai-video-generation",
+      "claude-code",
+      "codex"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Clipcat-ai/clipcat-skill"
+  },
   "CloakHQ/CloakBrowser": {
     "category": "productivity",
     "created_at": "2026-02-22",
@@ -3500,6 +3605,27 @@
     ],
     "track": "ai",
     "url": "https://github.com/CursorTouch/Windows-MCP"
+  },
+  "CzzzzzzJ/mdldm-maitian": {
+    "category": "marketing",
+    "created_at": "2026-11-14",
+    "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 2417,
+    "summary": "麦田：自媒体多平台发布中控，一期视频一次填好 B站、抖音、小红书、视频号、YouTube、X 等平台，定时发布、自动回收数据，飞书通知加数据大屏。",
+    "summary_en": "Maitian, an agent-driven multi-platform publishing hub for creators: schedule one video across Bilibili, Douyin, Xiaohongshu, Channels, YouTube and X, then auto-collect stats with Feishu alerts and a dashboard.",
+    "summary_v": 2,
+    "tags": [
+      "social-media",
+      "creator-tools",
+      "chrome-extension",
+      "feishu",
+      "dashboard"
+    ],
+    "track": "ai",
+    "url": "https://github.com/CzzzzzzJ/mdldm-maitian"
   },
   "D4Vinci/Scrapling": {
     "category": "crawl",
@@ -6232,6 +6358,27 @@
     "track": "skills",
     "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models"
   },
+  "Hao0321/claude-skill-social-post": {
+    "category": "marketing",
+    "created_at": "2026-04-21",
+    "description": "A Claude Code skill by Hao (駱君昊) that learns your Facebook voice and auto-posts to FB / IG / Threads / X with a 14-day content calendar. Mega-viral validated: 80K reach / 448 likes / 500 comments on first post. Includes Day 2 flop postmortem.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 907,
+    "summary": "Codex/Claude Code 的社群发帖 skill：学习你的语气、排 14 天内容日历、写各平台贴文，确认后通过已登录 Chrome 发到 FB、IG、Threads、X 并管理留言。",
+    "summary_en": "A Codex/Claude Code social posting skill that learns your voice, plans a 14-day content calendar, writes platform posts and publishes to FB, IG, Threads and X via logged-in Chrome after approval.",
+    "summary_v": 2,
+    "tags": [
+      "social-media",
+      "claude-skill",
+      "content-calendar",
+      "threads",
+      "facebook-automation"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Hao0321/claude-skill-social-post"
+  },
   "Haojae/scipilot-figure-skill": {
     "category": "coding",
     "created_at": "2026-05-18",
@@ -6363,6 +6510,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/HelpCode-ai/anythingmcp"
+  },
+  "HisMax/RedInk": {
+    "category": "marketing",
+    "created_at": "2025-11-25",
+    "description": "Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, \"One Sentence, One Image: Generate Xiaohongshu Text and Images.\"",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 5751,
+    "summary": "红墨：基于 Nano Banana Pro 的小红书图文生成器，一句话生成整套小红书文案和配图，可 Docker 部署。",
+    "summary_en": "RedInk, a Xiaohongshu image-and-text generator built on Nano Banana Pro: one sentence produces a full post with copy and images; Docker deployable.",
+    "summary_v": 2,
+    "tags": [
+      "xiaohongshu",
+      "nano-banana-pro",
+      "text-to-image",
+      "content-generator",
+      "social-media"
+    ],
+    "track": "ai",
+    "url": "https://github.com/HisMax/RedInk"
   },
   "Hisn00w/ASu-skills": {
     "category": "learn",
@@ -7994,6 +8162,48 @@
     "track": "skills",
     "url": "https://github.com/KaguraNanaga/document-format-skills"
   },
+  "Kai-Jungsthoefel/SOMA": {
+    "category": "design",
+    "created_at": "2026-10-10",
+    "description": "Desktop app for designing parametric 3D models in CadQuery together with the coding agent of your choice",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 581,
+    "summary": "和任意编码 agent（Claude Code、Codex 等）一起用 CadQuery 设计参数化 3D 模型的桌面应用，可导出 STEP 并做简单有限元分析。",
+    "summary_en": "A desktop app for designing parametric 3D models in CadQuery with the coding agent of your choice, with STEP export and FEM.",
+    "summary_v": 2,
+    "tags": [
+      "cadquery",
+      "text-to-cad",
+      "parametric-design",
+      "claude-code",
+      "electron"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Kai-Jungsthoefel/SOMA"
+  },
+  "Kappaemme-git/codex-first-customer-finder-skill": {
+    "category": "skills",
+    "created_at": "2026-07-12",
+    "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 1388,
+    "summary": "Codex skill：给出产品网址或描述，它从近期公开信号里找出有需求依据的潜在第一批客户，核实公开联系方式并出报告。",
+    "summary_en": "A Codex skill that finds evidence-backed potential first customers from recent public signals for your product, verifies public contact routes and writes a report.",
+    "summary_v": 2,
+    "tags": [
+      "customer-discovery",
+      "codex-skill",
+      "prospecting",
+      "early-adopters",
+      "startup"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Kappaemme-git/codex-first-customer-finder-skill"
+  },
   "Kentucky-ai/opentakeoff": {
     "category": "productivity",
     "created_at": "2026-06-17",
@@ -8215,6 +8425,27 @@
     ],
     "track": "ai",
     "url": "https://github.com/KimYx0207/AI-Coding-Guide-Zh"
+  },
+  "KitionAI/kition": {
+    "category": "design",
+    "created_at": "2026-07-25",
+    "description": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 722,
+    "summary": "桌面工作区套件：16 种专业编辑器（文档、表格、PPT、3D/CAD、图片、白板等）放在一起，你和 AI agent 可以同时编辑同一文件。",
+    "summary_en": "A desktop workspace bundling 16 professional editors (docs, sheets, slides, 3D/CAD, photo, whiteboard and more) that you and your AI agent edit together.",
+    "summary_v": 2,
+    "tags": [
+      "desktop-workspace",
+      "cad",
+      "pptx",
+      "whiteboard",
+      "rust"
+    ],
+    "track": "ai",
+    "url": "https://github.com/KitionAI/kition"
   },
   "Klavis-AI/klavis": {
     "category": "other",
@@ -10489,6 +10720,27 @@
     "track": "skills",
     "url": "https://github.com/NandhaKishorM/laya"
   },
+  "NanmiCoder/MediaCrawler": {
+    "category": "marketing",
+    "created_at": "2023-06-09",
+    "description": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 71935,
+    "summary": "自媒体平台爬虫：采集小红书、抖音、快手、B 站、微博、贴吧、知乎的帖子和评论，适合做内容分析和选题研究。",
+    "summary_en": "A crawler for Chinese social platforms that collects posts and comments from Xiaohongshu, Douyin, Kuaishou, Bilibili, Weibo, Tieba and Zhihu for content research.",
+    "summary_v": 2,
+    "tags": [
+      "xiaohongshu",
+      "douyin",
+      "bilibili",
+      "crawler",
+      "social-media"
+    ],
+    "track": "ai",
+    "url": "https://github.com/NanmiCoder/MediaCrawler"
+  },
   "NanmiCoder/cc-haha": {
     "category": "agent",
     "created_at": "2026-03-31",
@@ -11451,6 +11703,48 @@
     "track": "ai",
     "url": "https://github.com/OpenBMB/VoxCPM"
   },
+  "OpenByteInc/QuantDinger": {
+    "category": "finance",
+    "created_at": "2025-12-28",
+    "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 14069,
+    "summary": "自部署的 AI 量化交易系统：从 AI 研究、Python 策略、因子挖掘、回测到模拟/实盘执行、风控和监控一套全包，支持股票和加密货币。",
+    "summary_en": "A self-hosted agentic trading OS covering AI research, Python strategies, factor discovery, backtesting, paper/live execution, risk controls and monitoring for stocks and crypto.",
+    "summary_v": 2,
+    "tags": [
+      "quantitative-finance",
+      "backtesting",
+      "trading-bot",
+      "self-hosted",
+      "mcp-server"
+    ],
+    "track": "ai",
+    "url": "https://github.com/OpenByteInc/QuantDinger"
+  },
+  "OpenClaudia/openclaudia-skills": {
+    "category": "marketing",
+    "created_at": "2026-02-11",
+    "description": "77 open-source marketing skills for Claude Code, Codex, and other AI coding agents. SEO, content, email, ads, analytics, and growth.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 753,
+    "summary": "77 个开源营销 skill，让 Claude Code、Codex 等编程 agent 当营销部门用：SEO、内容、邮件、广告、数据分析和增长。",
+    "summary_en": "77 open-source marketing skills that turn Claude Code, Codex and other coding agents into a marketing team: SEO, content, email, ads, analytics and growth.",
+    "summary_v": 2,
+    "tags": [
+      "marketing-skills",
+      "seo",
+      "email-marketing",
+      "claude-code",
+      "growth"
+    ],
+    "track": "skills",
+    "url": "https://github.com/OpenClaudia/openclaudia-skills"
+  },
   "OpenCoworkAI/open-codesign": {
     "category": "models",
     "created_at": "2026-04-18",
@@ -11568,6 +11862,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/OpenGVLab/InternVL"
+  },
+  "OpenGeometry-io/OpenGeometry": {
+    "category": "design",
+    "created_at": "2024-08-22",
+    "description": "Geometry CAD Kernel for Humans and AI Agents",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 561,
+    "summary": "给网页和 AI agent 用的开源 CAD 内核：Rust+WebAssembly 实现精确 B-rep 实体、布尔、拉伸扫掠旋转和 STEP 导出，配 Three.js 的 TypeScript SDK。",
+    "summary_en": "An open-source web CAD kernel in Rust and WebAssembly with exact B-rep solids, booleans, extrude/sweep/revolve and STEP export, plus a TypeScript SDK for Three.js.",
+    "summary_v": 2,
+    "tags": [
+      "cad-kernel",
+      "webassembly",
+      "brep",
+      "threejs",
+      "mechanical-engineering"
+    ],
+    "track": "ai",
+    "url": "https://github.com/OpenGeometry-io/OpenGeometry"
   },
   "OpenHands/OpenHands": {
     "category": "coding",
@@ -12138,6 +12453,27 @@
     ],
     "track": "ai",
     "url": "https://github.com/PaddlePaddle/PaddleOCR"
+  },
+  "Pan-Chera/Multi-Agent-CAD": {
+    "category": "design",
+    "created_at": "2026-07-30",
+    "description": "MAC (Multi-Agent CAD): A decoupled multi-agent framework for text-to-CAD generation via constrained test-time compute",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 1091,
+    "summary": "清华团队的多智能体文字转 CAD 框架：把一段设计需求拆成零件分别生成、装配、校验，导出 STEP/URDF 等可编辑工程模型。",
+    "summary_en": "A Tsinghua multi-agent text-to-CAD framework that turns a design brief into editable parts or assemblies, validates them and exports STEP, URDF and other engineering files.",
+    "summary_v": 2,
+    "tags": [
+      "text-to-cad",
+      "multi-agent",
+      "build123d",
+      "step-file",
+      "mechanical-engineering"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Pan-Chera/Multi-Agent-CAD"
   },
   "Panniantong/Agent-Reach": {
     "category": "crawl",
@@ -12826,6 +13162,27 @@
     ],
     "track": "ai",
     "url": "https://github.com/RVC-Boss/GPT-SoVITS"
+  },
+  "RareSense/Nova3D": {
+    "category": "design",
+    "created_at": "2026-05-06",
+    "description": "Design workspace for programmable 3D. Nova builds assets and worlds as editable, versioned programs: parametric, articulated and simulation-ready, compiled to CAD tools, 3D applications and robotics simulators.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 770,
+    "summary": "可编程 3D 设计工作台：用提示词把模型和场景生成成可编辑、带版本的程序，参数化、可动、可仿真，能导出到 CAD、3D 软件和机器人仿真器。",
+    "summary_en": "A programmable 3D design workspace that builds assets and worlds as editable, versioned programs: parametric, articulated and simulation-ready, compiled to CAD tools, 3D apps and robotics simulators.",
+    "summary_v": 2,
+    "tags": [
+      "3d-generation",
+      "procedural-generation",
+      "robotics-simulation",
+      "cad",
+      "nurbs-surfaces"
+    ],
+    "track": "ai",
+    "url": "https://github.com/RareSense/Nova3D"
   },
   "Rath-Team/OpenRath": {
     "category": "agent",
@@ -13716,6 +14073,27 @@
     "track": "skills",
     "url": "https://github.com/Shpigford/chops"
   },
+  "Shpigford/nurb": {
+    "category": "design",
+    "created_at": "2026-07-25",
+    "description": "Agentic CAD for 3D printing",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 659,
+    "summary": "面向 3D 打印的 AI 建模桌面应用：用大白话描述零件，AI 建模并按打印物理校验，实时预览后导出 3MF 直接打印。",
+    "summary_en": "An agentic CAD desktop app for 3D printing: describe a part in plain words, the AI models it, checks it against print physics and exports 3MF.",
+    "summary_v": 2,
+    "tags": [
+      "3d-printing",
+      "cad",
+      "text-to-cad",
+      "3mf",
+      "macos"
+    ],
+    "track": "ai",
+    "url": "https://github.com/Shpigford/nurb"
+  },
   "Shubhamsaboo/awesome-llm-apps": {
     "category": "learn",
     "created_at": "2024-04-29",
@@ -14293,6 +14671,27 @@
     "track": "ai",
     "url": "https://github.com/THU-MAIC/OpenMAIC"
   },
+  "TNT-Likely/PanWatch": {
+    "category": "finance",
+    "created_at": "2026-01-23",
+    "description": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港股/美股的 AI 盯盘、持仓分析、实时提醒与自动报告。",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 2597,
+    "summary": "盯盘侠：自部署的 AI 盯盘工具，覆盖 A 股、港股、美股，做持仓分析、实时提醒和自动报告，基于 TradingAgents。",
+    "summary_en": "PanWatch: self-hosted AI stock monitoring for A-shares, Hong Kong and US markets with portfolio analysis, real-time alerts and automated reports, built on TradingAgents.",
+    "summary_v": 2,
+    "tags": [
+      "stock-analysis",
+      "a-share",
+      "trading-agents",
+      "self-hosted",
+      "akshare"
+    ],
+    "track": "ai",
+    "url": "https://github.com/TNT-Likely/PanWatch"
+  },
   "TabbyML/tabby": {
     "category": "coding",
     "created_at": "2023-03-16",
@@ -14519,6 +14918,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/Team-Commonly/commonly"
+  },
+  "TeamWiseFlow/xiaobei": {
+    "category": "media",
+    "created_at": "2024-04-24",
+    "description": "为OPC/中小微企业量身打造的自媒体获客智能体",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 8763,
+    "summary": "给一人公司和中小微企业用的自媒体获客智能体：视频生成与多平台分发、评论私信互动、公众号与小红书创作、数据复盘和找潜在客户。",
+    "summary_en": "A self-media customer-acquisition agent for one-person companies and SMBs: video creation and multi-platform publishing, comment/DM replies, WeChat and Xiaohongshu content, analytics and lead finding.",
+    "summary_v": 2,
+    "tags": [
+      "self-media",
+      "multi-agent",
+      "digital-employee",
+      "xiaohongshu",
+      "douyin"
+    ],
+    "track": "ai",
+    "url": "https://github.com/TeamWiseFlow/xiaobei"
   },
   "TechNomadCode/AI-Product-Development-Toolkit": {
     "category": "agent",
@@ -15558,6 +15978,26 @@
     "track": "ai",
     "url": "https://github.com/ValueCell-ai/valuecell"
   },
+  "Varnan-Tech/opendirectory": {
+    "category": "marketing",
+    "created_at": "2026-04-13",
+    "description": " AI Agent Skills built for Founders who hate Marketing",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 720,
+    "summary": "给不爱做营销的创始人用的 agent skill 库：覆盖获客、GTM、技术 SEO 等营销任务，可用 npm 安装。",
+    "summary_en": "An agent skill library for founders who hate marketing, covering go-to-market, customer acquisition and technical SEO tasks, installable via npm.",
+    "summary_v": 2,
+    "tags": [
+      "marketing-skills",
+      "gtm",
+      "technical-seo",
+      "skill-pack"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Varnan-Tech/opendirectory"
+  },
   "VectifyAI/PageIndex": {
     "category": "rag",
     "created_at": "2025-04-01",
@@ -16493,6 +16933,25 @@
     ],
     "track": "ai",
     "url": "https://github.com/XiaomiMiMo/MiMo-Code"
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+    "category": "learn",
+    "created_at": "2024-11-12",
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 8314,
+    "summary": "AI 副业赚钱资料合集：收集用 AI 做副业的方法、工具、平台和案例，附入门建议，中英双版。",
+    "summary_en": "A curated collection of AI side-hustle methods, tools, platforms and case studies, with starter advice, in Chinese and English.",
+    "summary_v": 2,
+    "tags": [
+      "awesome",
+      "side-hustle",
+      "make-money"
+    ],
+    "track": "ai",
+    "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
   },
   "YaoApp/yao": {
     "category": "other",
@@ -18073,6 +18532,27 @@
     "track": "skills",
     "url": "https://github.com/agentskills/agentskills"
   },
+  "agiprolabs/claude-trading-skills": {
+    "category": "finance",
+    "created_at": "2026-03-11",
+    "description": "68 trading, DeFi, and quantitative finance Agent Skills. Works with Claude Code, Cursor, Codex, Gemini CLI, and 30+ other tools.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 608,
+    "summary": "68 个交易、DeFi 和量化金融 skill，让 agent 做行情分析、链上研究、回测和风控，支持 Claude Code、Cursor、Codex 等 30 多种工具。",
+    "summary_en": "68 trading, DeFi and quantitative finance agent skills for market analysis, on-chain research, backtesting and risk management; works with Claude Code, Cursor, Codex and 30+ tools.",
+    "summary_v": 2,
+    "tags": [
+      "trading",
+      "defi",
+      "quantitative-finance",
+      "agent-skills",
+      "backtesting"
+    ],
+    "track": "skills",
+    "url": "https://github.com/agiprolabs/claude-trading-skills"
+  },
   "agiwhitelist/auteur": {
     "category": "skills",
     "created_at": "2026-07-11",
@@ -18093,6 +18573,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/agiwhitelist/auteur"
+  },
+  "agmmnn/awesome-blender": {
+    "category": "learn",
+    "created_at": "2020-01-19",
+    "description": "🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 7783,
+    "summary": "Blender 资源精选清单：插件、AI 与 MCP 工具、3D 素材、教程，多数免费开源，有中英文版。",
+    "summary_en": "A curated list of Blender add-ons, AI and MCP tools, 3D assets and tutorials, mostly free and open source.",
+    "summary_v": 2,
+    "tags": [
+      "awesome-list",
+      "blender",
+      "blender-addon",
+      "3d-models",
+      "gamedev"
+    ],
+    "track": "skills",
+    "url": "https://github.com/agmmnn/awesome-blender"
   },
   "agno-agi/agno": {
     "category": "agent",
@@ -21047,6 +21548,27 @@
     "track": "skills",
     "url": "https://github.com/atomicstrata/llm-wiki-compiler"
   },
+  "atopile/atopile": {
+    "category": "design",
+    "created_at": "2023-12-19",
+    "description": "Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 4112,
+    "summary": "用代码设计电路板的语言和工具链：写声明式 .ato 文件，自动校验、按参数选元件，布局直接对接 KiCad，给想用软件方式做硬件的工程师。",
+    "summary_en": "A language, compiler and toolchain for designing circuit boards in code: declarative .ato files, validation, parametric part picking and layouts that work natively with KiCad.",
+    "summary_v": 2,
+    "tags": [
+      "eda",
+      "electronics",
+      "pcb-design",
+      "kicad",
+      "cad"
+    ],
+    "track": "ai",
+    "url": "https://github.com/atopile/atopile"
+  },
   "automazeio/ccpm": {
     "category": "skills",
     "created_at": "2025-08-18",
@@ -22231,6 +22753,27 @@
     "track": "skills",
     "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills"
   },
+  "blacktwist/social-media-skills": {
+    "category": "marketing",
+    "created_at": "2026-03-20",
+    "description": "AI agent skills for social media content strategy, creation, and analysis across text-first platforms",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 688,
+    "summary": "社交媒体运营 skill 合集：内容策略、写帖和数据分析，覆盖 X、Threads、LinkedIn、Bluesky 等平台。",
+    "summary_en": "Agent skills for social media content strategy, writing and analysis across platforms such as X, Threads, LinkedIn and Bluesky.",
+    "summary_v": 2,
+    "tags": [
+      "social-media",
+      "content-strategy",
+      "threads",
+      "linkedin",
+      "bluesky"
+    ],
+    "track": "skills",
+    "url": "https://github.com/blacktwist/social-media-skills"
+  },
   "blader/humanizer": {
     "category": "skills",
     "created_at": "2026-01-18",
@@ -22462,6 +23005,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/borghei/Claude-Skills"
+  },
+  "boringmarketer/boring-marketing-skills": {
+    "category": "marketing",
+    "created_at": "2026-11-16",
+    "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 903,
+    "summary": "32 个免费营销 skill：调研、定位、文案、落地页、SEO、AI 搜索、广告、邮件和内容，另有本地商家营销包，不依赖付费工具。",
+    "summary_en": "32 free marketing skills covering research, positioning, copy, landing pages, SEO, AI search, ads, email and content, plus a local-business pack, with no paid tools required.",
+    "summary_v": 2,
+    "tags": [
+      "marketing",
+      "copywriting",
+      "local-seo",
+      "agent-skills",
+      "claude-code"
+    ],
+    "track": "skills",
+    "url": "https://github.com/boringmarketer/boring-marketing-skills"
   },
   "boshu2/agentops": {
     "category": "coding",
@@ -23855,6 +24419,27 @@
     "track": "skills",
     "url": "https://github.com/charlie947/motion-graphics-skills"
   },
+  "charlie947/social-media-skills": {
+    "category": "marketing",
+    "created_at": "2026-04-22",
+    "description": "",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 4824,
+    "summary": "17 个给 Codex 和 Claude 用的社媒 skill：学用户语气、写 LinkedIn 帖子、调研、数据分析、Reel 脚本和 Gemini 配图提示词。",
+    "summary_en": "17 standalone social media skills for Codex and Claude: user voice, LinkedIn writing, research, analytics, Reel scripts and Gemini image prompts.",
+    "summary_v": 2,
+    "tags": [
+      "social-media",
+      "linkedin",
+      "agent-skills",
+      "content-creation",
+      "reels"
+    ],
+    "track": "skills",
+    "url": "https://github.com/charlie947/social-media-skills"
+  },
   "charmbracelet/crush": {
     "category": "coding",
     "created_at": "2025-05-21",
@@ -24790,6 +25375,27 @@
     "topics": [],
     "track": "skills",
     "url": "https://github.com/codejunkie99/agentic-stack"
+  },
+  "codepawl/crucible": {
+    "category": "design",
+    "created_at": "2026-10-08",
+    "description": "3D engine that AI agents drive",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 1071,
+    "summary": "面向网页的轻量实时 3D 引擎，自带 MCP 服务器，设计师和 AI agent 都能直接搭场景，支持路径追踪、PBR、glTF。",
+    "summary_en": "A lightweight realtime 3D engine for the web with a built-in MCP server, so designers and AI agents can shape scenes; supports path tracing, PBR and glTF.",
+    "summary_v": 2,
+    "tags": [
+      "3d-engine",
+      "webgpu",
+      "path-tracing",
+      "mcp-server",
+      "gltf"
+    ],
+    "track": "skills",
+    "url": "https://github.com/codepawl/crucible"
   },
   "coder/claudecode.nvim": {
     "category": "other",
@@ -26108,6 +26714,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+  },
+  "datadrivenconstruction/cad2data-Revit-IFC-DWG": {
+    "category": "design",
+    "created_at": "2025-06-19",
+    "description": "DDC Converters 2.0: RVT/RFA to GLB, IFC4 and JSONL; IFC to Excel; DWG to Excel, DXF and SVG. Offline CLI and desktop apps, n8n workflows and AI-agent instructions.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 566,
+    "summary": "离线 CAD/BIM 格式转换器：Revit 转 GLB/IFC/JSONL，IFC 转 Excel，DWG 转 Excel/DXF/SVG，带命令行、桌面版、n8n 流程和 AI agent 说明。",
+    "summary_en": "Offline CAD/BIM converters: RVT/RFA to GLB, IFC and JSONL, IFC to Excel, DWG to Excel, DXF and SVG, with CLI, desktop apps, n8n workflows and AI-agent instructions.",
+    "summary_v": 2,
+    "tags": [
+      "revit",
+      "ifc",
+      "dwg",
+      "bim",
+      "n8n"
+    ],
+    "track": "ai",
+    "url": "https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG"
   },
   "dataelement/bisheng": {
     "category": "rag",
@@ -28875,6 +29502,27 @@
     "track": "skills",
     "url": "https://github.com/emiliaprotocol/emilia-protocol"
   },
+  "emotixco/claude-skills-founder": {
+    "category": "skills",
+    "created_at": "2026-03-10",
+    "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 950,
+    "summary": "给创业者的 Claude Code skill：在终端里写产品简报、竞品分析、定价策略、融资路演稿和 GTM 计划。",
+    "summary_en": "Claude Code skills for startup founders that produce product briefs, competitor analysis, pricing strategy, pitch decks and go-to-market plans from the terminal.",
+    "summary_v": 2,
+    "tags": [
+      "founder",
+      "startup",
+      "competitor-analysis",
+      "pitch-deck",
+      "go-to-market"
+    ],
+    "track": "skills",
+    "url": "https://github.com/emotixco/claude-skills-founder"
+  },
   "enescingoz/awesome-n8n-templates": {
     "category": "rag",
     "created_at": "2025-05-08",
@@ -29017,6 +29665,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/ergrelet/windiff"
+  },
+  "ericosiu/ai-marketing-skills": {
+    "category": "marketing",
+    "created_at": "2026-03-28",
+    "description": "Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 3890,
+    "summary": "开源 AI 营销 skill 合集：增长实验、销售漏斗、内容运营、外联、SEO/AEO 和财务自动化，支持 Claude Code、Codex、Cursor。",
+    "summary_en": "Open-source AI marketing skills for growth experiments, sales pipeline, content ops, outbound, SEO/AEO and finance automation, for Claude Code, Codex and Cursor.",
+    "summary_v": 2,
+    "tags": [
+      "marketing-skills",
+      "seo",
+      "aeo",
+      "outbound",
+      "claude-code"
+    ],
+    "track": "skills",
+    "url": "https://github.com/ericosiu/ai-marketing-skills"
   },
   "erikdarlingdata/PerformanceMonitor": {
     "category": "mcp",
@@ -29269,6 +29938,27 @@
     "track": "skills",
     "url": "https://github.com/every-app/open-seo"
   },
+  "everyinfra/seo-skills": {
+    "category": "marketing",
+    "created_at": "2026-09-28",
+    "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 745,
+    "summary": "免费的 SEO/GEO skill 包，支持 Claude Code、Codex 等 10 种 agent：关键词研究、技术 SEO、多语言 GEO、程序化 SEO、核心网页指标和降权恢复。",
+    "summary_en": "A free SEO/GEO skill for Claude Code, Codex and other agent hosts covering keyword research, technical SEO, multilingual GEO, programmatic SEO, Core Web Vitals and penalty recovery.",
+    "summary_v": 2,
+    "tags": [
+      "seo",
+      "generative-engine-optimization",
+      "keyword-research",
+      "technical-seo",
+      "agent-skills"
+    ],
+    "track": "skills",
+    "url": "https://github.com/everyinfra/seo-skills"
+  },
   "evilsocket/nerve": {
     "category": "other",
     "created_at": "2024-06-07",
@@ -29471,6 +30161,26 @@
     ],
     "track": "ai",
     "url": "https://github.com/eyaltoledano/claude-task-master"
+  },
+  "eyfel/mcp-server-solidworks": {
+    "category": "mcp",
+    "created_at": "2025-04-11",
+    "description": " This MCP server integrates with SolidWorks API and structuring it into Claude-compatible context streams.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 538,
+    "summary": "SolidPilot：SolidWorks 的 MCP 服务器，让 AI 按设计意图在特征层面操作 SolidWorks，再由确定性编译器转成具体建模操作。",
+    "summary_en": "SolidPilot: an MCP server for SolidWorks that lets AI work at the CAD feature level by design intent, compiled deterministically into concrete SolidWorks operations.",
+    "summary_v": 2,
+    "tags": [
+      "solidworks",
+      "mcp-server",
+      "cad-automation",
+      "cad"
+    ],
+    "track": "ai",
+    "url": "https://github.com/eyfel/mcp-server-solidworks"
   },
   "eze-is/web-access": {
     "category": "skills",
@@ -30224,6 +30934,26 @@
     "track": "ai",
     "url": "https://github.com/fishaudio/Bert-VITS2"
   },
+  "flaqai/backlink_skills": {
+    "category": "marketing",
+    "created_at": "2026-08-17",
+    "description": "Awesome skills for submitting url to free websites. Get more backlinks for your website to get more traffic.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 924,
+    "summary": "Flaq AI 团队的外链工作流：外链渠道清单、两个产品目录提交 skill、通用 SEO 写作 skill，以及 LinkedIn、Medium、公众号定制写作 skill。",
+    "summary_en": "Flaq AI's backlink workflow for Codex: a channel list, two directory-submission skills, an SEO writing skill and tailored writing skills for LinkedIn, Medium and WeChat.",
+    "summary_v": 2,
+    "tags": [
+      "backlinks",
+      "seo-skills",
+      "codex-skill",
+      "free-backlinks"
+    ],
+    "track": "skills",
+    "url": "https://github.com/flaqai/backlink_skills"
+  },
   "flipped-aurora/gin-vue-admin": {
     "category": "coding",
     "created_at": "2019-09-01",
@@ -30245,6 +30975,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/flipped-aurora/gin-vue-admin"
+  },
+  "flowful-ai/cad-skill": {
+    "category": "design",
+    "created_at": "2026-02-10",
+    "description": "Claude Code skill for parametric 3D-printable model generation with CadQuery",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 743,
+    "summary": "Claude Code 的 CAD skill：描述一个实物，AI 用 CadQuery 写参数化脚本、导出 STL、渲染预览并反复修改，专做 3D 打印件。",
+    "summary_en": "A Claude Code skill that turns a described object into a parametric CadQuery script, exports STL, renders previews and iterates for 3D printing.",
+    "summary_v": 2,
+    "tags": [
+      "cadquery",
+      "claude-code",
+      "3d-printing",
+      "parametric-design",
+      "stl"
+    ],
+    "track": "skills",
+    "url": "https://github.com/flowful-ai/cad-skill"
   },
   "flypythoncom/python": {
     "category": "coding",
@@ -30970,6 +31721,26 @@
     "track": "ai",
     "url": "https://github.com/getagentseal/codeburn"
   },
+  "getagentseal/founder-playbook": {
+    "category": "skills",
+    "created_at": "2026-04-25",
+    "description": "15 proven business books distilled into AI-native skills. Works with Claude Code, ChatGPT, Gemini, Cursor.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 812,
+    "summary": "把 15 本经典商业书提炼成 AI skill：每本书的框架、决策树、案例和模板，Claude Code 可自动触发，也能给其他大模型当参考。",
+    "summary_en": "15 classic business books distilled into AI skills with each book's frameworks, decision trees, cases and templates; auto-triggers in Claude Code and works with other LLMs.",
+    "summary_v": 2,
+    "tags": [
+      "founder",
+      "business-books",
+      "startup",
+      "agent-skills"
+    ],
+    "track": "skills",
+    "url": "https://github.com/getagentseal/founder-playbook"
+  },
   "getpaseo/paseo": {
     "category": "coding",
     "created_at": "2025-10-13",
@@ -31111,6 +31882,27 @@
     ],
     "track": "ai",
     "url": "https://github.com/ggml-org/llama.cpp"
+  },
+  "ghbalf/freecad-ai": {
+    "category": "assistant",
+    "created_at": "2026-02-20",
+    "description": "AI-powered assistant workbench for FreeCAD — generate 3D models from natural language",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 642,
+    "summary": "FreeCAD 的 AI 助手工作台插件：用自然语言描述，AI 生成并执行 Python 代码建 3D 模型，支持先审代码再执行，目前是 alpha 版。",
+    "summary_en": "An AI assistant workbench for FreeCAD that turns natural-language descriptions into Python code that builds 3D models, with a plan-then-act review mode; currently alpha.",
+    "summary_v": 2,
+    "tags": [
+      "freecad",
+      "freecad-workbench",
+      "cad",
+      "ollama",
+      "mcp"
+    ],
+    "track": "ai",
+    "url": "https://github.com/ghbalf/freecad-ai"
   },
   "giancarloerra/SocratiCode": {
     "category": "rag",
@@ -32319,6 +33111,26 @@
     "track": "ai",
     "url": "https://github.com/groupultra/telegram-search"
   },
+  "growthenginenowoslawski/coldoutboundskills": {
+    "category": "marketing",
+    "created_at": "2026-03-10",
+    "description": "Open-source Claude Code skills for cold email and outbound sales. Grade campaigns, export Prospeo searches, scrape Google Maps — all from Claude Code.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 854,
+    "summary": "31 个冷邮件和外联销售的 Claude Code skill：搭邮箱基础设施、找线索、写文案、给活动打分、抓 Google 地图商家。",
+    "summary_en": "31 Claude Code skills for cold email and outbound sales: infrastructure, lead sourcing, copywriting, campaign grading and Google Maps scraping.",
+    "summary_v": 2,
+    "tags": [
+      "cold-email",
+      "outbound-sales",
+      "lead-generation",
+      "claude-code"
+    ],
+    "track": "skills",
+    "url": "https://github.com/growthenginenowoslawski/coldoutboundskills"
+  },
   "gsd-build/get-shit-done": {
     "category": "agent",
     "created_at": "2025-12-14",
@@ -32367,6 +33179,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/guillaumemeyer/watermarks-remover"
+  },
+  "gumyr/build123d": {
+    "category": "design",
+    "created_at": "2022-07-05",
+    "description": "A python CAD programming library",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 3894,
+    "summary": "用 Python 写代码建 3D 模型的 CAD 库，基于 OpenCascade 内核，适合做参数化零件和 3D 打印件。",
+    "summary_en": "A Python CAD programming library on the OpenCascade kernel for building parametric parts and 3D-printable models in code.",
+    "summary_v": 2,
+    "tags": [
+      "build123d",
+      "cad",
+      "opencascade",
+      "3d-printing",
+      "brep"
+    ],
+    "track": "skills",
+    "url": "https://github.com/gumyr/build123d"
   },
   "gyoridavid/short-video-maker": {
     "category": "marketing",
@@ -32567,6 +33400,27 @@
     "topics": [],
     "track": "skills",
     "url": "https://github.com/hamen/material-3-skill"
+  },
+  "hanliang97/MatrixMedia": {
+    "category": "marketing",
+    "created_at": "2026-03-21",
+    "description": "视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 1813,
+    "summary": "矩媒：自媒体视频矩阵批量发布工具（Electron + CLI），一次把视频发到抖音、小红书、头条、视频号、快手等平台。",
+    "summary_en": "MatrixMedia: an Electron + CLI tool for batch-publishing videos across Douyin, Xiaohongshu, Toutiao, Shipinhao, Kuaishou and other platforms.",
+    "summary_v": 2,
+    "tags": [
+      "video-matrix",
+      "batch-publish",
+      "douyin",
+      "xiaohongshu",
+      "dsh-plugin"
+    ],
+    "track": "skills",
+    "url": "https://github.com/hanliang97/MatrixMedia"
   },
   "hanlulong/awesome-ai-for-economists": {
     "category": "learn",
@@ -33412,6 +34266,27 @@
     "track": "skills",
     "url": "https://github.com/hpcaitech/ColossalAI"
   },
+  "hsliuping/TradingAgents-CN": {
+    "category": "finance",
+    "created_at": "2025-06-26",
+    "description": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 33109,
+    "summary": "TradingAgents 的中文增强版：多个 LLM 分析师辩论式研究 A 股，支持自然语言选股、模拟交易和学习课程，仅供学习研究。",
+    "summary_en": "A Chinese-enhanced edition of TradingAgents: LLM analyst agents debate A-share research, with natural-language stock screening, paper trading and courses; for research only.",
+    "summary_v": 2,
+    "tags": [
+      "trading-agents",
+      "a-share",
+      "multi-agent",
+      "stock-research",
+      "paper-trading"
+    ],
+    "track": "ai",
+    "url": "https://github.com/hsliuping/TradingAgents-CN"
+  },
   "htdt/godogen": {
     "category": "game",
     "created_at": "2026-02-06",
@@ -33517,6 +34392,27 @@
     "topics": [],
     "track": "skills",
     "url": "https://github.com/huangserva/skill-prompt-generator"
+  },
+  "huaxialucaicaizi/ai-startup-skills": {
+    "category": "marketing",
+    "created_at": "2026-10-22",
+    "description": "创业公司做 AI 产品的 7 步 Agent Skill 合集：验证 → BP → 政策 → 路演 → 获客 → 定价 → 注册。",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 715,
+    "summary": "一人公司做 AI 产品的 7 步 skill 合集：想法验证、商业计划书、政策、路演、获客、定价到注册公司，一次装全套。",
+    "summary_en": "Seven agent skills for building an AI product as a one-person company: validation, business plan, policy, pitching, acquisition, pricing and company registration.",
+    "summary_v": 2,
+    "tags": [
+      "one-person-company",
+      "business-plan",
+      "mvp-validation",
+      "pricing",
+      "agent-skills"
+    ],
+    "track": "skills",
+    "url": "https://github.com/huaxialucaicaizi/ai-startup-skills"
   },
   "huggingface/chat-ui": {
     "category": "assistant",
@@ -34471,6 +35367,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/inhouseseo/superseo-skills"
+  },
+  "iniwap/AIWriteX": {
+    "category": "media",
+    "created_at": "2025-04-02",
+    "description": "AIWriteX - 微信公众号全自动AI工具：全网热搜舆情聚合+趋势分析+爆款选题+文章采集+一键生成排版发布 | AI自动配图 | 去AI味、过朱雀检测 | 支持小红书/百家号/头条等多平台 | 洗稿润色支持多账号 | 专家赛道 | 小绿书贴图 | 短视频文案 | 手机控制 | 小说连载 | 短剧剧本 | 爆文10w+神器",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 2343,
+    "summary": "微信公众号全自动写作工具：聚合热搜选题、搜索借鉴、多智能体生成文章、自动配图排版并发布，也支持小红书、头条等平台。",
+    "summary_en": "An automated WeChat Official Account writing tool: trending-topic selection, research, CrewAI multi-agent drafting, auto images, layout and publishing, also for Xiaohongshu and Toutiao.",
+    "summary_v": 2,
+    "tags": [
+      "wechat",
+      "crewai",
+      "content-generation",
+      "xiaohongshu",
+      "ai-writing"
+    ],
+    "track": "ai",
+    "url": "https://github.com/iniwap/AIWriteX"
   },
   "inkeep/open-knowledge": {
     "category": "other",
@@ -35647,6 +36564,26 @@
     ],
     "track": "ai",
     "url": "https://github.com/jina-ai/reader"
+  },
+  "jingcheng-chen/rhinomcp": {
+    "category": "mcp",
+    "created_at": "2025-03-22",
+    "description": "RhinoMCP connects Rhino 3D to AI Agent through the Model Context Protocol (MCP)",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 1257,
+    "summary": "把犀牛 Rhino 3D 和 Grasshopper 接到 AI agent 的 MCP 服务：用聊天让 Claude、Cursor 建模、读文档、搭 Grasshopper 定义。",
+    "summary_en": "An MCP server connecting Rhino 3D and Grasshopper to AI agents, so Claude or Cursor can model geometry, read documents and build Grasshopper definitions via chat.",
+    "summary_v": 2,
+    "tags": [
+      "rhino3d",
+      "grasshopper",
+      "mcp-server",
+      "3d-modeling"
+    ],
+    "track": "ai",
+    "url": "https://github.com/jingcheng-chen/rhinomcp"
   },
   "jingyaogong/minimind": {
     "category": "models",
@@ -36931,6 +37868,27 @@
     "track": "skills",
     "url": "https://github.com/kostja94/marketing-skills"
   },
+  "krakenfx/kraken-cli": {
+    "category": "finance",
+    "created_at": "2026-03-06",
+    "description": "Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 821,
+    "summary": "Kraken 交易所官方命令行工具：在终端或让 AI agent 交易加密货币、代币化美股、外汇和期货，自带 MCP 服务和实盘价模拟交易。",
+    "summary_en": "Kraken's official CLI for trading crypto, tokenized stocks, forex and futures from the terminal or an AI agent, with a built-in MCP server and paper trading on live prices.",
+    "summary_v": 2,
+    "tags": [
+      "kraken",
+      "crypto",
+      "mcp-server",
+      "paper-trading",
+      "trading-bot"
+    ],
+    "track": "skills",
+    "url": "https://github.com/krakenfx/kraken-cli"
+  },
   "krillinai/OpenCreator": {
     "category": "media",
     "created_at": "2024-12-17",
@@ -37318,6 +38276,26 @@
     ],
     "track": "skills",
     "url": "https://github.com/lackeyjb/playwright-skill"
+  },
+  "lairdubois/lairdubois-opencutlist-sketchup-extension": {
+    "category": "design",
+    "created_at": "2016-12-03",
+    "description": "OpenCutList is a SketchUp Extension for automating the generation of cut lists for woodworking projects.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 632,
+    "summary": "SketchUp 木工插件 OpenCutList：从模型自动出零件清单、开料排版图、标签，以及成本和重量报表。",
+    "summary_en": "OpenCutList, a SketchUp extension for woodworking that generates parts lists, cutting diagrams, labels and cost and weight reports from a model.",
+    "summary_v": 2,
+    "tags": [
+      "sketchup",
+      "sketchup-extension",
+      "woodworking",
+      "cutting-diagrams"
+    ],
+    "track": "skills",
+    "url": "https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension"
   },
   "langbot-app/LangBot": {
     "category": "marketing",
@@ -39100,6 +40078,27 @@
     "track": "skills",
     "url": "https://github.com/lyogavin/airllm"
   },
+  "lzwme/finance-quant-skills": {
+    "category": "finance",
+    "created_at": "2026-03-25",
+    "description": "一个面向金融量化交易领域的 Agent Skills 技能维护仓库，主要聚焦A股量化交易。",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 502,
+    "summary": "A 股量化交易 agent skill 合集：覆盖 AKShare、BaoStock 数据、Backtrader 回测、AKQuant 策略开发等框架的用法。",
+    "summary_en": "Agent skills for A-share quantitative trading, covering AKShare and BaoStock data, Backtrader backtesting and AKQuant strategy development.",
+    "summary_v": 2,
+    "tags": [
+      "a-share",
+      "quantitative-trading",
+      "akshare",
+      "backtrader",
+      "agent-skills"
+    ],
+    "track": "skills",
+    "url": "https://github.com/lzwme/finance-quant-skills"
+  },
   "macro-inc/macro": {
     "category": "agent",
     "created_at": "2025-11-08",
@@ -40504,6 +41503,26 @@
     "track": "skills",
     "url": "https://github.com/mhattingpete/claude-skills-marketplace"
   },
+  "mhyrr/sketchup-mcp": {
+    "category": "mcp",
+    "created_at": "2025-03-13",
+    "description": "Sketchup Model Context Protocol",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 573,
+    "summary": "SketchUp 的 MCP 集成：让 Claude 通过双向连接直接在 SU 里建模、搭场景、改模型，仿照 Blender MCP 做的。",
+    "summary_en": "An MCP integration that lets Claude control SketchUp over a two-way connection for prompt-assisted modeling and scene editing, modeled on Blender MCP.",
+    "summary_v": 2,
+    "tags": [
+      "sketchup",
+      "mcp-server",
+      "3d-modeling",
+      "claude"
+    ],
+    "track": "ai",
+    "url": "https://github.com/mhyrr/sketchup-mcp"
+  },
   "michael-denyer/pstack-claude": {
     "category": "coding",
     "created_at": "2026-05-26",
@@ -41215,6 +42234,27 @@
     "track": "ai",
     "url": "https://github.com/microsoft/promptflow"
   },
+  "microsoft/qlib": {
+    "category": "finance",
+    "created_at": "2020-08-14",
+    "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 50682,
+    "summary": "微软的 AI 量化投资平台：从想法探索到上线全流程，支持监督学习、市场动态建模和强化学习，并接入 RD-Agent 自动化研发。",
+    "summary_en": "Microsoft's AI-oriented quant investment platform covering research to production, supporting supervised learning, market-dynamics modeling and RL, with RD-Agent for automated R&D.",
+    "summary_v": 2,
+    "tags": [
+      "quantitative-trading",
+      "quant",
+      "algorithmic-trading",
+      "machine-learning",
+      "finance"
+    ],
+    "track": "skills",
+    "url": "https://github.com/microsoft/qlib"
+  },
   "microsoft/semantic-kernel": {
     "category": "agent",
     "created_at": "2023-02-27",
@@ -41635,6 +42675,27 @@
     "track": "ai",
     "url": "https://github.com/miuuyy/codex-chatgpt-web"
   },
+  "mixelpixx/KiCAD-MCP-Server": {
+    "category": "mcp",
+    "created_at": "2025-04-26",
+    "description": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 3619,
+    "summary": "KiCad 的 MCP 服务器：让 Claude 等大模型直接操作 KiCad 画原理图、布 PCB，适合做电路板设计的硬件工程师。",
+    "summary_en": "An MCP server that lets LLMs like Claude drive KiCad directly for schematic and PCB design, aimed at hardware engineers.",
+    "summary_v": 2,
+    "tags": [
+      "kicad",
+      "pcb-design",
+      "mcp-server",
+      "eda",
+      "electronics"
+    ],
+    "track": "skills",
+    "url": "https://github.com/mixelpixx/KiCAD-MCP-Server"
+  },
   "mixelpixx/Konnect": {
     "category": "other",
     "created_at": "2026-07-05",
@@ -41870,6 +42931,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/mlflow/mlflow"
+  },
+  "mlightcad/cad-viewer": {
+    "category": "design",
+    "created_at": "2025-10-10",
+    "description": "The world’s first fully web-based DXF/DWG viewer and editor that runs entirely in the browser — no backend server required.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 1290,
+    "summary": "纯浏览器运行的 DWG/DXF 查看与编辑器，不需要后端服务器，可看图、对比、改图。",
+    "summary_en": "A fully browser-based DWG/DXF viewer, comparison and editing tool that needs no backend server.",
+    "summary_v": 2,
+    "tags": [
+      "dwg-viewer",
+      "dxf-editor",
+      "autocad",
+      "webgl",
+      "threejs"
+    ],
+    "track": "ai",
+    "url": "https://github.com/mlightcad/cad-viewer"
   },
   "mnfst/awesome-free-llm-apis": {
     "category": "learn",
@@ -43219,6 +44301,26 @@
     ],
     "track": "skills",
     "url": "https://github.com/neiltron/apple-health-mcp"
+  },
+  "neka-nat/freecad-mcp": {
+    "category": "mcp",
+    "created_at": "2023-11-25",
+    "description": "FreeCAD MCP(Model Context Protocol) server",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 3517,
+    "summary": "FreeCAD 的 MCP 服务器：让 Claude Desktop 等客户端直接在 FreeCAD 里建模、改模型、跑 Python 脚本和有限元分析。",
+    "summary_en": "An MCP server for FreeCAD that lets Claude Desktop and other MCP clients create and edit models, run Python scripts, inspect documents and run FEM analyses.",
+    "summary_v": 2,
+    "tags": [
+      "freecad",
+      "mcp",
+      "claude",
+      "cad"
+    ],
+    "track": "ai",
+    "url": "https://github.com/neka-nat/freecad-mcp"
   },
   "nesquena/hermes-webui": {
     "category": "other",
@@ -46598,6 +47700,27 @@
     "track": "skills",
     "url": "https://github.com/pengjunchi0/codex-visio-paper-figure-skill"
   },
+  "pengxiaoan/autocad-dwg-redraw-skill": {
+    "category": "design",
+    "created_at": "2026-06-15",
+    "description": "",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 503,
+    "summary": "两个 Codex skill：一个按已有 DWG 精确重绘，一个把图片还原成 DWG/DXF，带预检、对图比对和反复校验，附中文教程。",
+    "summary_en": "Two Codex skills: one reconstructs drawings exactly from an existing DWG, the other converts raster images into DWG/DXF with preflight, visual comparison and iterative validation.",
+    "summary_v": 2,
+    "tags": [
+      "autocad",
+      "dwg",
+      "dxf",
+      "codex-skill",
+      "image-to-cad"
+    ],
+    "track": "skills",
+    "url": "https://github.com/pengxiaoan/autocad-dwg-redraw-skill"
+  },
   "pguso/ai-agents-from-scratch": {
     "category": "models",
     "created_at": "2025-10-23",
@@ -47213,6 +48336,27 @@
     "track": "skills",
     "url": "https://github.com/puppeteer/puppeteer"
   },
+  "puran-water/autocad-mcp": {
+    "category": "mcp",
+    "created_at": "2025-03-20",
+    "description": "MCP server for AutoCAD LT v3.1: freehand AutoLISP execution, 8 consolidated tools, File IPC + ezdxf backends, focus-free dispatch, undo/redo, P&ID symbols, and robust IPC with ESC prefix and UTF-8 fallback. Companion agent skill: puran-water/autocad-drafting",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 709,
+    "summary": "AutoCAD LT 的 MCP 服务器：AI 可直接执行 AutoLISP、画图改图、撤销重做，带 P&ID 符号库，也能用 ezdxf 无界面生成 DXF。",
+    "summary_en": "An MCP server for AutoCAD LT: AI can run AutoLISP, draw and edit, undo/redo, use P&ID symbols, or generate DXF headlessly via ezdxf.",
+    "summary_v": 2,
+    "tags": [
+      "autocad",
+      "mcp",
+      "autolisp",
+      "dxf",
+      "drafting"
+    ],
+    "track": "skills",
+    "url": "https://github.com/puran-water/autocad-mcp"
+  },
   "pydantic/pydantic-ai": {
     "category": "design",
     "created_at": "2024-06-21",
@@ -47534,6 +48678,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/qufei1993/skills-hub"
+  },
+  "qusong0627/QuantMind": {
+    "category": "finance",
+    "created_at": "2026-04-15",
+    "description": " QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到通达信深度联动（板块推送/预警雷达/闪电下单）与实盘模拟交易的完整闭环。支持 A股、港股、美股、期货及区块链。可免费商用，系统采用 Docker Compose 一键私有化部署，数据与模型完全本地化，保障策略隐私，功能零门槛无限制。",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 2043,
+    "summary": "量化大脑：基于 Qlib 和 RD-Agent 的开源量化平台，因子挖掘、模型训练、回测到模拟交易一条龙，支持 A股、港股、美股、期货和加密，可 Docker 私有部署。",
+    "summary_en": "QuantMind, an open-source quant platform built on Qlib and RD-Agent: factor mining, model training, backtesting and paper trading for A-shares, HK, US, futures and crypto, self-hosted via Docker.",
+    "summary_v": 2,
+    "tags": [
+      "qlib",
+      "quant",
+      "ashare",
+      "docker",
+      "lightgbm"
+    ],
+    "track": "ai",
+    "url": "https://github.com/qusong0627/QuantMind"
   },
   "rahilp/second-brain-cloudflare": {
     "category": "mcp",
@@ -49120,6 +50285,27 @@
     "track": "skills",
     "url": "https://github.com/ruvnet/ruflo"
   },
+  "ryanfrigo/kalshi-ai-trading-bot": {
+    "category": "finance",
+    "created_at": "2025-07-26",
+    "description": "The honest edge layer for Kalshi prediction markets - an agent-native toolkit (CLI, MCP server, Claude skill) that measures whether you actually beat the book instead of claiming it.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 666,
+    "summary": "Kalshi 预测市场交易工具包（CLI、MCP、Claude skill），重点是衡量你是否真的跑赢市场，而不是吹胜率。",
+    "summary_en": "An agent-native toolkit for Kalshi prediction markets (CLI, MCP server, Claude skill) focused on measuring whether you actually beat the market rather than claiming it.",
+    "summary_v": 2,
+    "tags": [
+      "kalshi",
+      "prediction-markets",
+      "trading-bot",
+      "edge-measurement",
+      "mcp"
+    ],
+    "track": "skills",
+    "url": "https://github.com/ryanfrigo/kalshi-ai-trading-bot"
+  },
   "s1dashu/ip-as-logo-skill": {
     "category": "design",
     "created_at": "2026-08-18",
@@ -49359,6 +50545,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/sbroenne/mcp-server-excel"
+  },
+  "scenario-labs/blender-plugin": {
+    "category": "media",
+    "created_at": "2026-08-30",
+    "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 1088,
+    "summary": "Scenario 的 Blender 扩展：在视口里生成 AI 图片、视频、3D 模型和 PBR 材质，并自带本地 MCP 服务供 agent 调用。",
+    "summary_en": "Scenario's Blender extension that generates AI images, video, 3D models and PBR materials in the viewport, with a local MCP server for agents.",
+    "summary_v": 2,
+    "tags": [
+      "blender-addon",
+      "mcp-server",
+      "text-to-3d",
+      "pbr",
+      "game-assets"
+    ],
+    "track": "skills",
+    "url": "https://github.com/scenario-labs/blender-plugin"
   },
   "scenario-labs/skills": {
     "category": "design",
@@ -50151,6 +51358,27 @@
     ],
     "track": "ai",
     "url": "https://github.com/simbasjungles/free-my-tv"
+  },
+  "simonlin1212/TradingAgents-astock": {
+    "category": "finance",
+    "created_at": "2026-05-13",
+    "description": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 4062,
+    "summary": "基于 TradingAgents 深度改造的 A 股投研框架：接入龙虎榜、游资、解禁等 A 股数据，7 位分析师按 A 股规则辩论决策，仅供研究教学。",
+    "summary_en": "An A-share fork of TradingAgents with Chinese market data (dragon-tiger lists, hot money, unlocks) and 7 analyst agents debating under A-share rules; for research and teaching.",
+    "summary_v": 2,
+    "tags": [
+      "a-share",
+      "trading-agents",
+      "investment-research",
+      "langgraph",
+      "quantitative-finance"
+    ],
+    "track": "ai",
+    "url": "https://github.com/simonlin1212/TradingAgents-astock"
   },
   "simonlin1212/a-stock-data": {
     "category": "finance",
@@ -52683,6 +53911,27 @@
     "track": "ai",
     "url": "https://github.com/thesysdev/openui"
   },
+  "threerocks/article2media": {
+    "category": "media",
+    "created_at": "2026-11-08",
+    "description": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 596,
+    "summary": "把一篇文章或一条视频（抖音、B 站、YouTube 先转文字）做成小红书图文、长图、公众号排版和 AI 配音口播视频的 Claude Code / Codex skill。",
+    "summary_en": "Claude Code / Codex skills that turn an article or video (Douyin, Bilibili, YouTube via transcript) into Xiaohongshu cards, long images, WeChat layouts and AI-voiced short videos.",
+    "summary_v": 2,
+    "tags": [
+      "content-repurposing",
+      "xiaohongshu",
+      "wechat",
+      "video-to-text",
+      "claude-code-skill"
+    ],
+    "track": "skills",
+    "url": "https://github.com/threerocks/article2media"
+  },
   "threerocks/hand-drawn-styles": {
     "category": "design",
     "created_at": "2026-06-28",
@@ -54806,6 +56055,27 @@
     "track": "ai",
     "url": "https://github.com/vectorize-io/hindsight"
   },
+  "velobase/velobase-harness": {
+    "category": "coding",
+    "created_at": "2026-04-07",
+    "description": "All AI developers deserve to get paid.  Turn your AI prototype into a paid SaaS with open-source infrastructure for usage billing, payments, attribution, affiliates, anti-abuse, and deployment.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 624,
+    "summary": "开源 AI SaaS 模板：自带按量计费、积分、支付、归因、分销和防刷，帮开发者把 AI 原型改成能收费的产品。",
+    "summary_en": "An open-source AI SaaS boilerplate with usage billing, credits, payments, attribution, affiliates and anti-abuse built in, to turn an AI prototype into a paid product.",
+    "summary_v": 2,
+    "tags": [
+      "saas-boilerplate",
+      "billing",
+      "stripe",
+      "nextjs",
+      "monetization"
+    ],
+    "track": "ai",
+    "url": "https://github.com/velobase/velobase-harness"
+  },
   "vercel-labs/agent-browser": {
     "category": "mcp",
     "created_at": "2026-01-11",
@@ -56223,6 +57493,48 @@
     "track": "skills",
     "url": "https://github.com/wheresryan22/anatomy"
   },
+  "white0dew/XiaohongshuSkills": {
+    "category": "marketing",
+    "created_at": "2026-02-09",
+    "description": "支持小红书自动发布、自动评论、自动检索的 Skill。支持 OpenClaw、Codex、CC 等",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 3636,
+    "summary": "小红书自动化 skill：通过 Chrome CDP 自动发布图文和视频、评论、搜索素材、抓数据，支持多账号，适用 OpenClaw、Codex、Claude Code；有封号风险。",
+    "summary_en": "A Xiaohongshu automation skill using Chrome CDP to post images and videos, comment, search and scrape data with multi-account support, for OpenClaw, Codex and Claude Code; carries ban risk.",
+    "summary_v": 2,
+    "tags": [
+      "xiaohongshu",
+      "rednote",
+      "auto-publish",
+      "chrome-devtools-protocol",
+      "agent-skills"
+    ],
+    "track": "skills",
+    "url": "https://github.com/white0dew/XiaohongshuSkills"
+  },
+  "whiteguo233/OpenBiliClaw": {
+    "category": "marketing",
+    "created_at": "2026-03-07",
+    "description": "本地私有、开源的自进化跨平台 AI 内容发现 Agent：先理解你，再主动从 B站、小红书、抖音、YouTube、X、知乎、Reddit、微博等平台与开放 Web 寻找内容。（支持 deepseek harness 插件） | Local-first open-source cross-platform AI content discovery agent: understands you, then proactively finds content across Bilibili, Xiaohongshu, Douyin, YouTube, X, Zhihu, Reddit, Weibo and the open web.（support deepseek harness plugin）",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 3845,
+    "summary": "本地运行的个性化内容发现 agent：先学你的口味，再主动去 B 站、小红书、抖音、YouTube、X、知乎等平台帮你找内容，支持 DSH 插件。",
+    "summary_en": "A local-first personalized content discovery agent that learns your taste and proactively finds content on Bilibili, Xiaohongshu, Douyin, YouTube, X, Zhihu and more; supports DSH plugins.",
+    "summary_v": 2,
+    "tags": [
+      "content-discovery",
+      "bilibili",
+      "xiaohongshu",
+      "dsh-plugin",
+      "local-first"
+    ],
+    "track": "skills",
+    "url": "https://github.com/whiteguo233/OpenBiliClaw"
+  },
   "wiltodelta/remove-ai-watermarks": {
     "category": "media",
     "created_at": "2026-03-25",
@@ -56424,6 +57736,26 @@
     ],
     "track": "ai",
     "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP"
+  },
+  "woniuniuniu/dsh-media-desk": {
+    "category": "media",
+    "created_at": "2026-11-02",
+    "description": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 1773,
+    "summary": "DeepSeek Harness 的自媒体工作台插件：一句话记灵感，一键生成口播脚本、标题、封面、配图和分镜，可排期和复盘。",
+    "summary_en": "A DeepSeek Harness plugin for creators: capture an idea in one line, then generate scripts, titles, covers, images and storyboards, schedule posts and review results.",
+    "summary_v": 2,
+    "tags": [
+      "dsh-plugin",
+      "deepseek-harness",
+      "content-creation",
+      "xiaohongshu"
+    ],
+    "track": "skills",
+    "url": "https://github.com/woniuniuniu/dsh-media-desk"
   },
   "wquguru/harness-books": {
     "category": "agent",
@@ -56908,6 +58240,27 @@
     ],
     "track": "ai",
     "url": "https://github.com/xitu/gold-miner"
+  },
+  "xixihhhh/clipforge": {
+    "category": "media",
+    "created_at": "2026-03-23",
+    "description": "ClipForge（原『带货剪手』/ daihuo-jianshou）：开源 AI 带货短视频神器——上传一张商品图，AI 自动提炼卖点 + 写种草脚本 + 锁定商品原图不变形 + 配画面/配音/字幕，一键产出抖音小店 / 快手 / 小红书 / TikTok Shop 卖货短视频。0 成本批量出片、开源无水印、本地自部署。也支持一句话主题成片。Open-source AI e-commerce/UGC short-video generator.",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 1471,
+    "summary": "开源带货短视频生成器：上传一张商品图，AI 提炼卖点、写种草脚本、保持商品原图不变形并配音配字幕，产出抖音、快手、小红书、TikTok Shop 卖货视频。",
+    "summary_en": "An open-source e-commerce short-video generator: from one product photo it extracts selling points, writes a script, keeps the product undistorted and adds voiceover and subtitles for Douyin, Kuaishou, Xiaohongshu and TikTok Shop.",
+    "summary_v": 2,
+    "tags": [
+      "short-video",
+      "ecommerce",
+      "ai-video-generator",
+      "tiktok",
+      "douyin"
+    ],
+    "track": "ai",
+    "url": "https://github.com/xixihhhh/clipforge"
   },
   "xixu-me/awesome-persona-distill-skills": {
     "category": "models",
@@ -57715,6 +59068,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/yihui-dev/awesome-opus5-5-videos"
+  },
+  "yikart/AiToEarn": {
+    "category": "marketing",
+    "created_at": "2025-02-24",
+    "description": "Let's use AI to Earn!",
+    "first_seen": "2026-11-29",
+    "gain_7d": 0,
+    "last_refreshed": "2026-11-29",
+    "stars": 28855,
+    "summary": "给一人公司和创作者的 AI 内容营销平台：一站式创作、分发、互动和变现，覆盖抖音、小红书、快手、B站、视频号和 TikTok、YouTube、X 等海外平台。",
+    "summary_en": "An AI content-marketing platform for solo businesses and creators: create, publish, engage and monetize across Douyin, Xiaohongshu, Kuaishou, Bilibili, TikTok, YouTube, X and more.",
+    "summary_v": 2,
+    "tags": [
+      "auto-publish",
+      "xiaohongshu",
+      "douyin",
+      "mcp-server",
+      "agent-skills"
+    ],
+    "track": "skills",
+    "url": "https://github.com/yikart/AiToEarn"
   },
   "yizhiyanhua-ai/fireworks-tech-graph": {
     "category": "agent",
