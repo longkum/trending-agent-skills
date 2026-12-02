@@ -4,13 +4,13 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2324 repos tracked**, Skills 1417, AI 907, Total stars 36,479,706, Updated 2026-12-02
+**2325 repos tracked**, Skills 1418, AI 907, Total stars 36,480,206, Updated 2026-12-02
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
 Raw data: [`data/repos.json`](data/repos.json)
 
-## Skills (1417)
+## Skills (1418)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -1318,6 +1318,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp) | 502 | 2026-02-08 | An MCP server for full Godot 4.x engine control: 157 tools for AI-driven game development (GDScript and C#/.NET), tested with Godot 4.7.<br>Godot 4.x 引擎全控制的 MCP 服务器：157 个工具，支持 AI 驱动的游戏开发（GDScript 与 C#/.NET），已在 Godot 4.7 测试，面向游戏开发者。 |
 | [lzwme/finance-quant-skills](https://github.com/lzwme/finance-quant-skills) | 502 | 2026-03-25 | Agent skills for A-share quantitative trading, covering AKShare and BaoStock data, Backtrader backtesting and AKQuant strategy development.<br>A 股量化交易 agent skill 合集：覆盖 AKShare、BaoStock 数据、Backtrader 回测、AKQuant 策略开发等框架的用法。 |
 | [ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 501 | 2026-10-26 | Agent workflow plugin for next-gen video creation, working with Claude Code, Codex, DeepSeek Harness and others.<br>面向下一代视频创作的 agent 工作流插件，可接入 Claude Code、Codex、DeepSeek Harness 等做视频生成。 |
+| [boraoztunc/skills](https://github.com/boraoztunc/skills) | 500 | 2026-03-30 | Claude Code skills collection for copywriting (Ogilvy principles, copy editing, de-AI-ing prose), SEO, landing and pricing pages, plus frontend design and animation skills, some curated from other open-source skill repos.<br>Claude Code 技能合集：文案（Ogilvy 广告法、文案写作与校对、去 AI 味）、SEO、落地页与定价页，另含前端设计与动效技能，部分为精选收录的开源技能。 |
 | [codeswithroh/tastemaker](https://github.com/codeswithroh/tastemaker) | 498 | 2026-07-09 | A Claude Code skill that grounds AI-generated UI in real reference images and a persistent per-developer taste profile, instead of generic AI-slop defaults.<br>让 AI 生成的 UI 以真实参考图与持久的个人品味档案为依据，而非通用 AI 味默认样式的 Claude Code skill，面向在意界面审美的前端开发者。 |
 | [jnMetaCode/ai-shortfilm-prompts](https://github.com/jnMetaCode/ai-shortfilm-prompts) | 490 | 2026-05-18 | A Claude Code skill that turns any idea into a cinematic, model-ready video prompt for Sora, Kling, Veo and Seedance — 21 genre templates, a five-stage structure, eval-tested.<br>把任意想法变成电影感、可直接用于模型的视频提示词的 Claude Code Skill：支持 Sora、Kling、Veo、Seedance，21 个类型模板、五段式结构，经过评估测试，面向 AI 短片创作者。 |
 | [ilyautov/humanizer-ru](https://github.com/ilyautov/humanizer-ru) | 489 | 2026-04-03 | Russian text editing for AI agents: removes bureaucratese and template phrasing and checks meaning and facts — 67 markers, 21 hard bans, a scanner, CLI, MCP and a Chrome extension.<br>俄语文本编辑 skill，供 AI 智能体使用：去除官样文章与模板化表达、核对含义与事实，含 67 个特征、21 条硬性禁令、扫描器、CLI、MCP 与 Chrome 扩展，面向俄语写作者。 |

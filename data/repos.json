@@ -25213,6 +25213,27 @@
     "track": "ai",
     "url": "https://github.com/bojieli/ai-infra-book"
   },
+  "boraoztunc/skills": {
+    "category": "design",
+    "created_at": "2026-03-30",
+    "description": "Claude Code skills for copywriting, SEO, design, and more",
+    "first_seen": "2026-12-02",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-02",
+    "stars": 500,
+    "summary": "Claude Code 技能合集：文案（Ogilvy 广告法、文案写作与校对、去 AI 味）、SEO、落地页与定价页，另含前端设计与动效技能，部分为精选收录的开源技能。",
+    "summary_en": "Claude Code skills collection for copywriting (Ogilvy principles, copy editing, de-AI-ing prose), SEO, landing and pricing pages, plus frontend design and animation skills, some curated from other open-source skill repos.",
+    "summary_v": 2,
+    "tags": [
+      "copywriting",
+      "seo",
+      "claude-code",
+      "frontend-design",
+      "advertising"
+    ],
+    "track": "skills",
+    "url": "https://github.com/boraoztunc/skills"
+  },
   "borghei/Claude-Skills": {
     "category": "assistant",
     "created_at": "2026-01-13",
