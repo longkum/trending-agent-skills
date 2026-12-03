@@ -131,6 +131,26 @@
     "track": "skills",
     "url": "https://github.com/0xPlaygrounds/rig"
   },
+  "0xS4N4TG/kinetograph": {
+    "category": "media",
+    "created_at": "2026-10-23",
+    "description": "A blazingly fast programmatic video engine, made for agents.",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 561,
+    "summary": "为 AI Agent 而生的极速程序化视频引擎：用 TypeScript（Remotion API）或纯 HTML 写视频，Rust GPU 合成器逐帧渲染 CSS/SVG/Canvas/WebGL/3D，无需浏览器，支持 MCP 调用。",
+    "summary_en": "A blazing-fast programmatic video engine made for agents: write videos in TypeScript (Remotion API) or plain HTML, and a Rust GPU compositor renders every frame — CSS, SVG, Canvas, WebGL shaders, 3D and Web Audio — with no browser, callable via MCP.",
+    "summary_v": 2,
+    "tags": [
+      "programmatic-video",
+      "remotion",
+      "mcp",
+      "video-rendering"
+    ],
+    "track": "ai",
+    "url": "https://github.com/0xS4N4TG/kinetograph"
+  },
   "0xSteph/pentest-ai": {
     "category": "security",
     "created_at": "2026-04-04",
@@ -6945,6 +6965,26 @@
     "track": "skills",
     "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models"
   },
+  "Hao0321/Editkin": {
+    "category": "media",
+    "created_at": "2026-09-23",
+    "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 508,
+    "summary": "本地优先视频编辑器：可编辑时间线 + 共享 EditGraph，AI 工具通过结构化命令与本地 MCP 工具准备、审核、执行并渲染剪辑方案；社区源代码版停留在 0.15 预览版，0.16 起为免费专有软件。",
+    "summary_en": "Local-first video editor with an editable timeline and shared EditGraph: AI tools prepare, audit, apply and render edit plans through structured commands and local MCP tools; the community source edition stops at the 0.15 preview, with 0.16+ as free proprietary software.",
+    "summary_v": 2,
+    "tags": [
+      "video-editor",
+      "ai-video-editing",
+      "local-first",
+      "mcp"
+    ],
+    "track": "ai",
+    "url": "https://github.com/Hao0321/Editkin"
+  },
   "Hao0321/claude-skill-social-post": {
     "category": "marketing",
     "created_at": "2026-04-21",
@@ -11587,6 +11627,26 @@
     "track": "skills",
     "url": "https://github.com/NVIDIA/skills"
   },
+  "NVlabs/LongLive": {
+    "category": "media",
+    "created_at": "2025-09-22",
+    "description": "Agentic, Robotic, Transferable, Infra-native, Interactive Long Video Gen",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 2959,
+    "summary": "NVIDIA 长视频生成模型家族：Agentic LongLive 与 Long-WAM 等多个子项目，面向智能体、机器人与交互式长视频生成，支持实时并行推理与世界动作建模。",
+    "summary_en": "NVIDIA's long video generation model family: sub-projects including Agentic LongLive and Long-WAM for agentic, robotic and interactive long video generation, with real-time parallel inference and world-action modeling.",
+    "summary_v": 2,
+    "tags": [
+      "video-generation",
+      "world-model",
+      "long-video",
+      "real-time"
+    ],
+    "track": "ai",
+    "url": "https://github.com/NVlabs/LongLive"
+  },
   "NVlabs/SoL-Pi": {
     "category": "agent",
     "created_at": "2026-09-02",
@@ -14731,6 +14791,46 @@
     ],
     "track": "skills",
     "url": "https://github.com/RyanFitzgerald/devportfolio"
+  },
+  "Ryze-AI-Adgent/marketing-engineering-skills": {
+    "category": "marketing",
+    "created_at": "2026-01-21",
+    "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility, TikTok Ads, LinkedIn Ads, Reddit Ads)",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 8625,
+    "summary": "49 个 Claude 营销技能：覆盖 Google/Meta/TikTok/LinkedIn/Reddit 广告、SEO 与 AI 可见度，把广告与 SEO 工作当代码做——固定输入、核对数据、书面阈值、固定输出，同一技能跑两次得同一结论。",
+    "summary_en": "49 Claude skills for marketing: Google, Meta, TikTok, LinkedIn and Reddit Ads, SEO and AI visibility, treating ad and SEO work like code — defined input, reconciled data, written thresholds and fixed output, so the same skill on the same export gives the same verdict twice.",
+    "summary_v": 2,
+    "tags": [
+      "marketing",
+      "google-ads",
+      "meta-ads",
+      "seo"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills"
+  },
+  "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
+    "category": "marketing",
+    "created_at": "2026-08-29",
+    "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 10861,
+    "summary": "MIT 开源的 Claude SEO 与 GEO 技能：做 SEO 审计、关键词研究、排名追踪与 AI 引用分析，通过 Ryze 托管 MCP 接入实时数据，覆盖 DataForSEO 等数据源。",
+    "summary_en": "MIT-licensed Claude skills for SEO and GEO: SEO audits, keyword research, rank tracking and AI referral analysis, with live data via the hosted Ryze MCP connector and sources including DataForSEO.",
+    "summary_v": 2,
+    "tags": [
+      "seo",
+      "keyword-research",
+      "rank-tracking",
+      "geo"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills"
   },
   "Ryze-AI-Adgent/open-seo-mcp-skills": {
     "category": "mcp",
@@ -22258,6 +22358,26 @@
     "track": "skills",
     "url": "https://github.com/ancoleman/ai-design-components"
   },
+  "andrew-babo/muse4ai": {
+    "category": "media",
+    "created_at": "2026-11-03",
+    "description": "Muse4AI — let your AI agent make the pictures and the videos. Local Windows bridge for Muse via REST, MCP, and OAuth.",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 886,
+    "summary": "本地 Windows 桥接工具，让 AI Agent 指挥本机 Muse 生成图片与视频：通过 REST、MCP、OAuth 把 Muse 会话交给 ChatGPT、Claude、Cursor、Codex 或 n8n，无云端中转、无按席位收费。",
+    "summary_en": "Local Windows bridge that lets an AI agent make pictures and videos with the machine's own Muse: hands a Muse session to ChatGPT, Claude, Cursor, Codex or n8n over REST, MCP and OAuth, with no cloud middleman and no per-seat fee.",
+    "summary_v": 2,
+    "tags": [
+      "muse",
+      "mcp",
+      "image-generation",
+      "video-generation"
+    ],
+    "track": "ai",
+    "url": "https://github.com/andrew-babo/muse4ai"
+  },
   "android/skills": {
     "category": "skills",
     "created_at": "2026-03-16",
@@ -29100,6 +29220,26 @@
     "track": "skills",
     "url": "https://github.com/czlonkowski/n8n-skills"
   },
+  "dacnay816y62-hub/cinema-dna-21x9x3": {
+    "category": "media",
+    "created_at": "2026-07-20",
+    "description": "梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboarding, AI directing.",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 1619,
+    "summary": "电影感图像生成、分镜与视频生成前期 Agent Skill：把一句话故事或参考图转为电影感静帧、三联/九镜分镜与完整中文视频提示词，统一管构图、机位、光线、胶片质感与镜头连续性。",
+    "summary_en": "Agent Skill for cinematic image generation, storyboards and video-generation planning: turns a story line or reference image into cinematic stills, triptych/nine-shot storyboards and full Chinese video prompts, unifying composition, camera, lighting, film grain and shot continuity.",
+    "summary_v": 2,
+    "tags": [
+      "cinematography",
+      "storyboard",
+      "video-generation",
+      "film-look"
+    ],
+    "track": "skills",
+    "url": "https://github.com/dacnay816y62-hub/cinema-dna-21x9x3"
+  },
   "dadbodgeoff/drift": {
     "category": "mcp",
     "created_at": "2026-01-19",
@@ -31677,6 +31817,26 @@
     "track": "skills",
     "url": "https://github.com/duyunzhoudyz/dyz-gongwen-skills"
   },
+  "duyunzhoudyz/dyz-med-paper-skills": {
+    "category": "skills",
+    "created_at": "2026-11-01",
+    "description": "面向中国医生与医学研究生的医学论文写作 Agent Skills：32 个技能覆盖 PubMed 文献检索、统计分析、中英写作、选刊投稿与审稿修回，适用于 Claude Code、Codex。Medical writing skills for Chinese doctors and medical students.",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 500,
+    "summary": "面向中国医生与医学研究生的医学论文写作 Agent Skills：32 个技能覆盖 PubMed 文献检索、统计分析、中英论文写作、选刊投稿与审稿修回，适用于 Claude Code 与 Codex。",
+    "summary_en": "32 medical writing and research Agent Skills for Chinese doctors and medical graduate students: PubMed literature search, biostatistics, Chinese/English manuscript writing, journal selection, submission and revision, for Claude Code and Codex.",
+    "summary_v": 2,
+    "tags": [
+      "medical-writing",
+      "academic-writing",
+      "pubmed",
+      "claude-code"
+    ],
+    "track": "skills",
+    "url": "https://github.com/duyunzhoudyz/dyz-med-paper-skills"
+  },
   "dyad-sh/dyad": {
     "category": "other",
     "created_at": "2025-04-11",
@@ -33394,6 +33554,26 @@
     ],
     "track": "skills",
     "url": "https://github.com/fadewalk/serenity-stock-choke"
+  },
+  "fahniazz/claude-shorts-skills": {
+    "category": "media",
+    "created_at": "2026-11-18",
+    "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced captions, Minecraft scripts & code-driven renders",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 505,
+    "summary": "4 个 Claude Code 技能，把个人电脑变成动画工作室：用 three.js + Remotion 渲染 3D 卡通故事短片、逐词字幕，以及 Minecraft 剧情短片脚本与代码驱动渲染，不依赖 AI 视频生成器。",
+    "summary_en": "Four Claude Code skills that turn a PC into an animation studio: 3D cartoon story Shorts and word-synced captions rendered with three.js inside Remotion, plus Minecraft short scripts and code-driven Minecraft story videos — no AI video generator needed.",
+    "summary_v": 2,
+    "tags": [
+      "claude-code",
+      "youtube-shorts",
+      "remotion",
+      "animation"
+    ],
+    "track": "skills",
+    "url": "https://github.com/fahniazz/claude-shorts-skills"
   },
   "fallow-rs/fallow": {
     "category": "coding",
@@ -44173,6 +44353,26 @@
     ],
     "track": "skills",
     "url": "https://github.com/lixiaoxiao9888-create/short-drama-factory"
+  },
+  "liyown/ai-trend-publish": {
+    "category": "marketing",
+    "created_at": "2025-01-13",
+    "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 3274,
+    "summary": "自托管 AI 内容生产与多渠道发布工作台：以 ReAct Agent 多源抓取热点、查证后按账号风格写稿，定时分发到微信公众号等多渠道，支持 Node.js/Docker 部署。",
+    "summary_en": "Self-hosted AI content production and multi-channel publishing workbench: a ReAct agent gathers trending topics from multiple sources, fact-checks and writes in each account's style, then schedules posts to WeChat Official Accounts and other channels; deploys via Node.js or Docker.",
+    "summary_v": 2,
+    "tags": [
+      "wechat",
+      "content-publishing",
+      "auto-publishing",
+      "trend-analysis"
+    ],
+    "track": "ai",
+    "url": "https://github.com/liyown/ai-trend-publish"
   },
   "liyupi/ai-guide": {
     "category": "learn",
@@ -60701,6 +60901,26 @@
     ],
     "track": "skills",
     "url": "https://github.com/tmstack/awesome-persona-skills"
+  },
+  "tmwgsicp/wechat-download-api": {
+    "category": "marketing",
+    "created_at": "2026-02-23",
+    "description": "一款完全开源的微信公众号文章获取、RSS 订阅 API 服务，支持整号文章一键导出 7 种格式（Markdown/HTML/Word/PDF/EPUB/Excel/JSON）、IP 代理池反风控、MCP 接入各种 AI Agent 工具。",
+    "first_seen": "2026-12-03",
+    "gain_7d": 0,
+    "last_refreshed": "2026-12-03",
+    "stars": 1271,
+    "summary": "开源微信公众号文章获取与 RSS 订阅 API：订阅任意公众号自动拉取全文并生成 RSS，支持一键导出 Markdown/Word/PDF 等 7 种格式，内置 MCP 服务供 Claude 等 AI 客户端直接搜索订阅。",
+    "summary_en": "Open-source WeChat Official Account article fetcher and RSS subscription API: subscribe to any account to auto-pull full articles into RSS feeds, export in 7 formats (Markdown, Word, PDF and more), with a built-in MCP server so Claude and other AI clients can search and subscribe directly.",
+    "summary_v": 2,
+    "tags": [
+      "wechat",
+      "rss",
+      "mcp",
+      "article-export"
+    ],
+    "track": "ai",
+    "url": "https://github.com/tmwgsicp/wechat-download-api"
   },
   "tobihagemann/turbo": {
     "category": "agent",
