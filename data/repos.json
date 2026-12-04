@@ -5969,6 +5969,28 @@
     "track": "ai",
     "url": "https://github.com/GLips/Figma-Context-MCP"
   },
+  "GML-MMGroup/AdCraft": {
+    "category": "marketing",
+    "created_at": "2026-07-02",
+    "description": "AdCraft — 首个面向营销广告的 Agentic 视频制作平台。无限画布 · 拉片复刻 · 全流程自动化，从创意到成片一站直达。AdCraft — The first agentic video production platform for marketing and advertising. Infinite canvas · shot-by-shot replication · fully automated, from idea to final cut.",
+    "first_seen": "2026-12-04",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-04",
+    "stars": 1014,
+    "summary": "首个面向营销广告的 Agentic 视频制作平台：描述创意后自动完成从创意到成片的广告视频全流程，支持无限画布与拉片复刻。",
+    "summary_en": "The first agentic video production platform for marketing and advertising: describe an idea and it automates the full ad-video pipeline from concept to final cut, with infinite canvas and shot-by-shot replication.",
+    "summary_v": 2,
+    "tags": [
+      "video-generation",
+      "video-production",
+      "agentic-ai",
+      "seeddance",
+      "workflow"
+    ],
+    "track": "ai",
+    "url": "https://github.com/GML-MMGroup/AdCraft"
+  },
   "GPTomics/bioSkills": {
     "category": "skills",
     "created_at": "2026-01-15",
@@ -18799,6 +18821,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/YaoApp/yao"
+  },
+  "YaoFANGUK/video-subtitle-remover": {
+    "category": "media",
+    "created_at": "2023-10-25",
+    "description": "基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures.",
+    "first_seen": "2026-12-04",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-04",
+    "stars": 14022,
+    "summary": "基于 AI 的图片/视频硬字幕与文本水印去除工具，本地运行、无需第三方 API，无损分辨率输出。",
+    "summary_en": "AI-based removal of hard-coded subtitles and text-like watermarks from videos and pictures, running locally with no third-party API and lossless resolution output.",
+    "summary_v": 2,
+    "tags": [
+      "sub-remove",
+      "vsr",
+      "subtile",
+      "deepleanring"
+    ],
+    "track": "ai",
+    "url": "https://github.com/YaoFANGUK/video-subtitle-remover"
   },
   "YeJe-cpu/SeeCut": {
     "category": "media",
@@ -45769,6 +45812,28 @@
     "track": "skills",
     "url": "https://github.com/marktext/marktext"
   },
+  "masonmosen/muse-video-prompt-skill": {
+    "category": "media",
+    "created_at": "2026-10-05",
+    "description": "Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片 → 抽帧验证。",
+    "first_seen": "2026-12-04",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-04",
+    "stars": 502,
+    "summary": "Muse 内置视频生成的提示词工作流 Skill：六段式提示词模板，生成后多段拼接、抽帧验证，附实战案例库。",
+    "summary_en": "A prompt-engineering workflow skill for Muse's built-in video generation: six-part prompt templates, multi-segment stitching and frame verification, with a case library.",
+    "summary_v": 2,
+    "tags": [
+      "agent-skills",
+      "video-generation",
+      "prompt-engineering",
+      "short-video",
+      "claude-skills"
+    ],
+    "track": "skills",
+    "url": "https://github.com/masonmosen/muse-video-prompt-skill"
+  },
   "massgen/MassGen": {
     "category": "agent",
     "created_at": "2025-07-18",
@@ -63852,6 +63917,28 @@
     ],
     "track": "ai",
     "url": "https://github.com/vibrantlabsai/ragas"
+  },
+  "video-db/StreamRAG": {
+    "category": "rag",
+    "created_at": "2024-01-16",
+    "description": "Video Search and Streaming Agent 🕵️‍♂️",
+    "first_seen": "2026-12-04",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-04",
+    "stars": 506,
+    "summary": "视频搜索与流式传输 Agent：基于 RAG 对视频内容做搜索与问答，支持 ChatGPT 与 Claude 集成。",
+    "summary_en": "A video search and streaming agent: RAG-powered search and Q&A over video content, with ChatGPT and Claude integrations.",
+    "summary_v": 2,
+    "tags": [
+      "video-streaming",
+      "video-processing",
+      "rag",
+      "chatgpt",
+      "llm"
+    ],
+    "track": "ai",
+    "url": "https://github.com/video-db/StreamRAG"
   },
   "video-db/call.md": {
     "category": "productivity",
