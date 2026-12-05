@@ -8206,6 +8206,28 @@
     "track": "skills",
     "url": "https://github.com/Jamailar/Beav"
   },
+  "JamesDimachkie/make-the-film": {
+    "category": "media",
+    "created_at": "2026-11-29",
+    "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+    "first_seen": "2026-12-05",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-05",
+    "stars": 520,
+    "summary": "57 行的 Agent Skill：给编程 Agent 用的短片制作技能，一句提示进、成片出，自带渲染器与同钟合成音频，不用视频框架和模板。",
+    "summary_en": "A 57-line agent skill for coding agents making short films and motion pieces from a brief: custom renderers, synthesized audio on the same clock, zero video frameworks, zero templates.",
+    "summary_v": 2,
+    "tags": [
+      "video-generation",
+      "motion-graphics",
+      "ffmpeg",
+      "claude-code",
+      "creative-coding"
+    ],
+    "track": "skills",
+    "url": "https://github.com/JamesDimachkie/make-the-film"
+  },
   "Javis603/token-monitor": {
     "category": "coding",
     "created_at": "2026-05-19",
@@ -13279,6 +13301,28 @@
     ],
     "track": "ai",
     "url": "https://github.com/Orkas-AI/Orkas"
+  },
+  "Orkas-AI/Orkas-VideoStudio": {
+    "category": "media",
+    "created_at": "2026-06-30",
+    "description": "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app.",
+    "first_seen": "2026-12-05",
+    "gain_7d": 0,
+    "homepage": "https://orkas.ai?source=github",
+    "last_refreshed": "2026-12-05",
+    "stars": 528,
+    "summary": "开源 AI 视频编辑器：把编程 Agent 变成视频工作室，Claude Code/Codex/Cursor 剪素材、做动效、加旁白配乐字幕，还能生成缺失镜头，交付质检过的 MP4。",
+    "summary_en": "An open-source AI video editor that turns your coding agent into a video studio: edits footage, designs motion graphics, adds narration, music and captions, generates missing shots, and delivers a checked MP4.",
+    "summary_v": 2,
+    "tags": [
+      "video-editing",
+      "ai-video-editor",
+      "claude-code",
+      "ffmpeg",
+      "text-to-video"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Orkas-AI/Orkas-VideoStudio"
   },
   "Osmantic/ODS": {
     "category": "other",
@@ -18822,6 +18866,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/XiaoMaColtAI/math-modeling-skill"
+  },
+  "Xiaoc7r/DOVideo-AI": {
+    "category": "media",
+    "created_at": "2026-01-13",
+    "description": "一个面向长视频内容理解的 Video Agent 平台。",
+    "first_seen": "2026-12-05",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-05",
+    "stars": 532,
+    "summary": "面向长视频内容理解的 Video Agent 平台：把长视频转成可检索、可追溯、可追问的结构化知识，支持登录注册与知识问答。",
+    "summary_en": "A Video Agent platform for long-video understanding: turns long videos into retrievable, traceable, queryable structured knowledge.",
+    "summary_v": 2,
+    "tags": [
+      "video-understanding",
+      "video-agent",
+      "long-video",
+      "rag",
+      "langchain4j"
+    ],
+    "track": "ai",
+    "url": "https://github.com/Xiaoc7r/DOVideo-AI"
   },
   "XiaomiMiMo/MiMo-Code": {
     "category": "other",
@@ -31731,6 +31797,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/docsagent/docsagent"
+  },
+  "docwriter-org/plain-writing-skill": {
+    "category": "marketing",
+    "created_at": "2026-06-15",
+    "description": "A plain-language writing skill for AI agents, with a revision view that shows what changed.",
+    "first_seen": "2026-12-05",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-05",
+    "stars": 758,
+    "summary": "让 AI Agent 写大白话的写作技能：附修订视图展示改了什么，出自 CMU 的 DocWriter 团队。",
+    "summary_en": "A plain-language writing skill for AI agents, with a revision view that shows what changed. From the DocWriter team at CMU.",
+    "summary_v": 2,
+    "tags": [
+      "writing",
+      "plain-language",
+      "claude-code",
+      "ai-writing"
+    ],
+    "track": "skills",
+    "url": "https://github.com/docwriter-org/plain-writing-skill"
   },
   "dolthub/dolt": {
     "category": "data",
@@ -45673,6 +45760,28 @@
     "track": "ai",
     "url": "https://github.com/loopx-project/loopx"
   },
+  "louisedesadeleer/clipify": {
+    "category": "media",
+    "created_at": "2026-05-05",
+    "description": "Claude Code skill: turn long videos into social-ready clips. Auto-find funny moments, cut, reframe to 9:16 with face-tracking, and burn opus-style captions.",
+    "first_seen": "2026-12-05",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-05",
+    "stars": 716,
+    "summary": "Claude Code 技能：把长视频切成适合社媒的竖屏短片，Whisper 转录找笑点/反转/高潮，自动裁剪并用人脸追踪重构 9:16，加字幕。",
+    "summary_en": "A Claude Code skill that turns long videos into social-ready clips: Whisper transcription finds funny moments, cuts and reframes to 9:16 with face-tracking, and burns in captions.",
+    "summary_v": 2,
+    "tags": [
+      "video-clips",
+      "short-video",
+      "claude-code",
+      "whisper",
+      "social-media"
+    ],
+    "track": "skills",
+    "url": "https://github.com/louisedesadeleer/clipify"
+  },
   "lsdefine/GenericAgent": {
     "category": "skills",
     "created_at": "2026-01-16",
@@ -45736,6 +45845,28 @@
     ],
     "track": "ai",
     "url": "https://github.com/ludwig-ai/ludwig"
+  },
+  "lumtekvn/lumreels": {
+    "category": "media",
+    "created_at": "2026-11-27",
+    "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+    "first_seen": "2026-12-05",
+    "gain_7d": 0,
+    "homepage": "https://reels.lumtek.net",
+    "last_refreshed": "2026-12-05",
+    "stars": 531,
+    "summary": "文字转竖屏短视频：AI 用 HTML/SVG/WebGL 编排每场画面，渲染 9:16 MP4 并配音乐与英/越语音，支持 100+ 风格，提供 MCP、CLI 与 REST。",
+    "summary_en": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+    "summary_v": 2,
+    "tags": [
+      "text-to-video",
+      "short-video",
+      "reels",
+      "video-generation",
+      "mcp"
+    ],
+    "track": "ai",
+    "url": "https://github.com/lumtekvn/lumreels"
   },
   "luongnv89/claude-howto": {
     "category": "agent",
@@ -64697,6 +64828,28 @@
     ],
     "track": "ai",
     "url": "https://github.com/vibrantlabsai/ragas"
+  },
+  "video-db/Director": {
+    "category": "agent",
+    "created_at": "2024-10-14",
+    "description": "AI video agents framework for next-gen video interactions and workflows.",
+    "first_seen": "2026-12-05",
+    "gain_7d": 0,
+    "homepage": "https://chat.videodb.io",
+    "last_refreshed": "2026-12-05",
+    "stars": 1601,
+    "summary": "AI 视频 Agent 框架：面向下一代视频交互与工作流，支持文本转视频、视频编辑与处理，可接 Claude 与 ChatGPT。",
+    "summary_en": "An AI video agents framework for next-gen video interactions and workflows: text-to-video, video editing and processing, with Claude and ChatGPT integrations.",
+    "summary_v": 2,
+    "tags": [
+      "video-agents",
+      "video-editing",
+      "text-to-video",
+      "video-processing",
+      "rag"
+    ],
+    "track": "ai",
+    "url": "https://github.com/video-db/Director"
   },
   "video-db/StreamRAG": {
     "category": "rag",
