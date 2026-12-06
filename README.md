@@ -4,13 +4,13 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2350 repos tracked**, Skills 1428, AI 922, Total stars 36,689,209, Updated 2026-12-06
+**2353 repos tracked**, Skills 1430, AI 923, Total stars 36,692,435, Updated 2026-12-06
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
 Raw data: [`data/repos.json`](data/repos.json)
 
-## Skills (1428)
+## Skills (1430)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -1329,9 +1329,11 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [appariciojunior/video-editor-skills](https://github.com/appariciojunior/video-editor-skills) | 510 | 2026-10-23 | Skills that teach Claude Code to do first-pass video editing in DaVinci Resolve—transcript cuts, vlog pacing, B-roll, music and SFX, captions, motion graphics and YouTube export—for video creators.<br>教 Claude Code 在 DaVinci Resolve 里做初剪的技能集，覆盖转录剪辑、vlog 节奏、B-roll、配乐音效、字幕、动效与 YouTube 导出，面向视频创作者。 |
 | [VikashLoomba/copilot-mcp](https://github.com/VikashLoomba/copilot-mcp) | 508 | 2025-02-17 | A VS Code extension that lets you find and install agent skills and MCP apps to use with GitHub Copilot, Claude Code and Codex CLI.<br>VS Code 扩展：查找并安装 Agent Skills 与 MCP 应用，供 GitHub Copilot、Claude Code 与 Codex CLI 使用。 |
 | [PV-Bhat/vibe-check-mcp-server](https://github.com/PV-Bhat/vibe-check-mcp-server) | 507 | 2025-03-22 | A tool that gives mentor-like feedback to AI agents, preventing tunnel vision, over-engineering and reasoning lock-in in complex, long-horizon agent workflows — effective for coding, ambiguous tasks and high-risk tasks.<br>给 AI 智能体提供导师式反馈的工具：防止复杂长周期智能体工作流中的隧道视野、过度工程与推理锁定，适用于编码、模糊任务与高风险任务。 |
+| [blotato/contentskills](https://github.com/blotato/contentskills) | 507 | 2026-11-21 | Content skills for AI agents: write storyboards, edit short vertical videos with 1000+ effects, post to social media and automate DMs; review in a local web app, runs on your own computer.<br>AI Agent 的内容创作技能包：写分镜、剪竖屏短视频、1000+ 特效、发社媒与 DM 自动化，本地 Web 应用审片，跑在自己电脑上。 |
 | [sunchaokun/PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) | 507 | 2026-07-09 | A precision PPT design skill for OpenCode, Claude Code and Codex: 40,000+ styles, pixel-perfect layout, and natively editable PPTX output.<br>精准 PPT 设计 skill：给 OpenCode/Claude Code/Codex 用，4 万+ 样式，像素级排版，原生可编辑的 PPTX 输出。 |
 | [fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills) | 505 | 2026-11-18 | Four Claude Code skills that turn a PC into an animation studio: 3D cartoon story Shorts and word-synced captions rendered with three.js inside Remotion, plus Minecraft short scripts and code-driven Minecraft story videos — no AI video generator needed.<br>4 个 Claude Code 技能，把个人电脑变成动画工作室：用 three.js + Remotion 渲染 3D 卡通故事短片、逐词字幕，以及 Minecraft 剧情短片脚本与代码驱动渲染，不依赖 AI 视频生成器。 |
 | [njrhts2kvv-star/FredTalk](https://github.com/njrhts2kvv-star/FredTalk) | 505 | 2026-10-02 | FredTalk: a talking-head video skill turning scripts into motion videos with Codex, a searchable visual library and Remotion review flow.<br>FredTalk：口播视频制作 Skill，用 Codex 把口播稿变成动态视频，带可检索动效库和 Remotion 审看流程。 |
+| [social-media-skills/skills](https://github.com/social-media-skills/skills) | 505 | 2026-07-16 | 106 social media skills for AI agents covering strategy, writing, video scripts, growth, publishing and analytics; works with Claude, Cursor, OpenClaw and 40+ agents.<br>106 个社媒技能包：品牌定位、文案、短视频脚本、增长、发布与数据分析全覆盖，Claude、Cursor 等 40+ Agent 可用。 |
 | [donghuixin/AI-Vibe-Writing-Skills](https://github.com/donghuixin/AI-Vibe-Writing-Skills) | 503 | 2026-02-18 | A local writing skill pack for agents and IDEs that keeps author voice, evidence and revision notes in files for consistent multi-round academic writing.<br>面向 agent/IDE 的本地写作技能包，把作者习惯、论文证据和修稿记录存成文件，让多轮学术写作保持同一上下文。 |
 | [pengxiaoan/autocad-dwg-redraw-skill](https://github.com/pengxiaoan/autocad-dwg-redraw-skill) | 503 | 2026-06-15 | Two Codex skills: one reconstructs drawings exactly from an existing DWG, the other converts raster images into DWG/DXF with preflight, visual comparison and iterative validation.<br>两个 Codex skill：一个按已有 DWG 精确重绘，一个把图片还原成 DWG/DXF，带预检、对图比对和反复校验，附中文教程。 |
 | [agamm/claude-code-owasp](https://github.com/agamm/claude-code-owasp) | 502 | 2026-01-30 | A Claude Code skill for OWASP security best practices (2025-2026), including Top 10:2025, ASVS 5.0, agentic AI security, and 20+ language-specific security quirks.<br>面向 Claude Code 的 OWASP 安全最佳实践 Skill，含 OWASP Top 10:2025、ASVS 5.0、Agent 型 AI 安全与 20 多种语言的安全细节，适合写安全代码的开发者。 |
@@ -1443,7 +1445,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [JimLiu/baoyu-design](https://github.com/JimLiu/baoyu-design) | 56 | 2026-06-07 | An agent skill that runs Claude Design locally — in Cursor, Codex, DeepSeek Harness, and more — producing polished UI mockups, prototypes, decks, and wireframes as self-contained HTML without claude.ai/design, for developers who need design drafts fast.<br>把 Claude Design 以 Agent Skill 形式本地运行的工具，可在 Cursor、Codex、DeepSeek Harness 等环境中产出精致的 UI 效果图、原型、演示稿与线框图（自包含 HTML），无需访问 claude.ai/design，面向需要快速出设计稿的开发者。 |
 | [cactus-compute/needle](https://github.com/cactus-compute/needle) | 3 | 2026-02-24 | Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.<br>面向手机、可穿戴设备、智能家居、机器人等微型设备的自动化基础模型：2-bit 量化、仅 8–29 MB，支持工具调用、语音识别、结构化抽取与向量嵌入。 |
 
-## AI (922)
+## AI (923)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -2258,6 +2260,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [1lck/Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) | 2,256 | 2026-08-02 | A lightweight, cross-platform IDE for the AI era, with on-demand tools and services — for developers who want a fast, AI-first development environment.<br>AI 时代的轻量跨平台 IDE，按需提供工具与服务，适合想要轻快、AI 优先开发环境的开发者。 |
 | [unreallabsai/unreal-agent](https://github.com/unreallabsai/unreal-agent) | 2,237 | 2026-09-21 | An async-first agent harness with composable components such as a session store, coordinator and tool translators, for developers building agents that need persistent, recoverable and forkable sessions.<br>异步优先的 Agent 框架，含会话存储、协调器与工具翻译器等可组合组件，面向需要持久化会话、可恢复与可分叉的 Agent 开发者。 |
 | [dream-num/univer-workspace](https://github.com/dream-num/univer-workspace) | 2,235 | 2026-08-14 | Manage the Office content your agents create: an open-source, self-hosted workspace where people and AI agents edit, collaborate and review changes, built with the Univer Office SDK and supporting docx/xlsx/pptx — for teams that need to govern AI-produced documents.<br>管理 agent 创建的 Office 内容的开源自托管工作区：人与 AI agent 可共同编辑、协作与审阅变更，基于 Univer Office SDK，支持 docx/xlsx/pptx，适合需要管控 AI 产出文档的团队。 |
+| [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) | 2,214 | 2026-11-14 | AI clipping for long videos and live streams: finds highlights, cuts captioned 9:16 clips for Shorts, Reels and TikTok; self-hosted with your own AI key.<br>长视频/直播 AI 切片：自动找亮点、切 9:16 竖屏加逐词字幕，可直发 Shorts、Reels、TikTok，自托管用自己的 AI Key。 |
 | [ashhart/TensorFold](https://github.com/ashhart/TensorFold) | 2,187 | 2026-06-19 | A Zig-based LLM inference engine that serves language models locally on Apple Silicon (Metal) and NVIDIA GPUs (CUDA/Vulkan) with no Python required and an OpenAI-compatible API; also offers a Mac desktop app and experimental live weight learning that teaches a running model new facts in its own weights.<br>用 Zig 编写的 LLM 推理引擎，无需 Python 即可在 Apple Silicon（Metal）与 NVIDIA GPU（CUDA/Vulkan）上本地跑模型，提供 OpenAI 兼容接口；另有 Mac 桌面应用与实验性的在线权重学习功能，可让运行中的模型直接在权重里学会新事实。 |
 | [HKUDS/VideoAgent](https://github.com/HKUDS/VideoAgent) | 2,181 | 2025-07-16 | HKUDS VideoAgent: an all-in-one agentic framework for video understanding, editing and remaking, including podcast/audio workflows.<br>港大 HKUDS 的 VideoAgent：全能视频 agent 框架，做视频理解、剪辑、再创作与播客类音频处理，论文自称录用于 EMNLP 2026。 |
 | [jd-opensource/JoyAI-Video-Edit](https://github.com/jd-opensource/JoyAI-Video-Edit) | 2,179 | 2026-08-04 | The official repository for JoyAI-Video-Edit, a real-time open-ended video editing model built on autoregressive diffusion, for video editing and generative AI researchers.<br>京东官方开源仓库：基于自回归扩散的实时开放式视频编辑模型，面向视频编辑与生成式 AI 研究者。 |
