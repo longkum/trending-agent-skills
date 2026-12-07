@@ -4,13 +4,13 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2353 repos tracked**, Skills 1430, AI 923, Total stars 36,919,121, Updated 2026-12-07
+**2354 repos tracked**, Skills 1431, AI 923, Total stars 36,919,623, Updated 2026-12-07
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
 Raw data: [`data/repos.json`](data/repos.json)
 
-## Skills (1430)
+## Skills (1431)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -1336,6 +1336,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [social-media-skills/skills](https://github.com/social-media-skills/skills) | 505 | 2026-07-16 | 106 social media skills for AI agents covering strategy, writing, video scripts, growth, publishing and analytics; works with Claude, Cursor, OpenClaw and 40+ agents.<br>106 个社媒技能包：品牌定位、文案、短视频脚本、增长、发布与数据分析全覆盖，Claude、Cursor 等 40+ Agent 可用。 |
 | [donghuixin/AI-Vibe-Writing-Skills](https://github.com/donghuixin/AI-Vibe-Writing-Skills) | 503 | 2026-02-18 | A local writing skill pack for agents and IDEs that keeps author voice, evidence and revision notes in files for consistent multi-round academic writing.<br>面向 agent/IDE 的本地写作技能包，把作者习惯、论文证据和修稿记录存成文件，让多轮学术写作保持同一上下文。 |
 | [pengxiaoan/autocad-dwg-redraw-skill](https://github.com/pengxiaoan/autocad-dwg-redraw-skill) | 503 | 2026-06-15 | Two Codex skills: one reconstructs drawings exactly from an existing DWG, the other converts raster images into DWG/DXF with preflight, visual comparison and iterative validation.<br>两个 Codex skill：一个按已有 DWG 精确重绘，一个把图片还原成 DWG/DXF，带预检、对图比对和反复校验，附中文教程。 |
+| [Akillll-DuoHe/fy-code-animation](https://github.com/Akillll-DuoHe/fy-code-animation) | 502 | 2026-10-30 | A DeepSeek Harness skill turning Chinese copy, style prompts and sound into coherent code animations (Remotion/Canvas/HTML), with a 341-style library, semantic storyboarding, camera moves, transitions and self-review.<br>DeepSeek Harness 技能：把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion/Canvas/HTML），341 画风库检索、语义分镜、镜头转场与检查返修。 |
 | [agamm/claude-code-owasp](https://github.com/agamm/claude-code-owasp) | 502 | 2026-01-30 | A Claude Code skill for OWASP security best practices (2025-2026), including Top 10:2025, ASVS 5.0, agentic AI security, and 20+ language-specific security quirks.<br>面向 Claude Code 的 OWASP 安全最佳实践 Skill，含 OWASP Top 10:2025、ASVS 5.0、Agent 型 AI 安全与 20 多种语言的安全细节，适合写安全代码的开发者。 |
 | [cordum-io/cordum](https://github.com/cordum-io/cordum) | 502 | 2026-01-11 | The action firewall for AI agents — enforce policy and human approval before risky tool calls, shell commands, workflows and production changes, with auditable evidence.<br>AI 智能体的动作防火墙：在高风险工具调用、shell 命令、工作流与生产变更之前强制执行策略与人工审批，并留存可审计证据，面向需要管控智能体风险的团队。 |
 | [lzwme/finance-quant-skills](https://github.com/lzwme/finance-quant-skills) | 502 | 2026-03-25 | Agent skills for A-share quantitative trading, covering AKShare and BaoStock data, Backtrader backtesting and AKQuant strategy development.<br>A 股量化交易 agent skill 合集：覆盖 AKShare、BaoStock 数据、Backtrader 回测、AKQuant 策略开发等框架的用法。 |

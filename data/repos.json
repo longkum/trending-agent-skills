@@ -1504,6 +1504,28 @@
     "track": "ai",
     "url": "https://github.com/AiHubCN/Awesome-Chinese-LLM"
   },
+  "Akillll-DuoHe/fy-code-animation": {
+    "category": "media",
+    "created_at": "2026-10-30",
+    "description": "把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 DeepSeek Harness 技能。341 画风库检索、语义分镜、镜头转场、角色表演、四案音乐与音效、检查返修。",
+    "first_seen": "2026-12-07",
+    "gain_7d": 0,
+    "homepage": "https://gitee.com/Akillll-DuoHe/fy-code-animation",
+    "last_refreshed": "2026-12-07",
+    "stars": 502,
+    "summary": "DeepSeek Harness 技能：把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion/Canvas/HTML），341 画风库检索、语义分镜、镜头转场与检查返修。",
+    "summary_en": "A DeepSeek Harness skill turning Chinese copy, style prompts and sound into coherent code animations (Remotion/Canvas/HTML), with a 341-style library, semantic storyboarding, camera moves, transitions and self-review.",
+    "summary_v": 2,
+    "tags": [
+      "remotion",
+      "code-animation",
+      "motion-design",
+      "deepseek-harness",
+      "dsh-skill"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Akillll-DuoHe/fy-code-animation"
+  },
   "AlaaAttya/software-architect-roadmap": {
     "category": "learn",
     "created_at": "2018-04-16",
