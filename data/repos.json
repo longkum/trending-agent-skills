@@ -26421,6 +26421,28 @@
     "track": "skills",
     "url": "https://github.com/ayghri/i-have-adhd"
   },
+  "b-editor/beutl": {
+    "category": "media",
+    "created_at": "2020-10-27",
+    "description": "Motion graphics & video compositing software where humans and AI agents edit the same timeline.",
+    "first_seen": "2026-12-09",
+    "gain_7d": 0,
+    "homepage": "https://beutl.beditor.net",
+    "last_refreshed": "2026-12-09",
+    "stars": 1253,
+    "summary": "开源免费视频剪辑与合成软件：人类与 AI agent 在同一时间轴上剪辑，关键帧、节点图、特效与着色器，支持 MCP，跨 Windows/macOS/Linux。",
+    "summary_en": "Free open-source video editing and compositing software where humans and AI agents edit the same timeline, with keyframes, node graphs, effects and shaders, MCP support, for Windows, macOS and Linux.",
+    "summary_v": 2,
+    "tags": [
+      "video-editing",
+      "compositing",
+      "motion-graphics",
+      "ffmpeg",
+      "mcp"
+    ],
+    "track": "ai",
+    "url": "https://github.com/b-editor/beutl"
+  },
   "babygoton/WorkDaddy": {
     "category": "assistant",
     "created_at": "2026-08-18",
@@ -40370,6 +40392,28 @@
     "track": "ai",
     "url": "https://github.com/heygen-com/hyperframes"
   },
+  "heygen-com/skills": {
+    "category": "skills",
+    "created_at": "2026-01-22",
+    "description": "HeyGen AI agent skills — avatar creation and video production via the v3 Video Agent pipeline",
+    "first_seen": "2026-12-09",
+    "gain_7d": 0,
+    "homepage": "https://developers.heygen.com/docs/quick-start",
+    "last_refreshed": "2026-12-09",
+    "stars": 594,
+    "summary": "HeyGen 官方 AI agent 技能：让 agent 通过 v3 Video Agent 流程创建数字人形象并生成视频，支持 Claude Code、Codex、Cursor 等。",
+    "summary_en": "HeyGen's official AI agent skills for avatar creation and video production via the v3 Video Agent pipeline, working with Claude Code, OpenClaw, Codex, Cursor and other coding agents.",
+    "summary_v": 2,
+    "tags": [
+      "heygen",
+      "avatar-video",
+      "video",
+      "claude-code",
+      "openclaw"
+    ],
+    "track": "skills",
+    "url": "https://github.com/heygen-com/skills"
+  },
   "heyixuan2/bambu-studio-ai": {
     "category": "design",
     "created_at": "2026-03-02",
@@ -42630,6 +42674,50 @@
     ],
     "track": "ai",
     "url": "https://github.com/jackwener/OpenCLI"
+  },
+  "jackwener/xhs-cli": {
+    "category": "marketing",
+    "created_at": "2026-03-04",
+    "description": "小红书命令行工具 — 搜索、阅读、点赞、收藏、评论，全在终端完成 | Xiaohongshu CLI",
+    "first_seen": "2026-12-09",
+    "gain_7d": 0,
+    "homepage": null,
+    "last_refreshed": "2026-12-09",
+    "stars": 714,
+    "summary": "小红书命令行工具：用浏览器真实操作在终端搜索笔记、看主页、点赞收藏评论与发布图文笔记，支持扫码登录。",
+    "summary_en": "A Xiaohongshu command-line tool driving the real browser from the terminal to search notes, view profiles, like, save, comment and publish image-text notes, with QR-code login.",
+    "summary_v": 2,
+    "tags": [
+      "xiaohongshu",
+      "rednote",
+      "cli",
+      "terminal",
+      "xhs"
+    ],
+    "track": "ai",
+    "url": "https://github.com/jackwener/xhs-cli"
+  },
+  "jackwener/xiaohongshu-cli": {
+    "category": "marketing",
+    "created_at": "2026-03-08",
+    "description": "A CLI for Xiaohongshu (小红书) — search, read, interact via reverse-engineered API",
+    "first_seen": "2026-12-09",
+    "gain_7d": 0,
+    "homepage": null,
+    "last_refreshed": "2026-12-09",
+    "stars": 2770,
+    "summary": "小红书终端 CLI：供人类与 AI agent 通过逆向 API 搜索、阅读、评论、互动与发布笔记，输出结构化 YAML/JSON，支持 MCP 与 Claude Code。",
+    "summary_en": "A terminal-first Xiaohongshu CLI for humans and AI agents: search, read, comment, interact and publish via a reverse-engineered API with structured YAML/JSON output, MCP support and Claude Code integration.",
+    "summary_v": 2,
+    "tags": [
+      "xiaohongshu",
+      "rednote",
+      "mcp",
+      "cli",
+      "claude-code"
+    ],
+    "track": "ai",
+    "url": "https://github.com/jackwener/xiaohongshu-cli"
   },
   "jacob-bd/gemini-notebook-mcp-cli": {
     "category": "mcp",

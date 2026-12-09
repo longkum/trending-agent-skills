@@ -4,13 +4,13 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2354 repos tracked**, Skills 1431, AI 923, Total stars 37,069,619, Updated 2026-12-09
+**2358 repos tracked**, Skills 1432, AI 926, Total stars 37,074,950, Updated 2026-12-09
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
 Raw data: [`data/repos.json`](data/repos.json)
 
-## Skills (1431)
+## Skills (1432)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -1253,6 +1253,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [Arindam200/cc-lens](https://github.com/Arindam200/cc-lens) | 599 | 2026-03-14 | A local analytics dashboard for Claude Code — no cloud, no telemetry.<br>Claude Code 的本地分析仪表盘：不走云端、无遥测，面向想本地查看自己 Claude Code 使用情况的开发者。 |
 | [sbhooley/ainativelang](https://github.com/sbhooley/ainativelang) | 597 | 2026-03-10 | AINL helps turn AI from 'a smart conversation' into 'a structured worker': a compact, graph-canonical, AI-native programming system for teams building multi-step AI workflows that need state and memory, tool use, repeatable execution, validation, and control.<br>AINL：把 AI 从“聪明对话”变成“结构化工人”的 AI 原生编程系统，面向需要多步骤、状态与记忆、工具调用、可重复执行、校验与控制的团队级 AI 工作流，号称降低对长提示词循环的依赖。 |
 | [threerocks/article2media](https://github.com/threerocks/article2media) | 596 | 2026-11-08 | Claude Code / Codex skills that turn an article or video (Douyin, Bilibili, YouTube via transcript) into Xiaohongshu cards, long images, WeChat layouts and AI-voiced short videos.<br>把一篇文章或一条视频（抖音、B 站、YouTube 先转文字）做成小红书图文、长图、公众号排版和 AI 配音口播视频的 Claude Code / Codex skill。 |
+| [heygen-com/skills](https://github.com/heygen-com/skills) | 594 | 2026-01-22 | HeyGen's official AI agent skills for avatar creation and video production via the v3 Video Agent pipeline, working with Claude Code, OpenClaw, Codex, Cursor and other coding agents.<br>HeyGen 官方 AI agent 技能：让 agent 通过 v3 Video Agent 流程创建数字人形象并生成视频，支持 Claude Code、Codex、Cursor 等。 |
 | [microsoft/DebugMCP](https://github.com/microsoft/DebugMCP) | 593 | 2025-09-30 | Gives a VS Code agent a real debugger: breakpoints, stepping and inspection.<br>给 VS Code 智能体一个真正的调试器：断点、单步、变量检查，让 AI 像开发者一样调试代码。 |
 | [jnMetaCode/ai-shortfilm-prompts](https://github.com/jnMetaCode/ai-shortfilm-prompts) | 590 | 2026-05-18 | A Claude Code skill that turns any idea into a cinematic, model-ready video prompt for Sora, Kling, Veo and Seedance — 21 genre templates, a five-stage structure, eval-tested.<br>把任意想法变成电影感、可直接用于模型的视频提示词的 Claude Code Skill：支持 Sora、Kling、Veo、Seedance，21 个类型模板、五段式结构，经过评估测试，面向 AI 短片创作者。 |
 | [Austin1serb/Anthropic-Leaked-Source-Code](https://github.com/Austin1serb/Anthropic-Leaked-Source-Code) | 589 | 2026-04-01 | A repository presenting itself as the full leaked source code of Claude, for researchers and onlookers to inspect.<br>声称收录泄露的 Claude 完整源代码，供研究者与围观者查看核对。 |
@@ -1446,7 +1447,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [Anil-matcha/awesome-muse-connectors](https://github.com/Anil-matcha/awesome-muse-connectors) | 43 | 2024-04-10 | A source-backed catalog of Meta Muse integrations and community connector skills, with notes on each integration's capabilities, authentication, and permissions, helping users choose the right Muse connector.<br>一份有来源依据的 Meta Muse 集成与社区连接器技能目录，附带各集成能力、认证与权限说明，帮用户挑选合适的 Muse 连接器。 |
 | [cactus-compute/needle](https://github.com/cactus-compute/needle) | 3 | 2026-02-24 | Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.<br>面向手机、可穿戴设备、智能家居、机器人等微型设备的自动化基础模型：2-bit 量化、仅 8–29 MB，支持工具调用、语音识别、结构化抽取与向量嵌入。 |
 
-## AI (923)
+## AI (926)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -2245,6 +2246,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [Ephemeral-AI-Lab/layerfs](https://github.com/Ephemeral-AI-Lab/layerfs) | 2,821 | 2026-08-10 | A filesystem giving every agent a complete writable workspace over shared committed history without copying the base, letting agents work in parallel and commit changes as deduplicated checkpoints that can be branched, rewound or merged.<br>为 Agent 提供临时工作区与持久共享历史的文件系统：每个 Agent 在共享已提交历史之上获得完整可写工作区，无需复制基底，并行工作后把改动提交为去重检查点，可分支、回退或合并。 |
 | [1lck/Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) | 2,817 | 2026-08-02 | A lightweight, cross-platform IDE for the AI era, with on-demand tools and services — for developers who want a fast, AI-first development environment.<br>AI 时代的轻量跨平台 IDE，按需提供工具与服务，适合想要轻快、AI 优先开发环境的开发者。 |
 | [syv-ai/HyperQwen](https://github.com/syv-ai/HyperQwen) | 2,793 | 2026-08-15 | Serve large Qwen models fast on the GPUs you actually own: Qwen3 8-27B on a single 24 GB card with vLLM patches, a requant pipeline and benchmarks — 127 tok/s single-user, about 1,035 tok/s at 64 concurrent, 150k-262k context — for users self-hosting large models locally.<br>让大 Qwen 模型在自己已有的 GPU 上跑得更快：单张 24GB 显卡跑 Qwen3 8–27B，配 vLLM 补丁、重参数化管线与基准测试，单用户 127 tok/s、64 并发约 1035 tok/s、上下文 15–26 万 token，适合本地部署大模型的玩家。 |
+| [jackwener/xiaohongshu-cli](https://github.com/jackwener/xiaohongshu-cli) | 2,770 | 2026-03-08 | A terminal-first Xiaohongshu CLI for humans and AI agents: search, read, comment, interact and publish via a reverse-engineered API with structured YAML/JSON output, MCP support and Claude Code integration.<br>小红书终端 CLI：供人类与 AI agent 通过逆向 API 搜索、阅读、评论、互动与发布笔记，输出结构化 YAML/JSON，支持 MCP 与 Claude Code。 |
 | [glanderness/BeefTV](https://github.com/glanderness/BeefTV) | 2,726 | 2026-09-24 | Lightweight AI-native video creation workspace with an infinite canvas where an agent, skills and workflows connect ideas, models and assets from storyboard to final cut.<br>面向 AI 时代的轻量视频创作工作台：在无限画布中和 BeefTV Agent 一起连接创意、模型与素材，用 Skills 和工作流复用流程，从分镜到成片持续迭代。 |
 | [1c7/Translate-Subtitle-File](https://github.com/1c7/Translate-Subtitle-File) | 2,641 | 2017-12-17 | Zimoo subtitle translator for .srt/.ass/.vtt files, web and desktop, using DeepSeek, Gemini, GPT and other LLMs with your own API key.<br>译幕 Zimoo：字幕翻译工具，支持 srt/ass/vtt，网页版加桌面版，接入 DeepSeek、Gemini、GPT 等大模型，用户自配 API Key 降低成本，适合字幕组和看外语视频的人。 |
 | [yibie/awesome-jev](https://github.com/yibie/awesome-jev) | 2,637 | 2026-09-17 | A curated list of public projects, integrations and discussions built on Jev — TypeSafe AI's System One model for typed decisions — for developers following the Jev ecosystem.<br>基于 Jev（TypeSafe AI 的类型化决策 System One 模型）搭建的公开项目、集成与讨论精选清单，适合关注 Jev 生态的开发者。 |
@@ -2294,6 +2296,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [mlightcad/cad-viewer](https://github.com/mlightcad/cad-viewer) | 1,290 | 2025-10-10 | A fully browser-based DWG/DXF viewer, comparison and editing tool that needs no backend server.<br>纯浏览器运行的 DWG/DXF 查看与编辑器，不需要后端服务器，可看图、对比、改图。 |
 | [tmwgsicp/wechat-download-api](https://github.com/tmwgsicp/wechat-download-api) | 1,271 | 2026-02-23 | Open-source WeChat Official Account article fetcher and RSS subscription API: subscribe to any account to auto-pull full articles into RSS feeds, export in 7 formats (Markdown, Word, PDF and more), with a built-in MCP server so Claude and other AI clients can search and subscribe directly.<br>开源微信公众号文章获取与 RSS 订阅 API：订阅任意公众号自动拉取全文并生成 RSS，支持一键导出 Markdown/Word/PDF 等 7 种格式，内置 MCP 服务供 Claude 等 AI 客户端直接搜索订阅。 |
 | [jingcheng-chen/rhinomcp](https://github.com/jingcheng-chen/rhinomcp) | 1,257 | 2025-03-22 | An MCP server connecting Rhino 3D and Grasshopper to AI agents, so Claude or Cursor can model geometry, read documents and build Grasshopper definitions via chat.<br>把犀牛 Rhino 3D 和 Grasshopper 接到 AI agent 的 MCP 服务：用聊天让 Claude、Cursor 建模、读文档、搭 Grasshopper 定义。 |
+| [b-editor/beutl](https://github.com/b-editor/beutl) | 1,253 | 2020-10-27 | Free open-source video editing and compositing software where humans and AI agents edit the same timeline, with keyframes, node graphs, effects and shaders, MCP support, for Windows, macOS and Linux.<br>开源免费视频剪辑与合成软件：人类与 AI agent 在同一时间轴上剪辑，关键帧、节点图、特效与着色器，支持 MCP，跨 Windows/macOS/Linux。 |
 | [sgaofen/humanizer-local-model](https://github.com/sgaofen/humanizer-local-model) | 1,210 | 2026-09-11 | Local 12B model that rewrites AI-written English and Chinese drafts (emails, essays, reports) to read like a person wrote them while keeping the facts, available as GGUF.<br>本地运行的 12B 改写模型：把 AI 写的邮件、文章、报告等中英文草稿改得像人写的，同时保留事实，提供 GGUF 量化版。 |
 | [jipraks/yt-short-clipper](https://github.com/jipraks/yt-short-clipper) | 1,123 | 2026-01-15 | Windows desktop app turning long YouTube videos into 9:16 clips with AI highlights, face-tracking reframe and word-by-word captions.<br>Windows 桌面应用 Cuplik：把 YouTube 长视频切成 9:16 短片，AI 找高光、人脸跟踪竖屏重构、逐字字幕。 |
 | [looplj/reveric](https://github.com/looplj/reveric) | 1,102 | 2026-10-22 | Reveric: an agent-native desktop workbench for AI novels and short dramas, from writing to finished video, with an infinite canvas.<br>幻界：agent 原生的 AI 小说与短剧桌面创作工作台，从写小说一路做到成片，带无限画布。 |
@@ -2326,6 +2329,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [anymouschina/TapCanvas](https://github.com/anymouschina/TapCanvas) | 738 | 2025-11-11 | Agent-native infinite canvas (community edition) for AI film and manga-drama production, keeping scripts, assets, storyboards, images, video and final cut in one traceable workflow.<br>面向 AI 影视与漫剧生产的 Agent 原生无限画布（社区版）：把脚本、角色场景资产、分镜、图像、视频和成片放进同一可追溯工作流，主打一键成片 agent。 |
 | [KitionAI/kition](https://github.com/KitionAI/kition) | 722 | 2026-07-25 | A desktop workspace bundling 16 professional editors (docs, sheets, slides, 3D/CAD, photo, whiteboard and more) that you and your AI agent edit together.<br>桌面工作区套件：16 种专业编辑器（文档、表格、PPT、3D/CAD、图片、白板等）放在一起，你和 AI agent 可以同时编辑同一文件。 |
 | [raojiacui/prompt-lens](https://github.com/raojiacui/prompt-lens) | 722 | 2026-03-17 | PromptLens reverse-engineers AI video prompts from reference videos with shot detection, per-shot analysis and dialogue extraction.<br>PromptLens：从参考视频反推 AI 视频提示词，自动拆镜、逐镜解读并提取台词文案，可粘贴抖音/TikTok/B 站链接。 |
+| [jackwener/xhs-cli](https://github.com/jackwener/xhs-cli) | 714 | 2026-03-04 | A Xiaohongshu command-line tool driving the real browser from the terminal to search notes, view profiles, like, save, comment and publish image-text notes, with QR-code login.<br>小红书命令行工具：用浏览器真实操作在终端搜索笔记、看主页、点赞收藏评论与发布图文笔记，支持扫码登录。 |
 | [lycohana/BiliSum](https://github.com/lycohana/BiliSum) | 704 | 2026-04-04 | AI video summarizer and knowledge base for Bilibili, YouTube and local videos with transcription, summaries, notes, mind maps and local RAG Q&A, plus CLI and skills.<br>为 B 站、YouTube 和本地视频做 AI 摘要与知识库：自动转写、总结、图文笔记、思维导图和 RAG 问答，数据存本地，提供 CLI 与 Skills。 |
 | [aqm857886159/Nomi](https://github.com/aqm857886159/Nomi) | 677 | 2026-05-04 | Open-source AI video workbench: bring any model or local ComfyUI and let Claude Code/Codex/Cursor direct storyboards over MCP.<br>开源 AI 视频工作台，接任意模型或本地 ComfyUI，由 Claude Code/Codex/Cursor 通过 MCP 指挥分镜、参考图到成片。 |
 | [jeszhou/overlay-studio](https://github.com/jeszhou/overlay-studio) | 673 | 2026-09-01 | Local editor that adds motion-graphics overlays to talking-head videos: AI arranges cards from timed subtitles, everything stays editable, and transparent MOV/WebM exports go into JianYing.<br>给口播视频加动效层的本地编辑台：AI 读带时间码的字幕稿自动编排动效卡，元素都可手改，导出透明 MOV/WebM 叠进剪映，原片不压。 |
