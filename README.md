@@ -4,13 +4,13 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2359 repos tracked**, Skills 1432, AI 927, Total stars 37,328,399, Updated 2026-12-10
+**2363 repos tracked**, Skills 1433, AI 930, Total stars 37,332,589, Updated 2026-12-10
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
 Raw data: [`data/repos.json`](data/repos.json)
 
-## Skills (1432)
+## Skills (1433)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -1341,6 +1341,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [lzwme/finance-quant-skills](https://github.com/lzwme/finance-quant-skills) | 502 | 2026-03-25 | Agent skills for A-share quantitative trading, covering AKShare and BaoStock data, Backtrader backtesting and AKQuant strategy development.<br>A 股量化交易 agent skill 合集：覆盖 AKShare、BaoStock 数据、Backtrader 回测、AKQuant 策略开发等框架的用法。 |
 | [masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | 502 | 2026-10-05 | A prompt-engineering workflow skill for Muse's built-in video generation: six-part prompt templates, multi-segment stitching and frame verification, with a case library.<br>Muse 内置视频生成的提示词工作流 Skill：六段式提示词模板，生成后多段拼接、抽帧验证，附实战案例库。 |
 | [ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 501 | 2026-10-26 | Agent workflow plugin for next-gen video creation, working with Claude Code, Codex, DeepSeek Harness and others.<br>面向下一代视频创作的 agent 工作流插件，可接入 Claude Code、Codex、DeepSeek Harness 等做视频生成。 |
+| [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) | 501 | 2026-11-04 | AI agent skills for YouTube research: find working niches, validate ideas, mine competitors and comments, audit channel monetization — a six-role YouTube agency in skill form, for Claude Code, Codex, Cursor and more.<br>YouTube 研究类 AI agent 技能集：找爆款赛道、验证选题、竞品与评论挖掘、频道变现审计等，相当于六人 YouTube 运营团队，支持 Claude Code、Codex、Cursor。 |
 | [boraoztunc/skills](https://github.com/boraoztunc/skills) | 500 | 2026-03-30 | Claude Code skills collection for copywriting (Ogilvy principles, copy editing, de-AI-ing prose), SEO, landing and pricing pages, plus frontend design and animation skills, some curated from other open-source skill repos.<br>Claude Code 技能合集：文案（Ogilvy 广告法、文案写作与校对、去 AI 味）、SEO、落地页与定价页，另含前端设计与动效技能，部分为精选收录的开源技能。 |
 | [duyunzhoudyz/dyz-med-paper-skills](https://github.com/duyunzhoudyz/dyz-med-paper-skills) | 500 | 2026-11-01 | 32 medical writing and research Agent Skills for Chinese doctors and medical graduate students: PubMed literature search, biostatistics, Chinese/English manuscript writing, journal selection, submission and revision, for Claude Code and Codex.<br>面向中国医生与医学研究生的医学论文写作 Agent Skills：32 个技能覆盖 PubMed 文献检索、统计分析、中英论文写作、选刊投稿与审稿修回，适用于 Claude Code 与 Codex。 |
 | [fcakyon/phd-skills](https://github.com/fcakyon/phd-skills) | 495 | 2026-03-11 | PhD research skills for Claude Code covering paper reproduction, experiment design, paper review, result comparison, and more, for doctoral researchers.<br>面向博士研究的 Claude Code Skill 集，覆盖论文复现、实验设计、论文评审与结果对比等环节，适合做科研的博士生与研究人员。 |
@@ -1447,7 +1448,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [Anil-matcha/open-agent-connector](https://github.com/Anil-matcha/open-agent-connector) | 3 | 2024-06-06 | An open-source, self-hosted alternative to Composio, Nango, Merge.dev and Arcade.dev for AI agent integrations, running GitHub, Slack, Hacker News and custom HTTP actions over MCP or REST, for developers self-hosting an agent integration gateway.<br>开源自托管的 AI Agent 集成平台，对标 Composio、Nango、Merge.dev 与 Arcade.dev，通过 MCP 或 REST 运行 GitHub、Slack、Hacker News 与自定义 HTTP 操作，适合自建 Agent 集成网关的开发者。 |
 | [cactus-compute/needle](https://github.com/cactus-compute/needle) | 3 | 2026-02-24 | Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.<br>面向手机、可穿戴设备、智能家居、机器人等微型设备的自动化基础模型：2-bit 量化、仅 8–29 MB，支持工具调用、语音识别、结构化抽取与向量嵌入。 |
 
-## AI (927)
+## AI (930)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -2281,6 +2282,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 1,760 | 2026-11-22 | AI-native local-first screen recorder with transcription, so both people and AI agents can understand the recording.<br>AI 原生录屏工具：录屏加讲解，自动转写，分享对象和 AI agent 都能读懂录像内容，本地优先。 |
 | [cyber-xiaoya/cyber-xiaoya-live](https://github.com/cyber-xiaoya/cyber-xiaoya-live) | 1,733 | 2026-10-24 | Cyber Xiaoya Live: a component-based digital-human livestream project on Vidu s2 with TTS and danmaku interaction.<br>赛博小雅直播版：基于 Vidu s2 的组件化数字人直播项目，带 TTS 和弹幕互动，用于抖音/B 站等直播。 |
 | [sirioberati/Genjustsu-Open-Source-Workflow](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) | 1,718 | 2026-10-06 | Open-source AI video replacement workflow by TEIN combining depth maps, SAM segmentation, face meshes and audio to swap characters and objects with Seedance, with a local web UI.<br>TEIN 开源的 AI 视频替换工作流：结合深度图、SAM 分割、人脸网格和音频处理，用 Seedance 替换视频中的人物与物体，附本地 Web UI 和 Agent 辅助配置。 |
+| [869413421/ai-moive-studio](https://github.com/869413421/ai-moive-studio) | 1,684 | 2025-11-10 | Open-source AI video creation studio (AICON): build infinite-canvas workflows in natural language, from script breakdown and storyboards to asset generation, video synthesis and Bilibili distribution, self-hostable via Docker.<br>开源 AI 视频创作工作台 AICON：自然语言搭建无限画布工作流，从剧本拆解、分镜、素材生成到视频合成与 B 站分发一站式完成，支持 Docker 自部署。 |
 | [karust/openserp](https://github.com/karust/openserp) | 1,635 | 2023-06-23 | Self-hosted web search for AI agents and SEO, rendering Google, Bing, Baidu and more in a real browser with Markdown output via API, CLI and MCP.<br>自托管搜索 API，用真实浏览器抓 Google、Bing、百度等结果并转成 Markdown，供 AI agent 和 SEO 查排名，支持 MCP。 |
 | [MiniMax-AI/MiniMax-MCP](https://github.com/MiniMax-AI/MiniMax-MCP) | 1,616 | 2025-04-10 | Official MiniMax MCP server exposing text-to-speech, voice cloning, image generation and video generation APIs to AI clients.<br>MiniMax 官方 MCP 服务，让 AI 客户端直接调用语音合成、声音克隆、图片生成和视频生成接口。 |
 | [JayWebtech/autoshorts](https://github.com/JayWebtech/autoshorts) | 1,607 | 2026-06-22 | A local-first desktop app that turns long-form video or audio into 9:16 vertical short-clip candidates with AI viral-moment ranking.<br>本地优先的桌面应用，把长视频或音频剪成 9:16 竖版短视频候选，用 AI 给高光片段排序，给做短视频的创作者。 |
@@ -2299,6 +2301,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [jingcheng-chen/rhinomcp](https://github.com/jingcheng-chen/rhinomcp) | 1,257 | 2025-03-22 | An MCP server connecting Rhino 3D and Grasshopper to AI agents, so Claude or Cursor can model geometry, read documents and build Grasshopper definitions via chat.<br>把犀牛 Rhino 3D 和 Grasshopper 接到 AI agent 的 MCP 服务：用聊天让 Claude、Cursor 建模、读文档、搭 Grasshopper 定义。 |
 | [b-editor/beutl](https://github.com/b-editor/beutl) | 1,253 | 2020-10-27 | Free open-source video editing and compositing software where humans and AI agents edit the same timeline, with keyframes, node graphs, effects and shaders, MCP support, for Windows, macOS and Linux.<br>开源免费视频剪辑与合成软件：人类与 AI agent 在同一时间轴上剪辑，关键帧、节点图、特效与着色器，支持 MCP，跨 Windows/macOS/Linux。 |
 | [sgaofen/humanizer-local-model](https://github.com/sgaofen/humanizer-local-model) | 1,210 | 2026-09-11 | Local 12B model that rewrites AI-written English and Chinese drafts (emails, essays, reports) to read like a person wrote them while keeping the facts, available as GGUF.<br>本地运行的 12B 改写模型：把 AI 写的邮件、文章、报告等中英文草稿改得像人写的，同时保留事实，提供 GGUF 量化版。 |
+| [powerlive-io/bili-shadowreplay](https://github.com/powerlive-io/bili-shadowreplay) | 1,163 | 2023-04-08 | Live-streaming clip tool for Bilibili, Douyin, TikTok and more: AI summarizes live content and recommends highlight clips, with local subtitle recognition and auto-clipping, finishing edit-to-publish in minutes.<br>多平台直播边录边剪工具：B 站/抖音/TikTok 等直播 AI 总结内容并推荐精彩片段，本地字幕识别、自动切片，几分钟内完成剪辑投稿。 |
 | [jipraks/yt-short-clipper](https://github.com/jipraks/yt-short-clipper) | 1,123 | 2026-01-15 | Windows desktop app turning long YouTube videos into 9:16 clips with AI highlights, face-tracking reframe and word-by-word captions.<br>Windows 桌面应用 Cuplik：把 YouTube 长视频切成 9:16 短片，AI 找高光、人脸跟踪竖屏重构、逐字字幕。 |
 | [looplj/reveric](https://github.com/looplj/reveric) | 1,102 | 2026-10-22 | Reveric: an agent-native desktop workbench for AI novels and short dramas, from writing to finished video, with an infinite canvas.<br>幻界：agent 原生的 AI 小说与短剧桌面创作工作台，从写小说一路做到成片，带无限画布。 |
 | [alfredxw/denova](https://github.com/alfredxw/denova) | 1,071 | 2026-05-19 | An all-in-one AI workbench for novel writing and role-playing with built-in agents, skills, subagents, image generation and versioning.<br>小说写作与 AI 角色扮演一体化创作平台，内置 agents、skills、子 agent 协作、图像生成和版本管理。 |
@@ -2313,6 +2316,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [lidge-ai/ima2-gen](https://github.com/lidge-ai/ima2-gen) | 924 | 2026-04-21 | Local-first image and video generation runtime and studio unifying GPT, Grok, Gemini, NovelAI and ComfyUI with reproducible workflows, usable via browser, Mac app, CLI or MCP.<br>本地优先的图像与视频生成运行时和工作室：统一调用 GPT、Grok、Gemini、NovelAI、ComfyUI 等，可复现工作流，支持浏览器、Mac 应用、CLI 和交给编码 Agent（MCP）。 |
 | [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai) | 886 | 2026-11-03 | Local Windows bridge that lets an AI agent make pictures and videos with the machine's own Muse: hands a Muse session to ChatGPT, Claude, Cursor, Codex or n8n over REST, MCP and OAuth, with no cloud middleman and no per-seat fee.<br>本地 Windows 桥接工具，让 AI Agent 指挥本机 Muse 生成图片与视频：通过 REST、MCP、OAuth 把 Muse 会话交给 ChatGPT、Claude、Cursor、Codex 或 n8n，无云端中转、无按席位收费。 |
 | [flatkey-ai/flatkey-cli](https://github.com/flatkey-ai/flatkey-cli) | 866 | 2026-07-17 | Flatkey CLI for generating images, video, audio and text, plus credits and model discovery.<br>Flatkey 媒体生成命令行工具，可调用图片、视频、音频、文本生成模型并查询额度和模型。 |
+| [cartesiancs/cartcut](https://github.com/cartesiancs/cartcut) | 842 | 2022-08-26 | Open-source video editor for AI agents: layer-based editing, motion effects, audio mixing and extensions, with MCP support, built on the belief that open source can beat commercial tools.<br>面向 AI agent 的开源视频编辑器：图层式剪辑、动效、音混与扩展库，支持 MCP，宣称开源可超越商业剪辑工具。 |
 | [ronak-create/FableCut](https://github.com/ronak-create/FableCut) | 837 | 2026-07-06 | Zero-dependency browser video editor that AI agents can drive through a JSON timeline, MCP and REST.<br>零依赖浏览器视频编辑器，AI agent 可通过 JSON 时间线、MCP 和 REST 驱动剪辑。 |
 | [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator) | 827 | 2026-06-12 | Free self-hosted AI video generator: text/image to 4–12s 720P clips and multi-shot stories with free TTS narration and subtitles.<br>免费开源自托管 AI 视频生成器：文字/图片生成 4–12 秒 720P 片段和多镜头故事，附免费配音与字幕。 |
 | [swjybky/deepwrite](https://github.com/swjybky/deepwrite) | 819 | 2026-07-17 | DeepWrite: a local-first, source-available Harness agent dedicated to writing.<br>DeepWrite：专门用于写作的 Harness 智能体，本地优先的写作工作台。 |

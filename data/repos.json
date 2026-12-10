@@ -855,6 +855,28 @@
     "track": "ai",
     "url": "https://github.com/78/xiaozhi-esp32"
   },
+  "869413421/ai-moive-studio": {
+    "category": "media",
+    "created_at": "2025-11-10",
+    "description": "自然语言驱动的无限画布工作流 Agent，让 AI 视频创作第一次真正变成可编辑的工作流。   AICON 面向创作者，提供从剧本拆解、分镜生成、素材生成、视频合成到内容分发的一整套能力。   不是只给你一个输入框，而是让你用自然语言和无限画布一起驱动创作，把文本、图片、视频节点组织成完整链路，真正把“从灵感到   成片”放进一个系统里完成。",
+    "first_seen": "2026-12-10",
+    "gain_7d": 0,
+    "homepage": "https://aicon-studio.com",
+    "last_refreshed": "2026-12-10",
+    "stars": 1684,
+    "summary": "开源 AI 视频创作工作台 AICON：自然语言搭建无限画布工作流，从剧本拆解、分镜、素材生成到视频合成与 B 站分发一站式完成，支持 Docker 自部署。",
+    "summary_en": "Open-source AI video creation studio (AICON): build infinite-canvas workflows in natural language, from script breakdown and storyboards to asset generation, video synthesis and Bilibili distribution, self-hostable via Docker.",
+    "summary_v": 2,
+    "tags": [
+      "ai-video",
+      "text-to-video",
+      "video-generation",
+      "storyboard",
+      "infinite-canvas"
+    ],
+    "track": "ai",
+    "url": "https://github.com/869413421/ai-moive-studio"
+  },
   "917Dhj/DeepPaperNote": {
     "category": "coding",
     "created_at": "2026-03-21",
@@ -18936,6 +18958,28 @@
     "track": "ai",
     "url": "https://github.com/Tswoen/Paper-Agent"
   },
+  "TubeLabHQ/youtube-research-skills": {
+    "category": "marketing",
+    "created_at": "2026-11-04",
+    "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
+    "first_seen": "2026-12-10",
+    "gain_7d": 0,
+    "homepage": "https://tubelab.net/youtube-mcp",
+    "last_refreshed": "2026-12-10",
+    "stars": 501,
+    "summary": "YouTube 研究类 AI agent 技能集：找爆款赛道、验证选题、竞品与评论挖掘、频道变现审计等，相当于六人 YouTube 运营团队，支持 Claude Code、Codex、Cursor。",
+    "summary_en": "AI agent skills for YouTube research: find working niches, validate ideas, mine competitors and comments, audit channel monetization — a six-role YouTube agency in skill form, for Claude Code, Codex, Cursor and more.",
+    "summary_v": 2,
+    "tags": [
+      "youtube",
+      "youtube-research",
+      "agent-skills",
+      "claude-code",
+      "content-marketing"
+    ],
+    "track": "skills",
+    "url": "https://github.com/TubeLabHQ/youtube-research-skills"
+  },
   "Twigpine/openclaude": {
     "category": "other",
     "created_at": "2026-04-01",
@@ -29095,6 +29139,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/career-ops-hq/career-ops"
+  },
+  "cartesiancs/cartcut": {
+    "category": "media",
+    "created_at": "2022-08-26",
+    "description": "Video Editor for AI agents, built on the belief that open source can beat commercial tools",
+    "first_seen": "2026-12-10",
+    "gain_7d": 0,
+    "homepage": "https://cartesiancs.com/cartcut",
+    "last_refreshed": "2026-12-10",
+    "stars": 842,
+    "summary": "面向 AI agent 的开源视频编辑器：图层式剪辑、动效、音混与扩展库，支持 MCP，宣称开源可超越商业剪辑工具。",
+    "summary_en": "Open-source video editor for AI agents: layer-based editing, motion effects, audio mixing and extensions, with MCP support, built on the belief that open source can beat commercial tools.",
+    "summary_v": 2,
+    "tags": [
+      "video-editor",
+      "ffmpeg",
+      "mcp",
+      "electron",
+      "typescript"
+    ],
+    "track": "ai",
+    "url": "https://github.com/cartesiancs/cartcut"
   },
   "casdoor/casdoor": {
     "category": "other",
@@ -57773,6 +57839,28 @@
     ],
     "track": "ai",
     "url": "https://github.com/potpie-ai/potpie"
+  },
+  "powerlive-io/bili-shadowreplay": {
+    "category": "media",
+    "created_at": "2023-04-08",
+    "description": "直播实时切片工具，直播内容 AI 总结与片段推荐，本地字幕识别，自动切片，内置投稿",
+    "first_seen": "2026-12-10",
+    "gain_7d": 0,
+    "homepage": "http://bsr.powerlive.io/",
+    "last_refreshed": "2026-12-10",
+    "stars": 1163,
+    "summary": "多平台直播边录边剪工具：B 站/抖音/TikTok 等直播 AI 总结内容并推荐精彩片段，本地字幕识别、自动切片，几分钟内完成剪辑投稿。",
+    "summary_en": "Live-streaming clip tool for Bilibili, Douyin, TikTok and more: AI summarizes live content and recommends highlight clips, with local subtitle recognition and auto-clipping, finishing edit-to-publish in minutes.",
+    "summary_v": 2,
+    "tags": [
+      "bilibili",
+      "live-streaming",
+      "tauri",
+      "rust",
+      "svelte"
+    ],
+    "track": "ai",
+    "url": "https://github.com/powerlive-io/bili-shadowreplay"
   },
   "prest/prest": {
     "category": "other",
