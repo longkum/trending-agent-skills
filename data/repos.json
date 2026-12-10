@@ -67247,32 +67247,6 @@
     "track": "skills",
     "url": "https://github.com/vastsa/PI-Desktop"
   },
-  "vectorize-io/hindsight": {
-    "category": "agent",
-    "created_at": "2025-10-30",
-    "description": "Hindsight: Agent Memory That Learns",
-    "first_seen": "2026-10-17",
-    "gain_7d": 0,
-    "homepage": "https://hindsight.vectorize.io/",
-    "last_refreshed": "2026-11-02",
-    "stars": 57773,
-    "summary": "让智能体“学会”而非只“记住”的记忆系统：从经验中提炼可复用的知识，使智能体随时间越用越聪明，面向构建长期学习型智能体的开发者。",
-    "summary_en": "An agent memory system built for agents that learn, not just remember — it distills experience into reusable knowledge so agents get smarter over time.",
-    "summary_v": 2,
-    "tags": [
-      "agentic-ai",
-      "ai-memory",
-      "memory"
-    ],
-    "topics": [
-      "agentic-ai",
-      "agents",
-      "ai-memory",
-      "memory"
-    ],
-    "track": "ai",
-    "url": "https://github.com/vectorize-io/hindsight"
-  },
   "velobase/velobase-harness": {
     "category": "coding",
     "created_at": "2026-04-07",

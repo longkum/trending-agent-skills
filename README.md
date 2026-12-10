@@ -4,7 +4,7 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2360 repos tracked**, Skills 1432, AI 928, Total stars 37,386,172, Updated 2026-12-10
+**2359 repos tracked**, Skills 1432, AI 927, Total stars 37,328,399, Updated 2026-12-10
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
@@ -1447,7 +1447,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [Anil-matcha/open-agent-connector](https://github.com/Anil-matcha/open-agent-connector) | 3 | 2024-06-06 | An open-source, self-hosted alternative to Composio, Nango, Merge.dev and Arcade.dev for AI agent integrations, running GitHub, Slack, Hacker News and custom HTTP actions over MCP or REST, for developers self-hosting an agent integration gateway.<br>开源自托管的 AI Agent 集成平台，对标 Composio、Nango、Merge.dev 与 Arcade.dev，通过 MCP 或 REST 运行 GitHub、Slack、Hacker News 与自定义 HTTP 操作，适合自建 Agent 集成网关的开发者。 |
 | [cactus-compute/needle](https://github.com/cactus-compute/needle) | 3 | 2026-02-24 | Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.<br>面向手机、可穿戴设备、智能家居、机器人等微型设备的自动化基础模型：2-bit 量化、仅 8–29 MB，支持工具调用、语音识别、结构化抽取与向量嵌入。 |
 
-## AI (928)
+## AI (927)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -1559,7 +1559,6 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 59,222 | 2026-01-25 | Local-first open-source AI voice studio — clone voices from a few seconds of audio across 8 TTS engines and 23 languages, with global-hotkey dictation, Whisper transcription and a multi-track stories editor. A REST API and MCP server let any agent speak in a voice you've cloned.<br>本地优先的开源 AI 语音工作室：8 个 TTS 引擎、23 种语言，几秒音频即可克隆声音，另有全局热键听写、Whisper 转写与多音轨故事编辑器；提供 REST API 与 MCP 服务器，可让任何 agent 用克隆的声音说话。 |
 | [pathwaycom/serviette](https://github.com/pathwaycom/serviette) | 58,735 | 2023-07-19 | A no-code RAG server — point it at a folder of documents with one YAML config and two commands give you a cited Q&A chat and REST API. Document edits sync into answers within seconds, with 8 vector-database backends.<br>零代码 RAG 服务器：指一个文档文件夹、一个 YAML 配置，两条命令就得到带引用的问答聊天与 REST API；文档增删改几秒内同步到答案，支持 8 种向量数据库。 |
 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | 58,277 | 2019-04-08 | An open-source, agent-first backend cloud that bundles Auth, Databases, Storage, Functions, Messaging, Hosting and Realtime in one platform, with a built-in MCP server and self-hosting support for developers and AI coding agents.<br>开源的 agent 优先后端云平台，一站式提供认证、数据库、存储、函数、消息、托管与实时能力，内置 MCP 服务器，可自托管或用云端，面向开发者与 AI 编程助手。 |
-| [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) | 57,773 | 2025-10-30 | An agent memory system built for agents that learn, not just remember — it distills experience into reusable knowledge so agents get smarter over time.<br>让智能体“学会”而非只“记住”的记忆系统：从经验中提炼可复用的知识，使智能体随时间越用越聪明，面向构建长期学习型智能体的开发者。 |
 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 57,232 | 2025-07-01 | Wraps Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code and Devin CLI accounts into an OpenAI/Gemini/Claude/Codex-compatible API service, letting you call Gemini, GPT, Grok and Claude models through those CLIs' free quotas.<br>把 Antigravity、ChatGPT Codex、Claude Code、Grok Build、Muse Code、Devin 等 CLI 工具的账号包装成 OpenAI/Gemini/Claude/Codex 兼容 API 服务，可用各家 CLI 订阅的免费额度调 GPT、Gemini、Grok、Claude 系列模型。 |
 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 56,559 | 2026-09-24 | One-click local AI runtime for consumer hardware: install once and chat, code, and work with images locally on Windows, Linux, or Mac across NVIDIA, AMD, Intel, and Apple Silicon, with desktop and terminal apps and OpenAI/Anthropic-compatible APIs for coding tools like Claude Code and Codex.<br>本地大模型一键运行工具，面向普通消费级硬件用户：一键安装即可在 Windows、Linux、Mac 上本地聊天、编程和处理图片，支持 NVIDIA、AMD、Intel、Apple 全平台显卡，提供桌面与终端两种形态，并可通过兼容 API 接入 Claude Code、Codex 等编程工具。 |
 | [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) | 56,116 | 2025-08-25 | Microsoft's open-source family of frontier voice AI models: long-form ASR handling 60 minutes in one pass with speaker diarization and timestamps, multi-speaker TTS up to 90 minutes, plus a lightweight 0.5B real-time streaming TTS model.<br>微软开源的前沿语音 AI 模型家族，覆盖长音频语音识别（单次处理 60 分钟、带说话人分离与时间戳）与多说话人长文本转语音（最长 90 分钟），另有 0.5B 参数的实时流式 TTS 模型。 |
