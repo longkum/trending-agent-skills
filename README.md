@@ -4,7 +4,7 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2365 repos tracked**, Skills 1434, AI 931, Total stars 37,560,317, Updated 2026-12-11
+**2366 repos tracked**, Skills 1434, AI 932, Total stars 37,560,817, Updated 2026-12-11
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
@@ -1449,7 +1449,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [Anil-matcha/open-agent-connector](https://github.com/Anil-matcha/open-agent-connector) | 3 | 2024-06-06 | An open-source, self-hosted alternative to Composio, Nango, Merge.dev and Arcade.dev for AI agent integrations, running GitHub, Slack, Hacker News and custom HTTP actions over MCP or REST, for developers self-hosting an agent integration gateway.<br>开源自托管的 AI Agent 集成平台，对标 Composio、Nango、Merge.dev 与 Arcade.dev，通过 MCP 或 REST 运行 GitHub、Slack、Hacker News 与自定义 HTTP 操作，适合自建 Agent 集成网关的开发者。 |
 | [cactus-compute/needle](https://github.com/cactus-compute/needle) | 3 | 2026-02-24 | Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.<br>面向手机、可穿戴设备、智能家居、机器人等微型设备的自动化基础模型：2-bit 量化、仅 8–29 MB，支持工具调用、语音识别、结构化抽取与向量嵌入。 |
 
-## AI (931)
+## AI (932)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -2384,6 +2384,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [Hao0321/Editkin](https://github.com/Hao0321/Editkin) | 508 | 2026-09-23 | Local-first video editor with an editable timeline and shared EditGraph: AI tools prepare, audit, apply and render edit plans through structured commands and local MCP tools; the community source edition stops at the 0.15 preview, with 0.16+ as free proprietary software.<br>本地优先视频编辑器：可编辑时间线 + 共享 EditGraph，AI 工具通过结构化命令与本地 MCP 工具准备、审核、执行并渲染剪辑方案；社区源代码版停留在 0.15 预览版，0.16 起为免费专有软件。 |
 | [xpzouying/x-mcp](https://github.com/xpzouying/x-mcp) | 507 | 2025-10-21 | X-MCP: a Xiaohongshu automation assistant built on xiaohongshu-mcp that lets AI operate the creator center to publish notes.<br>X-MCP：小红书自动化助手（基于 xiaohongshu-mcp 的浏览器扩展版），让 AI 操作小红书创作中心发笔记。 |
 | [video-db/StreamRAG](https://github.com/video-db/StreamRAG) | 506 | 2024-01-16 | A video search and streaming agent: RAG-powered search and Q&A over video content, with ChatGPT and Claude integrations.<br>视频搜索与流式传输 Agent：基于 RAG 对视频内容做搜索与问答，支持 ChatGPT 与 Claude 集成。 |
+| [zrt-ai-lab/ViNote](https://github.com/zrt-ai-lab/ViNote) | 500 | 2025-10-23 | Open-source local-first video knowledge base: paste a Bilibili, YouTube or Douyin link to get a timestamped transcript with AI summaries, knowledge cards and mind maps; ask questions across videos and jump back to the exact clip, and export cards as Xiaohongshu share images.<br>开源本地优先的视频知识库：粘贴 B 站/YouTube/抖音链接，转成带时间轴的原文并出 AI 总结、知识卡片与思维导图，跨视频问答可一键回放原片出处，知识卡片能导出小红书分享图。 |
 
 ## How it works / 运作方式
 

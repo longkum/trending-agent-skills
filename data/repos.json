@@ -72901,6 +72901,28 @@
     "track": "skills",
     "url": "https://github.com/zjunlp/SkillNet"
   },
+  "zrt-ai-lab/ViNote": {
+    "category": "marketing",
+    "created_at": "2025-10-23",
+    "description": "ViNote 2.0 · Video to Everything｜开源、本地优先的视频知识库：B 站 / YouTube / 抖音视频转带时间轴原文，边转录边出 AI 总结，自动生成知识卡片与思维导图；BM25 + 向量混合检索跨视频问答，一句话精准定位到原片片段；DeepSeek Harness Agent 一句话全网找片。",
+    "first_seen": "2026-12-11",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-11",
+    "stars": 500,
+    "summary": "开源本地优先的视频知识库：粘贴 B 站/YouTube/抖音链接，转成带时间轴的原文并出 AI 总结、知识卡片与思维导图，跨视频问答可一键回放原片出处，知识卡片能导出小红书分享图。",
+    "summary_en": "Open-source local-first video knowledge base: paste a Bilibili, YouTube or Douyin link to get a timestamped transcript with AI summaries, knowledge cards and mind maps; ask questions across videos and jump back to the exact clip, and export cards as Xiaohongshu share images.",
+    "summary_v": 2,
+    "tags": [
+      "video-knowledge-base",
+      "bilibili",
+      "youtube",
+      "rag",
+      "faster-whisper"
+    ],
+    "track": "ai",
+    "url": "https://github.com/zrt-ai-lab/ViNote"
+  },
   "zscole/adversarial-spec": {
     "category": "other",
     "created_at": "2026-01-11",
