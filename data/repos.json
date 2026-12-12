@@ -15955,7 +15955,7 @@
   },
   "RVC-Boss/GPT-SoVITS": {
     "category": "media",
-    "created_at": "2024-01-14",
+    "created_at": "2026-11-23",
     "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
     "first_seen": "2026-10-26",
     "gain_7d": -64346,
