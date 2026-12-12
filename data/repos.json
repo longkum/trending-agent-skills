@@ -5468,6 +5468,28 @@
     "track": "skills",
     "url": "https://github.com/Dakkshin/after-effects-mcp"
   },
+  "DataTalksClub/production-ai-agents-for-media-generation": {
+    "category": "media",
+    "created_at": "2025-05-13",
+    "description": "Build production AI agents that generate images, video and audio on serverless GPUs. Free course. Apply 👇🏼",
+    "first_seen": "2026-12-12",
+    "gain_7d": 0,
+    "homepage": "https://datatalks.club/courses/production-ai-agents-generative-media",
+    "last_refreshed": "2026-12-12",
+    "stars": 500,
+    "summary": "DataTalks.Club 免费开源课程：在无服务器 GPU 上构建、扩缩与监控生成图片、视频、音频的生产级 AI agent，项目制，含 YouTube 讲座与作业，2026-11-16 开课。",
+    "summary_en": "Free open-source DataTalks.Club course on building, scaling and monitoring production AI agents that generate images, video and audio on serverless GPUs; project-based with YouTube lectures and homework, cohort started 2026-11-16.",
+    "summary_v": 2,
+    "tags": [
+      "video-generation",
+      "generative-ai",
+      "diffusion-models",
+      "serverless",
+      "course"
+    ],
+    "track": "ai",
+    "url": "https://github.com/DataTalksClub/production-ai-agents-for-media-generation"
+  },
   "DayuanJiang/next-ai-draw-io": {
     "category": "mcp",
     "created_at": "2025-03-23",
@@ -15529,6 +15551,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/Pluviobyte/saas-growth-agents"
+  },
+  "Pluviobyte/video-production-skills": {
+    "category": "media",
+    "created_at": "2026-06-26",
+    "description": "Reusable AI video production skills library for creation, recreation, motion design, openers, and QA.",
+    "first_seen": "2026-12-12",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-12",
+    "stars": 732,
+    "summary": "中文 AI 短视频制作 skill 精选库：沉淀视频创作、参考视频复刻、动效生成、片头包装与质检交付的方法，把参考视频动效拆成 HyperFrames/Remotion 可复用组件，每个一级目录是一个可独立安装的 skill，适用于 Codex、Claude Code、Cursor。",
+    "summary_en": "Curated AI short-video production skills library (Chinese): reusable methods for video creation, reference-video recreation, motion design, openers and QA delivery, breaking reference motion into HyperFrames/Remotion components; each top-level folder is an installable skill for Codex, Claude Code and Cursor.",
+    "summary_v": 2,
+    "tags": [
+      "video-production",
+      "motion-design",
+      "remotion",
+      "hyperframes",
+      "claude-code"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Pluviobyte/video-production-skills"
   },
   "Portkey-AI/gateway": {
     "category": "models",
@@ -38706,6 +38750,28 @@
     "track": "skills",
     "url": "https://github.com/giuseppe-trisciuoglio/developer-kit"
   },
+  "givemotion/givemotion": {
+    "category": "media",
+    "created_at": "2026-10-27",
+    "description": "Make videos with AI, free and open source (MIT). A code-to-video engine for AI agents: the agent writes HTML/CSS, checks and previews its own video, and renders MP4.",
+    "first_seen": "2026-12-12",
+    "gain_7d": 0,
+    "homepage": "https://givemotion.org",
+    "last_refreshed": "2026-12-12",
+    "stars": 524,
+    "summary": "开源 MIT 代码转视频引擎：让 Claude Code、Codex、Cursor 等 AI agent 用 HTML/CSS 写动效、自己检查预览帧并渲染 MP4，做发布视频、讲解、动态图表与竖屏短视频，零 npm 依赖。",
+    "summary_en": "Open-source MIT code-to-video engine: AI agents like Claude Code, Codex and Cursor write HTML/CSS motion graphics, inspect and fix their own frames, and render MP4s for launch videos, explainers, animated charts and vertical shorts; zero npm dependencies.",
+    "summary_v": 2,
+    "tags": [
+      "html-to-video",
+      "motion-graphics",
+      "programmatic-video",
+      "ffmpeg",
+      "claude-code"
+    ],
+    "track": "skills",
+    "url": "https://github.com/givemotion/givemotion"
+  },
   "glanderness/BeefTV": {
     "category": "media",
     "created_at": "2026-09-24",
@@ -60543,6 +60609,27 @@
     ],
     "track": "skills",
     "url": "https://github.com/s1dashu/ip-as-logo-skill"
+  },
+  "sakuraoxo-clio/weiyu-vibevideo-skills": {
+    "category": "media",
+    "created_at": "2026-12-05",
+    "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+    "first_seen": "2026-12-12",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-12",
+    "stars": 504,
+    "summary": "抖音博主「喂鱼」的 AI 剪辑 Skills：把口播/直播/访谈视频交给 Claude Code 或 Codex，按流程做内容重构、标题封面、精剪字幕，包装成「人后大字」与「圆窗关系图」两种竖屏风格；个人免费、禁止商用（CC BY-NC-SA 4.0）。",
+    "summary_en": "Douyin creator Weiyu's AI video-editing skills: hand a talking-head, livestream or interview video to Claude Code or Codex for restructuring, titles, covers, fine cuts and subtitles, packaged in two vertical styles (big text behind the speaker, circular-window relationship diagrams); free for personal use, no commercial use (CC BY-NC-SA 4.0).",
+    "summary_v": 2,
+    "tags": [
+      "video-editing",
+      "remotion",
+      "claude-code",
+      "codex"
+    ],
+    "track": "skills",
+    "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills"
   },
   "samber/cc-skills-golang": {
     "category": "learn",
