@@ -4,7 +4,7 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2371 repos tracked**, Skills 1437, AI 934, Total stars 37,834,986, Updated 2026-12-13
+**2372 repos tracked**, Skills 1437, AI 935, Total stars 37,837,161, Updated 2026-12-13
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
@@ -1452,7 +1452,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [Anil-matcha/open-agent-connector](https://github.com/Anil-matcha/open-agent-connector) | 3 | 2024-06-06 | An open-source, self-hosted alternative to Composio, Nango, Merge.dev and Arcade.dev for AI agent integrations, running GitHub, Slack, Hacker News and custom HTTP actions over MCP or REST, for developers self-hosting an agent integration gateway.<br>开源自托管的 AI Agent 集成平台，对标 Composio、Nango、Merge.dev 与 Arcade.dev，通过 MCP 或 REST 运行 GitHub、Slack、Hacker News 与自定义 HTTP 操作，适合自建 Agent 集成网关的开发者。 |
 | [cactus-compute/needle](https://github.com/cactus-compute/needle) | 3 | 2026-02-24 | Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.<br>面向手机、可穿戴设备、智能家居、机器人等微型设备的自动化基础模型：2-bit 量化、仅 8–29 MB，支持工具调用、语音识别、结构化抽取与向量嵌入。 |
 
-## AI (934)
+## AI (935)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -2274,6 +2274,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [ashhart/TensorFold](https://github.com/ashhart/TensorFold) | 2,187 | 2026-06-19 | A Zig-based LLM inference engine that serves language models locally on Apple Silicon (Metal) and NVIDIA GPUs (CUDA/Vulkan) with no Python required and an OpenAI-compatible API; also offers a Mac desktop app and experimental live weight learning that teaches a running model new facts in its own weights.<br>用 Zig 编写的 LLM 推理引擎，无需 Python 即可在 Apple Silicon（Metal）与 NVIDIA GPU（CUDA/Vulkan）上本地跑模型，提供 OpenAI 兼容接口；另有 Mac 桌面应用与实验性的在线权重学习功能，可让运行中的模型直接在权重里学会新事实。 |
 | [HKUDS/VideoAgent](https://github.com/HKUDS/VideoAgent) | 2,181 | 2025-07-16 | HKUDS VideoAgent: an all-in-one agentic framework for video understanding, editing and remaking, including podcast/audio workflows.<br>港大 HKUDS 的 VideoAgent：全能视频 agent 框架，做视频理解、剪辑、再创作与播客类音频处理，论文自称录用于 EMNLP 2026。 |
 | [jd-opensource/JoyAI-Video-Edit](https://github.com/jd-opensource/JoyAI-Video-Edit) | 2,179 | 2026-08-04 | The official repository for JoyAI-Video-Edit, a real-time open-ended video editing model built on autoregressive diffusion, for video editing and generative AI researchers.<br>京东官方开源仓库：基于自回归扩散的实时开放式视频编辑模型，面向视频编辑与生成式 AI 研究者。 |
+| [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) | 2,175 | 2026-05-09 | Open-source MIT Google Flow MCP server and CLI: generate Veo 3.1/Omni text-to-video and image-to-video plus Nano Banana images from Claude Code, Cursor, Codex or the terminal, billed to your own Google account's Flow credits; installable from PyPI, with Chinese docs.<br>开源 MIT 的 Google Flow MCP 服务器与 CLI：从 Claude Code、Cursor、Codex 或终端调用 Veo 3.1/Omni 做视频生成（文生视频、图生视频），并用 Nano Banana 生图，走自己 Google 账号的 Flow 额度，PyPI 可装，有中文文档。 |
 | [xhongc/ai_story](https://github.com/xhongc/ai_story) | 2,157 | 2025-11-08 | AI Story: automated story-video platform from script to video for AI anime, short dramas and motion comics.<br>AI Story：从文案到视频一键生成的故事视频平台，可做 AI 动漫、短剧和漫剧。 |
 | [Anil-matcha/Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) | 2,144 | 2023-05-05 | A Python SDK and developer guide for ByteDance's Seedance 3.0 video model via MuAPI, covering text-to-video, image-to-video and MCP access.<br>字节 Seedance 3.0 视频模型的 Python SDK 与开发指南，经 MuAPI 中转调用文生视频、图生视频，含 MCP 接入，给想接入 Seedance 的开发者。 |
 | [zhimaAi/chatwiki](https://github.com/zhimaAi/chatwiki) | 2,121 | 2024-07-03 | ChatWiki: AI knowledge-base workflow agent platform for the WeChat Official Account ecosystem, using RAG LLMs for auto-replies and customer service.<br>ChatWiki：聚焦微信公众号生态的 AI 知识库工作流 Agent 平台，基于 RAG 大模型做公众号自动回复与客服，自称要做垂直领域的 Coze、n8n。 |

@@ -37129,6 +37129,28 @@
     "track": "skills",
     "url": "https://github.com/fetchai/innovation-lab-examples"
   },
+  "ffroliva/gflow-cli": {
+    "category": "media",
+    "created_at": "2026-05-09",
+    "description": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
+    "first_seen": "2026-12-13",
+    "gain_7d": 0,
+    "homepage": "https://ffroliva.github.io/gflow-cli/",
+    "last_refreshed": "2026-12-13",
+    "stars": 2175,
+    "summary": "开源 MIT 的 Google Flow MCP 服务器与 CLI：从 Claude Code、Cursor、Codex 或终端调用 Veo 3.1/Omni 做视频生成（文生视频、图生视频），并用 Nano Banana 生图，走自己 Google 账号的 Flow 额度，PyPI 可装，有中文文档。",
+    "summary_en": "Open-source MIT Google Flow MCP server and CLI: generate Veo 3.1/Omni text-to-video and image-to-video plus Nano Banana images from Claude Code, Cursor, Codex or the terminal, billed to your own Google account's Flow credits; installable from PyPI, with Chinese docs.",
+    "summary_v": 2,
+    "tags": [
+      "google-flow",
+      "text-to-video",
+      "video-generation",
+      "veo",
+      "mcp-server"
+    ],
+    "track": "ai",
+    "url": "https://github.com/ffroliva/gflow-cli"
+  },
   "figma/mcp-server-guide": {
     "category": "design",
     "created_at": "2025-08-05",
