@@ -37753,6 +37753,28 @@
     "track": "skills",
     "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills"
   },
+  "fourzkw/dsh-drawai": {
+    "category": "media",
+    "created_at": "2026-09-15",
+    "description": "🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。",
+    "first_seen": "2026-12-14",
+    "gain_7d": 0,
+    "homepage": "https://fourzkw.github.io/dsh-drawai/",
+    "last_refreshed": "2026-12-14",
+    "stars": 1074,
+    "summary": "DeepSeek Harness 的 AI 原生视觉创作工作台插件：与 AI 在同一份可编辑 .drawai 工程中绘图、做 MG 动画、剪辑视频，支持 SVG/PNG/MP4 与剪映草稿导出，npm 一条命令安装。",
+    "summary_en": "AI-native visual creation workspace plugin for DeepSeek Harness: draw, build motion-graphics animation and edit video with AI in one editable .drawai project, exporting SVG, PNG, MP4 and CapCut drafts; installs via npm.",
+    "summary_v": 2,
+    "tags": [
+      "ai-video",
+      "animation",
+      "deepseek-harness",
+      "motion-graphics",
+      "video-editor"
+    ],
+    "track": "skills",
+    "url": "https://github.com/fourzkw/dsh-drawai"
+  },
   "fqscfqj/Y2A-Auto": {
     "category": "media",
     "created_at": "2025-05-10",
@@ -49136,6 +49158,28 @@
     ],
     "track": "ai",
     "url": "https://github.com/mangfufu/director-desk"
+  },
+  "maobao-ai/banana3-25d-parallax": {
+    "category": "media",
+    "created_at": "2026-12-09",
+    "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+    "first_seen": "2026-12-14",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-14",
+    "stars": 1110,
+    "summary": "Antigravity Agent Skill（MIT）：用 Nano Banana 3 原生 RGBA 拆层把一张平面图拆成 3–6 层并自动补全遮挡，OpenCV+FFmpeg 渲染 60fps 真实 3D 视差短视频，零 AI 变形。",
+    "summary_en": "Antigravity Agent Skill (MIT): decomposes one flat image into 3-6 native RGBA layers with Nano Banana 3, auto-inpaints occlusions, and renders a 60fps true-3D parallax reel with OpenCV and FFmpeg, with zero AI morphing.",
+    "summary_v": 2,
+    "tags": [
+      "ai-video",
+      "image-to-video",
+      "nano-banana-3",
+      "parallax",
+      "ffmpeg"
+    ],
+    "track": "skills",
+    "url": "https://github.com/maobao-ai/banana3-25d-parallax"
   },
   "marc-shade/world-intel-mcp": {
     "category": "mcp",
@@ -72634,6 +72678,28 @@
     ],
     "track": "ai",
     "url": "https://github.com/zhayujie/bot-on-anything"
+  },
+  "zhenbai123/GPT-code-video-skills": {
+    "category": "media",
+    "created_at": "2026-12-12",
+    "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+    "first_seen": "2026-12-14",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-14",
+    "stars": 528,
+    "summary": "GPT 代码生成视频技能包（MIT）：面向 GPT/Claude/Gemini/Muse/豆包/千问/MiniMax 等编程助手，整合 662 个开源 AI 纯代码视频生成技能与 10 大分类手册，支持视频逆向拆解反推提示词（融合 rea-video 源码）与零依赖本地切镜抽帧脚本。",
+    "summary_en": "GPT code-to-video skill pack (MIT) for GPT, Claude, Gemini, Muse, Doubao, Qwen and MiniMax coding assistants: bundles 662 open-source AI code-video skills and 10 category handbooks, with video reverse-engineering to recover prompts (rea-video based) and zero-dependency local shot-splitting scripts.",
+    "summary_v": 2,
+    "tags": [
+      "video-generation",
+      "reverse-prompt",
+      "code-animation",
+      "video-editing",
+      "agent-skills"
+    ],
+    "track": "skills",
+    "url": "https://github.com/zhenbai123/GPT-code-video-skills"
   },
   "zhimaAi/chatwiki": {
     "category": "marketing",
