@@ -2196,6 +2196,28 @@
     "track": "skills",
     "url": "https://github.com/AgriciDaniel/claude-seo"
   },
+  "AgriciDaniel/claude-youtube": {
+    "category": "marketing",
+    "created_at": "2026-03-05",
+    "description": "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more.",
+    "first_seen": "2026-12-15",
+    "gain_7d": 0,
+    "homepage": "https://agricidaniel.com/blog/best-claude-code-skills-2026",
+    "last_refreshed": "2026-12-15",
+    "stars": 1005,
+    "summary": "YouTube 创作者 Claude Code 技能包（MIT，Beta）：频道审计、视频 SEO、留存脚本、缩略图、内容策略、Shorts 优化、数据分析与变现规划，含 14 个子技能。",
+    "summary_en": "Claude Code skill pack for YouTube creators (MIT, Beta): channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics and monetization, with 14 sub-skills.",
+    "summary_v": 2,
+    "tags": [
+      "youtube",
+      "content-creation",
+      "video-seo",
+      "claude-code-skill",
+      "creator-tools"
+    ],
+    "track": "skills",
+    "url": "https://github.com/AgriciDaniel/claude-youtube"
+  },
   "AhmadHassan-BTed/Jantt": {
     "category": "other",
     "created_at": "2026-08-28",
@@ -34245,6 +34267,50 @@
     ],
     "track": "ai",
     "url": "https://github.com/doocs/md"
+  },
+  "doorlessai/explainer-video": {
+    "category": "media",
+    "created_at": "2026-12-06",
+    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+    "first_seen": "2026-12-15",
+    "gain_7d": 0,
+    "homepage": "https://doorlessai.github.io/explainer-video/",
+    "last_refreshed": "2026-12-15",
+    "stars": 935,
+    "summary": "讲解视频 Skill（MIT）：纯 Three.js/Canvas 代码复刻 Vox、Kurzgesagt、3Blue1Brown 等 100+ 爆款 YouTube 频道视觉风格，AI 视频成本为零，支持 Claude Code/Codex/Antigravity/Cursor。",
+    "summary_en": "Explainer-video Skill (MIT): recreates the visual styles of 100+ viral YouTube channels (Vox, Kurzgesagt, 3Blue1Brown) in pure Three.js and Canvas code at $0 AI video cost; works with Claude Code, Codex, Antigravity and Cursor.",
+    "summary_v": 2,
+    "tags": [
+      "explainer-video",
+      "faceless-youtube",
+      "motion-graphics",
+      "threejs",
+      "youtube-automation"
+    ],
+    "track": "skills",
+    "url": "https://github.com/doorlessai/explainer-video"
+  },
+  "doorlessai/stickman-video-director": {
+    "category": "media",
+    "created_at": "2026-08-03",
+    "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+    "first_seen": "2026-12-15",
+    "gain_7d": 0,
+    "homepage": "https://doorlessai.github.io/stickman-video-director/",
+    "last_refreshed": "2026-12-15",
+    "stars": 11816,
+    "summary": "AI Agent Skill（MIT）：一句话让 Claude Code/Codex 等把任意脚本做成火柴人动画视频，面向无露脸 YouTube/Shorts/TikTok，20+ 风格，带配音、字幕与音效。",
+    "summary_en": "AI Agent Skill (MIT) for Claude Code, Codex and more: turn any script into an animated stickman video for faceless YouTube, Shorts and TikTok, with 20+ styles, voiceover, captions and SFX.",
+    "summary_v": 2,
+    "tags": [
+      "faceless-youtube",
+      "stickman",
+      "text-to-video",
+      "youtube-automation",
+      "content-creation"
+    ],
+    "track": "skills",
+    "url": "https://github.com/doorlessai/stickman-video-director"
   },
   "dotnet/skills": {
     "category": "coding",
@@ -67828,6 +67894,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/vastsa/PI-Desktop"
+  },
+  "veedstudio/open-edit": {
+    "category": "media",
+    "created_at": "2026-07-22",
+    "description": "Open-source, agent-driven editing pipeline: create subtitles, motion graphics, slides, edit and render videos.",
+    "first_seen": "2026-12-15",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-15",
+    "stars": 1884,
+    "summary": "VEED 开源的 Agent 驱动视频剪辑流水线（Apache-2.0）：用自然语言描述剪辑需求，自动生成字幕、动态图形与幻灯片并渲染成片，面向编码 Agent。",
+    "summary_en": "VEED's open-source, agent-driven video editing pipeline (Apache-2.0): describe the edit in natural language and get subtitles, motion graphics, slides and a rendered MP4, built for coding agents.",
+    "summary_v": 2,
+    "tags": [
+      "video-editing",
+      "captions",
+      "subtitles",
+      "ffmpeg",
+      "transcription"
+    ],
+    "track": "ai",
+    "url": "https://github.com/veedstudio/open-edit"
   },
   "velobase/velobase-harness": {
     "category": "coding",
