@@ -15702,6 +15702,28 @@
     "track": "skills",
     "url": "https://github.com/Pluviobyte/video-production-skills"
   },
+  "PopostAI/popost": {
+    "category": "marketing",
+    "created_at": "2026-11-19",
+    "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+    "first_seen": "2026-12-16",
+    "gain_7d": 0,
+    "homepage": "https://popost.ai",
+    "last_refreshed": "2026-12-16",
+    "stars": 1574,
+    "summary": "爆款复刻 Skill：粘贴 TikTok/Instagram/YouTube/小红书/抖音等 10+ 平台链接，用 AI Agent 把爆款视频与图文帖复刻成可编辑项目，200+ 模板，支持 Codex、Claude Code 等 20+ Agent，本地免费运行。",
+    "summary_en": "Viral-remake Skill: paste a link from TikTok, Instagram, YouTube, Xiaohongshu, Douyin and 10+ platforms and AI agents remake the viral video or image post into an editable project, with 200+ templates and support for 20+ agents including Codex and Claude Code; free to run locally.",
+    "summary_v": 2,
+    "tags": [
+      "social-media",
+      "video-clone",
+      "content-repurposing",
+      "xiaohongshu",
+      "tiktok"
+    ],
+    "track": "skills",
+    "url": "https://github.com/PopostAI/popost"
+  },
   "Portkey-AI/gateway": {
     "category": "models",
     "created_at": "2023-08-23",

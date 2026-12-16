@@ -4,13 +4,13 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2383 repos tracked**, Skills 1445, AI 938, Total stars 38,166,127, Updated 2026-12-16
+**2384 repos tracked**, Skills 1446, AI 938, Total stars 38,167,701, Updated 2026-12-16
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
 Raw data: [`data/repos.json`](data/repos.json)
 
-## Skills (1445)
+## Skills (1446)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -867,6 +867,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [michaelshimeles/rstack](https://github.com/michaelshimeles/rstack) | 1,580 | 2026-03-05 | Agent skills plus an AGENTS.md workflow template — isolate work in worktrees, build to a service layer, prove results with evidence, and ship with Greptile review loops — for Claude Code, Cursor, and Codex users.<br>一套智能体技能与 AGENTS.md 工作流模板，要求在 worktree 中隔离开发、按服务层构建、用证据证明结果，并以 Greptile 评审循环交付，面向 Claude Code、Cursor 与 Codex 用户。 |
 | [nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) | 1,579 | 2026-03-18 | E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics — for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.<br>面向 AI 智能体的电商技能，覆盖产品研究、营销自动化、供应链优化与商业分析，服务 Amazon、Shopify、Etsy、TikTok Shop 等平台的在线卖家。 |
 | [cookiy-ai/user-research-skill](https://github.com/cookiy-ai/user-research-skill) | 1,576 | 2026-04-10 | A user-research skill for AI agents (Claude, Codex, Cursor, OpenClaw) covering end-to-end user research: AI interviews, synthetic users, quantitative surveys, and participant recruitment.<br>面向 Claude、Codex、Cursor、OpenClaw 等 AI 智能体的用户研究 Skill，覆盖端到端用户研究：AI 访谈、合成用户、定量问卷与受访者招募，面向产品与 UX 研究人员。 |
+| [PopostAI/popost](https://github.com/PopostAI/popost) | 1,574 | 2026-11-19 | Viral-remake Skill: paste a link from TikTok, Instagram, YouTube, Xiaohongshu, Douyin and 10+ platforms and AI agents remake the viral video or image post into an editable project, with 200+ templates and support for 20+ agents including Codex and Claude Code; free to run locally.<br>爆款复刻 Skill：粘贴 TikTok/Instagram/YouTube/小红书/抖音等 10+ 平台链接，用 AI Agent 把爆款视频与图文帖复刻成可编辑项目，200+ 模板，支持 Codex、Claude Code 等 20+ Agent，本地免费运行。 |
 | [zsyggg/paper-craft-skills](https://github.com/zsyggg/paper-craft-skills) | 1,567 | 2026-01-23 | Claude Code skills for academic papers, offering deep analysis, comic-style explanations, and quick summaries to help researchers read and digest papers faster.<br>面向学术论文的 Claude Code 技能，提供论文深度解读、漫画生成与速览总结，帮科研人员更快读懂和消化论文。 |
 | [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) | 1,559 | 2025-06-16 | 80+ production-ready AI agent examples in Python for building autonomous agents, multi-agent systems, and agentic AI with uAgents, ASI:One, MCP, A2A, LangChain, CrewAI, Gemini, Claude, and OpenAI.<br>80 多个可直接用于生产的 Python AI Agent 示例，覆盖自主 Agent、多 Agent 系统与 Agentic AI，基于 uAgents、ASI:One、MCP、A2A、LangChain、CrewAI 等框架。 |
 | [anthropics/launch-your-agent](https://github.com/anthropics/launch-your-agent) | 1,555 | 2026-06-16 | Claude Code skills from Anthropic that take a founder from idea to a live Claude Managed Agent — interview, scope a v0, launch, grade it, iterate, and schedule it.<br>Anthropic 官方的 Claude Code 技能，带创始人从想法走到上线的 Claude Managed Agent：访谈、界定 v0、上线、评分、迭代与排期。 |
