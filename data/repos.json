@@ -54779,6 +54779,28 @@
     "track": "skills",
     "url": "https://github.com/nexu-io/openmotion"
   },
+  "nexu-io/opentv": {
+    "category": "media",
+    "created_at": "2026-12-14",
+    "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+    "first_seen": "2026-12-17",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-17",
+    "stars": 649,
+    "summary": "开源 Higgsfield 与 LibTV 平替：200+ 爆款短剧与漫剧视频生成模板、一键可复刻工作流，为 Claude Code、Codex、DeepSeek 等 20+ 编程 Agent 而建，本地 0 成本、模型成本约十分之一，面向 ReelShort、DramaBox、红果与 TikTok 发行。",
+    "summary_en": "Open-source Higgsfield and LibTV alternative: 200+ viral short-drama and motion-comic video generation templates with 1-click remixable workflows, built for 20+ coding agents including Claude Code, Codex and DeepSeek, with $0 local and 1/10-cost models, for ReelShort, DramaBox, Hongguo and TikTok.",
+    "summary_v": 2,
+    "tags": [
+      "short-drama",
+      "motion-comic",
+      "ai-video",
+      "video-generation",
+      "agent-skills"
+    ],
+    "track": "skills",
+    "url": "https://github.com/nexu-io/opentv"
+  },
   "nicedreamzapp/claude-code-local": {
     "category": "agent",
     "created_at": "2026-03-26",

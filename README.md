@@ -4,13 +4,13 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2387 repos tracked**, Skills 1447, AI 940, Total stars 38,250,672, Updated 2026-12-17
+**2388 repos tracked**, Skills 1448, AI 940, Total stars 38,251,321, Updated 2026-12-17
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
 Raw data: [`data/repos.json`](data/repos.json)
 
-## Skills (1447)
+## Skills (1448)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -1228,6 +1228,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [minghe36/haoone-app](https://github.com/minghe36/haoone-app) | 663 | 2026-05-11 | AI subtitle software with local transcription, speaker diarization, caption editing and animation, plus DaVinci/Premiere plugins; claims 97% accuracy.<br>AI 字幕软件，本地转录、说话人识别、字幕编辑与动画，带达芬奇/PR 插件和 Skill，自称中英识别准确率 97%。 |
 | [KeyID-AI/agent-kit](https://github.com/KeyID-AI/agent-kit) | 652 | 2026-03-13 | Give Claude/Cursor email powers: 27 MCP tools for inbox, send, reply, contacts, and search — free, no signup.<br>给 Claude/Cursor 加邮箱能力：27 个 MCP 工具，覆盖收件、发送、回复、联系人与搜索，免费、免注册，面向想让智能体直接处理邮件的用户。 |
 | [Ootto-AI/claude-content-skills](https://github.com/Ootto-AI/claude-content-skills) | 652 | 2026-06-14 | Free, copy-paste Claude skills that run your content growth factory, turning ideas and your NotebookLM memory into scroll-stopping Instagram reels.<br>免费即拷即用的 Claude Skill，把创意与 NotebookLM 记忆转化为吸引眼球的 Instagram 短视频，帮创作者搭建内容增长流水线，适合做短视频内容增长的运营者。 |
+| [nexu-io/opentv](https://github.com/nexu-io/opentv) | 649 | 2026-12-14 | Open-source Higgsfield and LibTV alternative: 200+ viral short-drama and motion-comic video generation templates with 1-click remixable workflows, built for 20+ coding agents including Claude Code, Codex and DeepSeek, with $0 local and 1/10-cost models, for ReelShort, DramaBox, Hongguo and TikTok.<br>开源 Higgsfield 与 LibTV 平替：200+ 爆款短剧与漫剧视频生成模板、一键可复刻工作流，为 Claude Code、Codex、DeepSeek 等 20+ 编程 Agent 而建，本地 0 成本、模型成本约十分之一，面向 ReelShort、DramaBox、红果与 TikTok 发行。 |
 | [youichi-uda/godot-mcp-pro](https://github.com/youichi-uda/godot-mcp-pro) | 649 | 2026-02-24 | 162 MCP tools for AI-powered Godot 4 development: scene, animation, 3D, physics, particles, audio, shader, input simulation, runtime analysis, navigation, testing, and more — $15 one-time.<br>162 个 MCP 工具，做 Godot 4 的 AI 驱动开发：场景、动画、3D、物理、粒子、音频、着色器、输入模拟、运行时分析、导航、测试等，$15 一次性买断，面向 Godot 游戏开发者。 |
 | [codeswithroh/tastemaker](https://github.com/codeswithroh/tastemaker) | 647 | 2026-07-09 | A Claude Code skill that grounds AI-generated UI in real reference images and a persistent per-developer taste profile, instead of generic AI-slop defaults.<br>让 AI 生成的 UI 以真实参考图与持久的个人品味档案为依据，而非通用 AI 味默认样式的 Claude Code skill，面向在意界面审美的前端开发者。 |
 | [zhuyansen/wx-favorites-report](https://github.com/zhuyansen/wx-favorites-report) | 647 | 2026-04-16 | A WeChat favorites visualization Claude Code skill — an end-to-end pipeline from the encrypted database to an interactive HTML report, for Mac users who want their WeChat favorites visualized.<br>微信收藏可视化 Claude Code Skill：从加密数据库到交互式 HTML 报告的端到端管线，面向想把微信收藏整理成可视化报告的 Mac 用户。 |
