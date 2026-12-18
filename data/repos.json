@@ -8463,6 +8463,28 @@
     "track": "skills",
     "url": "https://github.com/HKUDS/nanobot"
   },
+  "HKUSTDial/DataMagic": {
+    "category": "media",
+    "created_at": "2026-06-20",
+    "description": "AI-powered data-to-video generation. Upload a table, get a narrated animated data story.",
+    "first_seen": "2026-12-18",
+    "gain_7d": 0,
+    "homepage": "https://datamagic.chat/",
+    "last_refreshed": "2026-12-18",
+    "stars": 500,
+    "summary": "港科大 DIAL 实验室的 AI 数据视频生成系统：上传表格生成带旁白的动态数据故事，139 张可编辑动态图表配方卡并配套 datamagic Skill 供编程智能体渲染视频。",
+    "summary_en": "HKUST DIAL lab's AI data-to-video generation system: upload a table to get a narrated animated data story, with 139 editable animated-chart recipe cards and a companion datamagic Skill for coding agents to render the video.",
+    "summary_v": 2,
+    "tags": [
+      "data-storytelling",
+      "data-visualization",
+      "video-generation",
+      "llm",
+      "visualization"
+    ],
+    "track": "ai",
+    "url": "https://github.com/HKUSTDial/DataMagic"
+  },
   "HKUSTDial/Supervisor-Skills": {
     "category": "learn",
     "created_at": "2026-04-19",
@@ -12117,6 +12139,28 @@
     "track": "skills",
     "url": "https://github.com/LukeRenton/explore-claude-code"
   },
+  "LuoJiangYong/muse-video-skill": {
+    "category": "media",
+    "created_at": "2026-06-12",
+    "description": "视频创作虚拟剧组引擎 — 创意 → 剧本/分镜/美术/提示词 → 模型调用指令；38 案例技法库 × 六角色协作（导演/编剧/摄影/美术/特效/声音）× 全流程质量门，产出直连下游视频模型，适配任何 AI Agent｜Virtual film-crew engine for video creation — idea → script, storyboard, art direction, prompts → model-ready calls. 38-case library × 6-role crew (director/writer/DP/art dir./VFX/sound) × review gates; downstream-ready output for any agent.",
+    "first_seen": "2026-12-18",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-18",
+    "stars": 503,
+    "summary": "视频创作虚拟剧组引擎（通用 Agent Skills 格式）：创意到剧本、分镜、美术与提示词，38 个案例技法库加六角色协作与质量门，产出可直连下游 AI 视频生成模型的调用指令。",
+    "summary_en": "Virtual film-crew engine for video creation in generic Agent Skills format: idea to script, storyboard, art direction and prompts, with a 38-case technique library, six-role crew and review gates, outputting model-ready calls for downstream AI video generation.",
+    "summary_v": 2,
+    "tags": [
+      "agent-skills",
+      "video-creation",
+      "storyboard",
+      "screenwriting",
+      "prompt-engineering"
+    ],
+    "track": "skills",
+    "url": "https://github.com/LuoJiangYong/muse-video-skill"
+  },
   "MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials": {
     "category": "agent",
     "created_at": "2025-05-15",
@@ -12294,6 +12338,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/Mahanaicoach/google-maps-scraper-kit"
+  },
+  "Majjcom/BiliDownloader": {
+    "category": "marketing",
+    "created_at": "2021-08-16",
+    "description": "超级好用简洁的GUI BiliBili视频下载器",
+    "first_seen": "2026-12-18",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-18",
+    "stars": 974,
+    "summary": "B 站视频下载器：GUI 输入 BV/AV/MD/EP 号选分集与清晰度下载，另有 CLI 模式并附 SKILL.md 供 AI Agent 调用，给自媒体做视频素材采集。",
+    "summary_en": "Bilibili video downloader with a GUI (enter BV/AV/MD/EP ids, pick episodes and quality) plus a CLI mode and a SKILL.md so AI agents can call it for creator video-material collection.",
+    "summary_v": 2,
+    "tags": [
+      "bilibili",
+      "danmaku",
+      "download",
+      "video",
+      "skills"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Majjcom/BiliDownloader"
   },
   "MakazhanAlpamys/Soup": {
     "category": "models",
@@ -19396,6 +19462,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/TykTechnologies/tyk"
+  },
+  "TypeTale/TypeTale": {
+    "category": "media",
+    "created_at": "2025-04-11",
+    "description": "字字动画（TypeTale）是一款完全免费的 AI 视频创作软件，支持 AI 漫剧、AI 短剧、AI 电影和小说推文制作。TypeTale is a completely free AI video creation tool for motion comics, short dramas, films, and book trailers.",
+    "first_seen": "2026-12-18",
+    "gain_7d": 0,
+    "homepage": "https://typetale.top",
+    "last_refreshed": "2026-12-18",
+    "stars": 942,
+    "summary": "字字动画 TypeTale：完全免费的 AI 视频创作软件，把小说或剧本拆成分镜批量生成画面与短视频，支持 AI 漫剧、短剧、电影与小说推文，可配音并导出剪映草稿。",
+    "summary_en": "TypeTale: a completely free AI video creation tool that splits novels or scripts into storyboards and batch-generates visuals and short videos for AI motion comics, short dramas, films and book trailers, with voiceover and CapCut-draft export.",
+    "summary_v": 2,
+    "tags": [
+      "ai-drama",
+      "ai-manga",
+      "ai-video",
+      "text-to-video",
+      "comfyui"
+    ],
+    "track": "ai",
+    "url": "https://github.com/TypeTale/TypeTale"
   },
   "UditAkhourii/adhd": {
     "category": "coding",
@@ -53940,6 +54028,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
+  },
+  "museaigen/awesome-muse-prompts": {
+    "category": "media",
+    "created_at": "2026-12-11",
+    "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+    "first_seen": "2026-12-18",
+    "gain_7d": 0,
+    "homepage": "https://museaigen.com/gallery",
+    "last_refreshed": "2026-12-18",
+    "stars": 558,
+    "summary": "Muse Image 与 Muse Video 的 AI 视频生成提示词精选库：117 条提示词带视觉预览、来源与结构化 JSON 数据集，可一键在线生成。",
+    "summary_en": "Curated Muse Image and Muse Video AI video-generation prompt library: 117 prompts with visual previews, sources and a structured JSON dataset, with one-click online generation.",
+    "summary_v": 2,
+    "tags": [
+      "ai-video-prompts",
+      "ai-image-prompts",
+      "awesome-list",
+      "text-to-video",
+      "muse-video"
+    ],
+    "track": "ai",
+    "url": "https://github.com/museaigen/awesome-muse-prompts"
   },
   "muthuishere/mcp-server-bash-sdk": {
     "category": "mcp",
