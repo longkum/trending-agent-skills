@@ -420,7 +420,7 @@
     "url": "https://github.com/0xsline/StoryGen-Atelier"
   },
   "1692775560/dsh-Mimir-Academic-research": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-08-20",
     "description": "Mimir — 一站式科研工作台插件：LaTeX 论文边写边编译、arXiv 文献管理、实验追踪、指标图表、GPU 服务器 SSH 任务编排，管理科研全周期。An open-source research workbench plugin for the whole research cycle.",
     "first_seen": "2026-12-01",
@@ -796,7 +796,7 @@
     "url": "https://github.com/53AI/53AIHub"
   },
   "54yyyu/zotero-mcp": {
-    "category": "mcp",
+    "category": "research",
     "created_at": "2025-03-22",
     "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.",
     "first_seen": "2026-10-26",
@@ -878,7 +878,7 @@
     "url": "https://github.com/869413421/ai-moive-studio"
   },
   "917Dhj/DeepPaperNote": {
-    "category": "coding",
+    "category": "research",
     "created_at": "2026-03-21",
     "description": "Turn one dense paper into an Obsidian note worth keeping: read the way its field reads it, linked to the papers already in your vault, and aimed at your own research. Agent skills for Claude Code, Codex, Cursor, and any agent that supports skills.",
     "first_seen": "2026-10-26",
@@ -1164,7 +1164,7 @@
     "url": "https://github.com/AIScientists-Dev/Flowtrace"
   },
   "AIScientists-Dev/academic-humanizer": {
-    "category": "skills",
+    "category": "research",
     "created_at": "2026-06-20",
     "description": "Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Code, Codex, and MorphMind.",
     "first_seen": "2026-10-26",
@@ -1685,7 +1685,7 @@
     "url": "https://github.com/Adam-CAD/CADAM"
   },
   "Adkid-Zephyr/anti-defensive-writing-Skill": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-08-11",
     "description": "极致轻量｜阻止论文的防御性写作 | Anti-defensive writing for academic papers — 学术写作原则 Skill + prompt pack (CN/EN)",
     "first_seen": "2026-10-26",
@@ -1714,7 +1714,7 @@
     "url": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill"
   },
   "Adkid-Zephyr/oral-paper-skill": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-09-02",
     "description": "向顶会优秀论文学科研｜Oral Paper Skill — 从 883 篇 Oral 论文摘要中“蒸馏”共通做法，用于论文对照改进与学习复盘 · Skill + prompt pack (CN/EN). Learn from 883 Oral paper abstracts to improve your research and writing.",
     "first_seen": "2026-12-01",
@@ -2297,7 +2297,7 @@
     "url": "https://github.com/AhmadHassan-BTed/MotionShot"
   },
   "AhmadHassan-BTed/Turnitout-Humanizer": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-07-10",
     "description": "FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover & Similarity Evader. Bypass Turnitin, iThenticate, GPTZero, CopyLeaks, Quillbot & ZeroGPT for LaTeX, DOCX, & Multi-Language Source Code.",
     "first_seen": "2026-12-01",
@@ -2956,7 +2956,7 @@
     "url": "https://github.com/AntonOsika/gpt-engineer"
   },
   "Aperivue/medsci-skills": {
-    "category": "coding",
+    "category": "research",
     "created_at": "2026-04-06",
     "description": "Agent Skills for medical research: look references up in PubMed, CrossRef and OpenAlex, audit a manuscript against any of 49 reporting guidelines and risk-of-bias tools, plus statistics, figures and submission. For Claude Code, Codex, Cursor and GitHub Copilot. Built by a physician-researcher. MIT.",
     "first_seen": "2026-10-26",
@@ -3111,7 +3111,7 @@
     "url": "https://github.com/Appllama/appllama-skills"
   },
   "Ar9av/PaperOrchestra": {
-    "category": "coding",
+    "category": "research",
     "created_at": "2026-04-09",
     "description": "An automated AI research-paper writer based off Google's PaperOrchestra paper's implementation through a skills -  benchmark + autoraters using any coding agent (Claude Code, Cursor, Antigravity, Cline, Aider). No API keys, no LLM SDKs.",
     "first_seen": "2026-10-26",
@@ -4228,7 +4228,7 @@
     "url": "https://github.com/BlueHeisenberg/SCSKiller"
   },
   "Boom5426/Nature-Paper-Skills": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-04-12",
     "description": "An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style journal manuscripts.",
     "first_seen": "2026-12-01",
@@ -4560,7 +4560,7 @@
     "url": "https://github.com/ChatGPTNextWeb/NextChat"
   },
   "ChenLiu-1996/figures4papers": {
-    "category": "other",
+    "category": "research",
     "created_at": "2025-04-29",
     "description": "My Python scripts to make high-quality figures for publications in top AI conferences and journals.",
     "first_seen": "2026-10-26",
@@ -6613,7 +6613,7 @@
     "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API"
   },
   "EvoMap/AutoResearch": {
-    "category": "other",
+    "category": "research",
     "created_at": "2026-08-15",
     "description": "AI/ML research agents from idea to paper-ready evidence. An EvoMap open-source project.",
     "first_seen": "2026-10-26",
@@ -7193,7 +7193,7 @@
     "url": "https://github.com/FlowElement-xinliuyuansu/m_flow"
   },
   "FoShmily/ai-paper-system": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-09-29",
     "description": "AI论文系统 · AI论文生成、AI论文写作，一键论文生成，降AIGC、降重、答辩PPT · OEM白标招商加盟",
     "first_seen": "2026-12-01",
@@ -7518,7 +7518,7 @@
     "url": "https://github.com/GPTomics/bioSkills"
   },
   "Gabberflast/academic-pptx-skill": {
-    "category": "productivity",
+    "category": "research",
     "created_at": "2026-02-28",
     "description": "A Claude Skill for creating academic presentations (conference talks, seminar slides, thesis defenses, grant briefings). Enforces action titles, structured argument, exhibit discipline, citation standards, and communication-first design. Works alongside Anthropic's built-in PPTX skill.",
     "first_seen": "2026-10-26",
@@ -7577,7 +7577,7 @@
     "url": "https://github.com/GaiaNet-AI/gaianet-node"
   },
   "Galaxy-Dawn/claude-scholar": {
-    "category": "coding",
+    "category": "research",
     "created_at": "2026-01-27",
     "description": "Semi-automated research assistant for academic research and software development. Supports Claude Code, Codex CLI, Kimi Code CLI, and OpenCode across ideation, coding, experiments, writing, and publication.",
     "first_seen": "2026-10-26",
@@ -8486,7 +8486,7 @@
     "url": "https://github.com/HKUSTDial/DataMagic"
   },
   "HKUSTDial/Supervisor-Skills": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-04-19",
     "description": "将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。",
     "first_seen": "2026-10-26",
@@ -8590,7 +8590,7 @@
     "url": "https://github.com/Hao0321/claude-skill-social-post"
   },
   "Haojae/scipilot-figure-skill": {
-    "category": "coding",
+    "category": "research",
     "created_at": "2026-05-18",
     "description": "SciPilot Skills family - Publication-grade scientific figure copilot for Claude Code ",
     "first_seen": "2026-10-26",
@@ -8859,7 +8859,7 @@
     "url": "https://github.com/Huanshere/VideoLingo"
   },
   "HughYau/AcademicForge": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-02-03",
     "description": "One Forge, All Skills: A curated skill collection for academic writing and research.  点开即用，按需配置的一站式学术研究skills平台。",
     "first_seen": "2026-10-26",
@@ -9043,7 +9043,7 @@
     "url": "https://github.com/Illyism/seo-skills"
   },
   "Imbad0202/academic-research-skills": {
-    "category": "skills",
+    "category": "research",
     "created_at": "2026-02-26",
     "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
     "first_seen": "2026-10-26",
@@ -10401,7 +10401,7 @@
     "url": "https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor"
   },
   "K-Dense-AI/claude-scientific-writer": {
-    "category": "other",
+    "category": "research",
     "created_at": "2025-10-27",
     "description": "A general purpose scientific writer",
     "first_seen": "2026-10-26",
@@ -10430,7 +10430,7 @@
     "url": "https://github.com/K-Dense-AI/claude-scientific-writer"
   },
   "K-Dense-AI/scientific-agent-skills": {
-    "category": "coding",
+    "category": "research",
     "created_at": "2025-10-19",
     "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
     "first_seen": "2026-10-17",
@@ -10930,7 +10930,7 @@
     "url": "https://github.com/KimYx0207/AI-Coding-Guide-Zh"
   },
   "Kiterlin/anti-defensive-writing": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-06-23",
     "description": "Codex skill for removing defensive writing and strengthening prose.",
     "first_seen": "2026-12-01",
@@ -11340,7 +11340,7 @@
     "url": "https://github.com/LAION-AI/Open-Assistant"
   },
   "LAMDA-NeSy/Research-Starter-Kit": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-08-29",
     "description": "从0开始，掌握做科研、写论文的基本流程。",
     "first_seen": "2026-10-26",
@@ -11791,7 +11791,7 @@
     "url": "https://github.com/LifelongLazyLearner/qu-ai-wei"
   },
   "Light0305/Light-Science": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-06-07",
     "description": "A research workflow skill pack connecting literature, experiments, figures, writing, memory and project coordination.",
     "first_seen": "2026-12-01",
@@ -11865,7 +11865,7 @@
     "url": "https://github.com/Lightning-AI/pytorch-lightning"
   },
   "LigphiDonk/academic-figure-generator": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-03-01",
     "description": "AI 驱动的学术论文配图生成平台。上传论文 → AI 分析内容生成 Prompt → 一键生成高质量科研配图，还有配套的skill可在主流agent中使用",
     "first_seen": "2026-10-26",
@@ -12447,7 +12447,7 @@
     "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill"
   },
   "Master-cai/Research-Paper-Writing-Skills": {
-    "category": "models",
+    "category": "research",
     "created_at": "2026-03-05",
     "description": "Skill package for ML/CV/NLP paper writing, curated and adapted from Prof. Peng Sida's open notes for Codex, Claude Code, and Gemini.",
     "first_seen": "2026-10-26",
@@ -13446,7 +13446,7 @@
     "url": "https://github.com/NVlabs/LongLive"
   },
   "NVlabs/SoL-Pi": {
-    "category": "agent",
+    "category": "research",
     "created_at": "2026-09-02",
     "description": "SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses",
     "first_seen": "2026-10-26",
@@ -14956,7 +14956,7 @@
     "url": "https://github.com/OpenOSINT/OpenOSINT"
   },
   "OpenRaiser/NanoResearch": {
-    "category": "other",
+    "category": "research",
     "created_at": "2026-03-17",
     "description": "🦞+🔬 NanoResearch: The Autonomous AI Research Assistant",
     "first_seen": "2026-10-26",
@@ -15025,7 +15025,7 @@
     "url": "https://github.com/OpenSenseNova/SenseNova-Skills"
   },
   "Orchestra-Research/AI-Research-SKILLs": {
-    "category": "skills",
+    "category": "research",
     "created_at": "2025-11-03",
     "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.",
     "first_seen": "2026-10-26",
@@ -15345,7 +15345,7 @@
     "url": "https://github.com/PC2005-cloud/dsh-pet"
   },
   "PDFMathTranslate/PDFMathTranslate": {
-    "category": "models",
+    "category": "research",
     "created_at": "2024-09-06",
     "description": "[EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero",
     "first_seen": "2026-10-26",
@@ -15924,7 +15924,7 @@
     "url": "https://github.com/Prat011/awesome-llm-skills"
   },
   "PrathamLearnsToCode/paper2code": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-04-03",
     "description": "Agent skill to turn any arxiv paper into a working implementation",
     "first_seen": "2026-10-26",
@@ -16270,7 +16270,7 @@
     "url": "https://github.com/RSSNext/Folo"
   },
   "RUCAIBox/LLMSurvey": {
-    "category": "other",
+    "category": "research",
     "created_at": "2023-03-14",
     "description": "The official GitHub page for the survey paper \"A Survey of Large Language Models\".",
     "first_seen": "2026-10-26",
@@ -17813,7 +17813,7 @@
     "url": "https://github.com/SolaceProducts/solace-agent-mesh"
   },
   "Spark-To-Paper-Skills/paperjury": {
-    "category": "skills",
+    "category": "research",
     "created_at": "2026-06-02",
     "description": "Pre-submission AI review stress-test for research papers. A Claude Code skill: review, verdict, revise, verify.",
     "first_seen": "2026-10-26",
@@ -19349,7 +19349,7 @@
     "url": "https://github.com/Trystan-SA/claude-design-system-prompt"
   },
   "Tswoen/Paper-Agent": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2025-09-01",
     "description": "Paper-Agent 是一个面向科研人员和学生的智能论文检索与调研工具。项目基于多智能体协作架构（LangGraph），通过自然语言处理（NLP）、自动化搜索，帮助用户高效查找学术论文、分析文献内容，并进行论文调研。Paper-Agent 支持多平台集成、关键词搜索、自动分析、论文调研，提升了学术研究的效率。适用于论文写作、学术调研、科研项目管理等多种场景，是学术调研的理想助手。",
     "first_seen": "2026-12-01",
@@ -20597,7 +20597,7 @@
     "url": "https://github.com/Weizhena/Deep-Research-skills"
   },
   "WenyuChiou/academic-writing-skills": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-04-19",
     "description": "Skill for rigorous academic paper writing, revision, and submission. Field-agnostic with per-paper journal overrides.",
     "first_seen": "2026-12-01",
@@ -20617,7 +20617,7 @@
     "url": "https://github.com/WenyuChiou/academic-writing-skills"
   },
   "WenyuChiou/ai-research-skills": {
-    "category": "assistant",
+    "category": "research",
     "created_at": "2026-04-25",
     "description": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.",
     "first_seen": "2026-10-26",
@@ -20780,7 +20780,7 @@
     "url": "https://github.com/WoYun520/gif-factory"
   },
   "WooooDyy/LLM-Agent-Paper-List": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2023-09-12",
     "description": "The paper list of the 86-page SCIS cover paper \"The Rise and Potential of Large Language Model Based Agents: A Survey\" by Zhiheng Xi et al.",
     "first_seen": "2026-10-26",
@@ -20911,7 +20911,7 @@
     "url": "https://github.com/XiaoDuoYa/codex-with-chatgpt"
   },
   "XiaoMaColtAI/math-modeling-skill": {
-    "category": "coding",
+    "category": "research",
     "created_at": "2026-01-24",
     "description": "数学建模技能 - 面向 CUMCM、MCM/ICM 等数学建模竞赛的三阶段工作流：建模分析、Python/MATLAB 编程与 DOCX 论文生成。包含丰富的算法资源库(优化/预测/评价/图论/机器学习等)、角色指导文档、论文模板和实用工具脚本",
     "first_seen": "2026-10-26",
@@ -23384,7 +23384,7 @@
     "url": "https://github.com/ai-job-search-dev/ai-job-search"
   },
   "ai4s-research/ai4s-skills": {
-    "category": "coding",
+    "category": "research",
     "created_at": "2026-06-27",
     "description": "Open-source agent skills for AI for Science: topic exploration, literature survey, experiments, paper writing, and integrity audit — driven by any coding agent.",
     "first_seen": "2026-10-26",
@@ -23422,7 +23422,7 @@
     "url": "https://github.com/ai4s-research/ai4s-skills"
   },
   "ai4s-research/open-science": {
-    "category": "productivity",
+    "category": "research",
     "created_at": "2026-07-03",
     "description": "Open Science Desktop — local-first, model-agnostic AI research workbench for macOS, Windows & Linux. Open-source Claude Science desktop alternative built on Tauri + MCP + agent skills.",
     "first_seen": "2026-10-26",
@@ -23527,7 +23527,7 @@
     "url": "https://github.com/aiming-lab/SimpleMem"
   },
   "aipoch/medical-research-skills": {
-    "category": "data",
+    "category": "research",
     "created_at": "2026-02-04",
     "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
     "first_seen": "2026-10-26",
@@ -23564,7 +23564,7 @@
     "url": "https://github.com/aipoch/medical-research-skills"
   },
   "aipoch/open-science": {
-    "category": "agent",
+    "category": "research",
     "created_at": "2026-07-03",
     "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
     "first_seen": "2026-10-26",
@@ -27488,7 +27488,7 @@
     "url": "https://github.com/badrisnarayanan/antigravity-claude-proxy"
   },
   "bahayonghang/academic-writing-skills": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-01-01",
     "description": "AI-powered post-writing toolkit for academic papers — format validation, grammar/style polishing, de-AI editing, reference checking, and reviewer-style paper audits. 5 skills for LaTeX, Typst & PDF. Focused on enhancing existing text quality, not generating from scratch.",
     "first_seen": "2026-12-01",
@@ -28243,7 +28243,7 @@
     "url": "https://github.com/blakeblackshear/frigate"
   },
   "blazickjp/arxiv-mcp-server": {
-    "category": "mcp",
+    "category": "research",
     "created_at": "2024-11-29",
     "description": "A local MCP server for agent literature work. Original-LaTeX section reads, BibTeX from arXiv metadata, and topic watches. Papers stay on disk. Search is optional.",
     "first_seen": "2026-10-26",
@@ -28327,7 +28327,7 @@
     "url": "https://github.com/bmad-code-org/BMAD-METHOD"
   },
   "bohyy/academic-ai-prompt": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-02-12",
     "description": "一套为研究生和学术研究者设计的完整AI Prompt库  📖 包含内容： ✨ 40+ 精心设计的AI Prompt ✨ 论文选题系统方法（生成、评估、论证） ✨ 论文查找快速方案（8个不同方案） ✨ 文献综述框架和工具 ✨ Excel自动评估表格 ✨ 3个完整的论证模板  🚀 核心优势： ⚡ 节省时间 50-70%（选题3-5天而不是2-3周） 🎯 科学方法（基于系统的5维度评估体系） 💡 即插即用（所有Prompt直接复制可用） 📚 全流程覆盖（从选题到出版的完整方案）  🎓 适用人群： 👨‍🎓 硕士研究生 | 博士研究生 | 本科毕业设计 | 学术研究者 | 内容创作者  ",
     "first_seen": "2026-12-01",
@@ -28990,7 +28990,7 @@
     "url": "https://github.com/browserwing/browserwing"
   },
   "brycewang-stanford/Auto-Empirical-Research-Skills": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-04-03",
     "description": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP.",
     "first_seen": "2026-10-26",
@@ -29031,7 +29031,7 @@
     "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
   },
   "brycewang-stanford/Awesome-Journal-Skills": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-05-25",
     "description": "Journal-specific Claude Code/Codex skill packs covering mainstream journals — AER, QJE, Nature, Cell, 管理世界, 经济研究 & 200+ more — your fast track to getting published. ｜ 覆盖主流期刊的 Claude Code/Codex 期刊技能包，从选题、识别策略到表格规范与审稿回复全流程，助你快速发论文。",
     "first_seen": "2026-10-26",
@@ -33802,7 +33802,7 @@
     "url": "https://github.com/deepset-ai/haystack"
   },
   "delibae/claude-prism": {
-    "category": "skills",
+    "category": "research",
     "created_at": "2026-02-20",
     "description": "An offline-first scientific writing workspace powered by Claude. LaTeX + Python + 100+ scientific skills all running locally.",
     "first_seen": "2026-10-26",
@@ -34600,7 +34600,7 @@
     "url": "https://github.com/dominikmartn/nothing-design-skill"
   },
   "donghuixin/AI-Vibe-Writing-Skills": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-02-18",
     "description": "Using AI for high quality writing",
     "first_seen": "2026-12-01",
@@ -35300,7 +35300,7 @@
     "url": "https://github.com/duyunzhoudyz/dyz-gongwen-skills"
   },
   "duyunzhoudyz/dyz-med-paper-skills": {
-    "category": "skills",
+    "category": "research",
     "created_at": "2026-11-01",
     "description": "面向中国医生与医学研究生的医学论文写作 Agent Skills：32 个技能覆盖 PubMed 文献检索、统计分析、中英写作、选刊投稿与审稿修回，适用于 Claude Code、Codex。Medical writing skills for Chinese doctors and medical students.",
     "first_seen": "2026-12-03",
@@ -37485,7 +37485,7 @@
     "url": "https://github.com/fcakyon/claude-codex-settings"
   },
   "fcakyon/phd-skills": {
-    "category": "skills",
+    "category": "research",
     "created_at": "2026-03-11",
     "description": "PhD Research Skills for AI Agents: paper reproduction, experiment design, paper review, result comparison and more.",
     "first_seen": "2026-10-26",
@@ -38951,7 +38951,7 @@
     "url": "https://github.com/genieincodebottle/generative-ai"
   },
   "genomoncology/biomcp": {
-    "category": "mcp",
+    "category": "research",
     "created_at": "2025-04-01",
     "description": "BioMCP: Biomedical Model Context Protocol",
     "first_seen": "2026-10-26",
@@ -39872,7 +39872,7 @@
     "url": "https://github.com/google-antigravity/antigravity-sdk-python"
   },
   "google-deepmind/science-skills": {
-    "category": "agent",
+    "category": "research",
     "created_at": "2026-05-13",
     "description": "GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools.",
     "first_seen": "2026-10-26",
@@ -39994,7 +39994,7 @@
     "url": "https://github.com/google-labs-code/stitch-skills"
   },
   "google-research/google-research": {
-    "category": "other",
+    "category": "research",
     "created_at": "2018-10-04",
     "description": "Google Research",
     "first_seen": "2026-10-26",
@@ -40019,7 +40019,7 @@
     "url": "https://github.com/google-research/google-research"
   },
   "google-research/paper-orchestra": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-05-01",
     "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
     "first_seen": "2026-11-17",
@@ -40789,7 +40789,7 @@
     "url": "https://github.com/guillaumemeyer/watermarks-remover"
   },
   "gulucaptain/Best-Paper-Writing-Skill": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-10-28",
     "description": "[Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.",
     "first_seen": "2026-12-01",
@@ -41072,7 +41072,7 @@
     "url": "https://github.com/hanliang97/MatrixMedia"
   },
   "hanlulong/awesome-ai-for-economists": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-02-21",
     "description": "A curated list of AI tools, agent skills, libraries, and resources for economics research, teaching, and policy analysis. Maintained by the OpenEcon team.",
     "first_seen": "2026-10-26",
@@ -42119,7 +42119,7 @@
     "url": "https://github.com/homeassistant-ai/ha-mcp"
   },
   "hoochanlon/hamuleite": {
-    "category": "rag",
+    "category": "research",
     "created_at": "2018-02-15",
     "description": "🌊深度整合全球顶尖学术、金融与教育资源：学术板块汇聚 JSTOR、Taylor & Francis、剑桥大学出版社等权威平台的论文，并接入 Z-Library 影子图书馆的海量电子书；教育板块收录香港、新加坡从小学到高中以及大学学科教科书；金融板块则聚合香橼、摩根、野村等顶级机构的深度研报，只为打破信息孤岛，构建知识平权普惠知识库。",
     "first_seen": "2026-10-26",
@@ -44216,7 +44216,7 @@
     "url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli"
   },
   "jaechang-hits/SciAgent-Skills": {
-    "category": "skills",
+    "category": "research",
     "created_at": "2026-02-18",
     "description": "197 bioinformatics & life science skills for Claude Code and AI agents — BixBench 92.0% accuracy. RNA-seq, single-cell, drug discovery, proteomics, and more. Powers OmicsHorizon.",
     "first_seen": "2026-10-26",
@@ -45074,7 +45074,7 @@
     "url": "https://github.com/jianzhnie/awesome-text-to-video"
   },
   "jihe520/MathModelAgent": {
-    "category": "design",
+    "category": "research",
     "created_at": "2025-01-30",
     "description": "🤖📐专为数学建模设计的 Agent & skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission.",
     "first_seen": "2026-10-26",
@@ -47117,7 +47117,7 @@
     "url": "https://github.com/kyrolabs/awesome-langchain"
   },
   "labarba/sciwrite": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-04-05",
     "description": "Agent Skill for AI-assisted manuscript writing review, based on Dr. Kristin Sainani's \"Writing in the Sciences\" methodology.",
     "first_seen": "2026-12-01",
@@ -47138,7 +47138,7 @@
     "url": "https://github.com/labarba/sciwrite"
   },
   "labmlai/annotated_deep_learning_paper_implementations": {
-    "category": "models",
+    "category": "research",
     "created_at": "2020-08-25",
     "description": "🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠",
     "first_seen": "2026-10-26",
@@ -48754,7 +48754,7 @@
     "url": "https://github.com/linyqh/NarratoAI"
   },
   "lishix520/academic-paper-skills": {
-    "category": "models",
+    "category": "research",
     "created_at": "2026-01-04",
     "description": "Systematic framework for planning and writing academic papers using Claude Code. Includes strategist (planning) and composer (writing) skills with quality checkpoints.",
     "first_seen": "2026-10-26",
@@ -58732,7 +58732,7 @@
     "url": "https://github.com/pbakaus/impeccable"
   },
   "pengjunchi0/codex-visio-paper-figure-skill": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-05-28",
     "description": "科研绘图skill、论文绘图skill、图片转visio等可编辑格式，将生成图转化为论文可编辑图，便于作者调整绘图细节",
     "first_seen": "2026-10-26",
@@ -66944,7 +66944,7 @@
     "url": "https://github.com/titanwings/ex-skill"
   },
   "tizzy916/humanities-writing-companion": {
-    "category": "assistant",
+    "category": "research",
     "created_at": "2026-05-09",
     "description": "End-to-end humanities writing assistant — an Agent Skill (open SKILL.md format). 11 modes from Socratic research-question sharpening through AI-use disclosure. Bilingual (EN/中文), discipline-aware (literature/history/philosophy/art/religion/linguistics + cross-disciplinary). Four-layer critique, calibratable devils advocate, voice preservation.",
     "first_seen": "2026-10-26",
@@ -68224,7 +68224,7 @@
     "url": "https://github.com/udecode/plate"
   },
   "uditgoenka/autoresearch": {
-    "category": "skills",
+    "category": "research",
     "created_at": "2026-03-13",
     "description": "Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code. Inspired by Karpathy's autoresearch. Modify → Verify → Keep/Discard → Repeat forever.",
     "first_seen": "2026-10-26",
@@ -70401,7 +70401,7 @@
     "url": "https://github.com/wang2122/sprix-sage-router"
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
-    "category": "skills",
+    "category": "research",
     "created_at": "2026-03-10",
     "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
     "first_seen": "2026-10-26",
@@ -70538,7 +70538,7 @@
     "url": "https://github.com/waynesutton/builder-skills"
   },
   "wdcpclover/ai4paper": {
-    "category": "marketing",
+    "category": "research",
     "created_at": "2026-02-27",
     "description": "Zotero AI 插件 | Zotero PDF 全文对照翻译 · 期刊分区显示 · AI 精读与综述写作 (Zotero 7–10)",
     "first_seen": "2026-12-01",
@@ -73263,7 +73263,7 @@
     "url": "https://github.com/yzhao062/anomaly-detection-resources"
   },
   "zLanqing/codex-claude-academic-skills": {
-    "category": "design",
+    "category": "research",
     "created_at": "2026-05-14",
     "description": "本仓库包含三个面向学术科研人员的Skills，覆盖从文献阅读、论文写作到科学计算的完整研究工作流。office-academic-skill 负责论文阅读报告与学术 PPT/Word 文档生成；research-writing-skill 提供论文写作、润色与审稿回复辅助；scientific-toolkit-skill 整合 MATLAB/Python 科学计算与期刊级图表生成。三个 Skill 专为中文科研用户设计，可在 Claude Code 和 codex 中一键调用。",
     "first_seen": "2026-10-26",
@@ -74730,7 +74730,7 @@
     "url": "https://github.com/zscole/adversarial-spec"
   },
   "zsyggg/paper-craft-skills": {
-    "category": "learn",
+    "category": "research",
     "created_at": "2026-01-23",
     "description": "Claude Code skills for academic papers: deep analysis, comics, summaries | 论文工艺：深度解读、漫画生成、速览总结",
     "first_seen": "2026-10-26",

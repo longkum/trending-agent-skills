@@ -14,7 +14,7 @@
   // ~/workspace/goals/github-skills-ai/hidden_files/classify.py CATEGORIES.
   var CATEGORY_IDS = ['finance', 'security', 'media', 'design', 'mcp',
     'marketing', 'rag', 'crawl', 'assistant', 'coding', 'agent', 'models',
-    'data', 'learn', 'productivity', 'devops', 'skills', 'game', 'other'];
+    'data', 'research', 'learn', 'productivity', 'devops', 'skills', 'game', 'other'];
   var ENTITIES = Object.freeze({
     amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
     ndash: '–', mdash: '—', middot: ' ', bull: '•', hellip: '…',

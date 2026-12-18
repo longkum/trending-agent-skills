@@ -39,6 +39,7 @@ CATEGORIES = (
     ("agent", "Agent 框架与工作流"),
     ("models", "模型与推理"),
     ("data", "数据分析"),
+    ("research", "科研论文"),
     ("learn", "学习与合集"),
     ("productivity", "效率办公"),
     ("devops", "开发运维"),
