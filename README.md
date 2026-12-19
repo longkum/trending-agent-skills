@@ -4,7 +4,7 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2396 repos tracked**, Skills 1450, AI 946, Total stars 38,425,550, Updated 2026-12-19
+**2397 repos tracked**, Skills 1450, AI 947, Total stars 38,426,050, Updated 2026-12-19
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
@@ -1465,7 +1465,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [Anil-matcha/open-agent-connector](https://github.com/Anil-matcha/open-agent-connector) | 3 | 2024-06-06 | An open-source, self-hosted alternative to Composio, Nango, Merge.dev and Arcade.dev for AI agent integrations, running GitHub, Slack, Hacker News and custom HTTP actions over MCP or REST, for developers self-hosting an agent integration gateway.<br>开源自托管的 AI Agent 集成平台，对标 Composio、Nango、Merge.dev 与 Arcade.dev，通过 MCP 或 REST 运行 GitHub、Slack、Hacker News 与自定义 HTTP 操作，适合自建 Agent 集成网关的开发者。 |
 | [cactus-compute/needle](https://github.com/cactus-compute/needle) | 3 | 2026-02-24 | Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.<br>面向手机、可穿戴设备、智能家居、机器人等微型设备的自动化基础模型：2-bit 量化、仅 8–29 MB，支持工具调用、语音识别、结构化抽取与向量嵌入。 |
 
-## AI (946)
+## AI (947)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -2413,6 +2413,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [video-db/StreamRAG](https://github.com/video-db/StreamRAG) | 506 | 2024-01-16 | A video search and streaming agent: RAG-powered search and Q&A over video content, with ChatGPT and Claude integrations.<br>视频搜索与流式传输 Agent：基于 RAG 对视频内容做搜索与问答，支持 ChatGPT 与 Claude 集成。 |
 | [DataTalksClub/production-ai-agents-for-media-generation](https://github.com/DataTalksClub/production-ai-agents-for-media-generation) | 500 | 2025-05-13 | Free open-source DataTalks.Club course on building, scaling and monitoring production AI agents that generate images, video and audio on serverless GPUs; project-based with YouTube lectures and homework, cohort started 2026-11-16.<br>DataTalks.Club 免费开源课程：在无服务器 GPU 上构建、扩缩与监控生成图片、视频、音频的生产级 AI agent，项目制，含 YouTube 讲座与作业，2026-11-16 开课。 |
 | [HKUSTDial/DataMagic](https://github.com/HKUSTDial/DataMagic) | 500 | 2026-06-20 | HKUST DIAL lab's AI data-to-video generation system: upload a table to get a narrated animated data story, with 139 editable animated-chart recipe cards and a companion datamagic Skill for coding agents to render the video.<br>港科大 DIAL 实验室的 AI 数据视频生成系统：上传表格生成带旁白的动态数据故事，139 张可编辑动态图表配方卡并配套 datamagic Skill 供编程智能体渲染视频。 |
+| [qianshuixia/shrimpreel](https://github.com/qianshuixia/shrimpreel) | 500 | 2026-10-20 | Open-source template for 'one photo to an AI video that follows a viral template' SaaS sites, one site per trending keyword: Cloudflare Workers + D1/R2/KV/Queues full stack with Google sign-in, credit packs and fal.ai video generation, plus a production Christmas-dance showcase site.<br>AI 视频 SaaS 站开源模板：一张照片生成跟随爆款模板的 AI 视频，一个热门关键词一个站，Cloudflare Workers+D1/R2/KV/Queues 全栈，含 Google 登录、积分包与 fal.ai 视频生成，附圣诞舞蹈站生产案例。 |
 | [zrt-ai-lab/ViNote](https://github.com/zrt-ai-lab/ViNote) | 500 | 2025-10-23 | Open-source local-first video knowledge base: paste a Bilibili, YouTube or Douyin link to get a timestamped transcript with AI summaries, knowledge cards and mind maps; ask questions across videos and jump back to the exact clip, and export cards as Xiaohongshu share images.<br>开源本地优先的视频知识库：粘贴 B 站/YouTube/抖音链接，转成带时间轴的原文并出 AI 总结、知识卡片与思维导图，跨视频问答可一键回放原片出处，知识卡片能导出小红书分享图。 |
 | [RVC-Boss/GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | 185 | 2026-11-23 | A few-shot voice cloning and text-to-speech WebUI — synthesize speech from a 5-second sample zero-shot, or fine-tune with just 1 minute of audio for higher similarity. Cross-lingual inference in Chinese, English, Japanese, Korean and Cantonese, with built-in vocal separation, dataset slicing and ASR labeling tools, deployable via Docker or Colab.<br>少样本语音克隆与文本转语音 WebUI：5 秒音频即可零样本合成，1 分钟数据微调可得高相似度声音；支持中英日韩粤跨语言推理，内置伴奏分离、自动切分、ASR 标注等工具，支持 Docker 与 Colab 部署。 |
 
