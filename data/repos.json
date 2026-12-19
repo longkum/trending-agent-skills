@@ -69144,7 +69144,7 @@
     "url": "https://github.com/unifapi-agent/agents"
   },
   "unitycatalog/unitycatalog": {
-    "category": "game",
+    "category": "data",
     "created_at": "2024-06-13",
     "description": "Open, Multi-modal Catalog for Data & AI",
     "first_seen": "2026-12-19",
