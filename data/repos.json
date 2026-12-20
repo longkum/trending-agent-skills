@@ -72676,6 +72676,28 @@
     "track": "skills",
     "url": "https://github.com/wuji-labs/nopua"
   },
+  "wuwangzhang1216/DirectorSKILL": {
+    "category": "media",
+    "created_at": "2026-05-25",
+    "description": "Claude Code skill for AI filmmaking — shot lists, keyframe & video prompts, with 10 director-style overlays (Spielberg, Kubrick, Wong Kar-wai, Nolan...).",
+    "first_seen": "2026-12-20",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-20",
+    "stars": 538,
+    "summary": "AI 拍片导演 skill（Claude Code）：把剧本/一段文字/一张关键帧做成完整制作方案——节拍、导演本、走位、分镜表、关键帧提示词、图生视频运动提示词、声音方案、剪辑时间线与连续性圣经，另有 20 种导演风格滤镜（斯皮尔伯格、库布里克、王家卫、诺兰等）整套叠加。",
+    "summary_en": "Claude Code skill for AI filmmaking: turns a script, a paragraph of prose, or a single keyframe into a complete production plan - beats, director's book, blocking, shot list, keyframe prompts, image-to-video motion prompts, sound plan, edit timeline and continuity bible - with 20 director-style lenses (Spielberg, Kubrick, Wong Kar-wai, Nolan...) as a coherent overlay.",
+    "summary_v": 2,
+    "tags": [
+      "ai-filmmaking",
+      "claude-skill",
+      "storyboard",
+      "prompt-engineering",
+      "cinematic"
+    ],
+    "track": "skills",
+    "url": "https://github.com/wuwangzhang1216/DirectorSKILL"
+  },
   "wuyoscar/GPT-Image2-Skill": {
     "category": "design",
     "created_at": "2026-04-22",
