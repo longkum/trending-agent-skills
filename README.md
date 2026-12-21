@@ -4,13 +4,13 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2400 repos tracked**, Skills 1452, AI 948, Total stars 38,506,786, Updated 2026-12-21
+**2401 repos tracked**, Skills 1453, AI 948, Total stars 38,507,306, Updated 2026-12-21
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
 Raw data: [`data/repos.json`](data/repos.json)
 
-## Skills (1452)
+## Skills (1453)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -1332,6 +1332,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [JungHoonGhae/tossinvest-cli](https://github.com/JungHoonGhae/tossinvest-cli) | 523 | 2026-03-11 | An unofficial Toss Securities CLI and MCP that brings 30+ features not in the official API to the terminal and to AI assistants.<br>托斯证券（Toss Securities）非官方 CLI 与 MCP：在终端与 AI 中使用官方 API 之外的 30+ 功能，面向韩国股票投资者与开发者。 |
 | [emiliaprotocol/emilia-protocol](https://github.com/emiliaprotocol/emilia-protocol) | 521 | 2026-03-13 | An authority control plane for autonomous work: EMILIA Gate enforces finite, customer-owned mandates at protected executor boundaries, while the open protocol keeps evidence verifiable.<br>自主工作的权限控制平面：EMILIA Gate 在受保护的执行边界强制执行客户自有的有限授权，开放协议保证证据可验证，面向需要给 AI 智能体上权限与审计枷锁的团队。 |
 | [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) | 520 | 2026-11-29 | A 57-line agent skill for coding agents making short films and motion pieces from a brief: custom renderers, synthesized audio on the same clock, zero video frameworks, zero templates.<br>57 行的 Agent Skill：给编程 Agent 用的短片制作技能，一句提示进、成片出，自带渲染器与同钟合成音频，不用视频框架和模板。 |
+| [lonely-dance-lab/viral-topic-distill](https://github.com/lonely-dance-lab/viral-topic-distill) | 520 | 2026-12-10 | Viral-topic distillation as a web app plus an Agent skill: collects viral posts, benchmark channels/accounts and hot comments across YouTube, TikTok, Reddit, X, Xiaohongshu and Douyin for one niche, then distills 10 evidence-backed content topics; paste a viral link to replicate its format. Data comes via the Monid API (YouTube/TikTok/Reddit free, X/Xiaohongshu/Douyin pay-per-call); the skill adds duration bucketing, median views, opening-subtitle reading and comment clustering into a local report.<br>爆款选题蒸馏（网页版 + Agent skill）：搜集 YouTube、TikTok、Reddit、X、小红书、抖音一个赛道的爆款、对标频道/账号和热评，蒸馏出 10 个带依据的选题；看中的爆款粘贴链接可复刻同款。数据走 Monid 接口（YouTube/TikTok/Reddit 免费，X/小红书/抖音按次付费），skill 版另做时长分类、播放中位数、爆款开头字幕与热评归类，生成本地报告。 |
 | [gcpdev/llm-council-skill](https://github.com/gcpdev/llm-council-skill) | 518 | 2026-01-03 | A skill for Claude Code that enables brainstorming with other LLMs (ChatGPT, Gemini) before presenting the implementation plan to the user.<br>Claude Code 的 skill：在向用户呈现实施计划之前，先与 ChatGPT、Gemini 等其他 LLM 头脑风暴，面向想用多模型集思广益的开发者。 |
 | [jasonjmcghee/claude-debugs-for-you](https://github.com/jasonjmcghee/claude-debugs-for-you) | 518 | 2025-01-17 | Enables any LLM (e.g. Claude) to interactively debug any language for you via MCP and a VS Code extension.<br>让任意 LLM（如 Claude）通过 MCP 与 VS Code 扩展交互式调试任意语言，面向想让 AI 帮自己调试代码的开发者。 |
 | [muthuishere/mcp-server-bash-sdk](https://github.com/muthuishere/mcp-server-bash-sdk) | 517 | 2025-05-29 | An MCP server SDK/example implemented entirely in bash — build a Model Context Protocol server with no runtime dependency beyond a POSIX shell.<br>完全用 bash 实现的 MCP 服务器 SDK/示例：仅需 POSIX shell、无其他运行时依赖即可构建 MCP 服务器，面向想用最轻量方式写 MCP 服务的开发者。 |

@@ -50585,6 +50585,28 @@
     "track": "skills",
     "url": "https://github.com/lobehub/lobehub"
   },
+  "lonely-dance-lab/viral-topic-distill": {
+    "category": "marketing",
+    "created_at": "2026-12-10",
+    "description": "找爆款、出选题、复刻同款：搜集 YouTube、TikTok、Reddit、X、小红书、抖音的爆款和热评，一键出带依据的选题；看中的爆款粘贴链接就能复刻。网页版 + Agent skill。在线使用：https://topic.aigce.com",
+    "first_seen": "2026-12-21",
+    "gain_7d": 0,
+    "homepage": "https://topic.aigce.com",
+    "last_refreshed": "2026-12-21",
+    "stars": 520,
+    "summary": "爆款选题蒸馏（网页版 + Agent skill）：搜集 YouTube、TikTok、Reddit、X、小红书、抖音一个赛道的爆款、对标频道/账号和热评，蒸馏出 10 个带依据的选题；看中的爆款粘贴链接可复刻同款。数据走 Monid 接口（YouTube/TikTok/Reddit 免费，X/小红书/抖音按次付费），skill 版另做时长分类、播放中位数、爆款开头字幕与热评归类，生成本地报告。",
+    "summary_en": "Viral-topic distillation as a web app plus an Agent skill: collects viral posts, benchmark channels/accounts and hot comments across YouTube, TikTok, Reddit, X, Xiaohongshu and Douyin for one niche, then distills 10 evidence-backed content topics; paste a viral link to replicate its format. Data comes via the Monid API (YouTube/TikTok/Reddit free, X/Xiaohongshu/Douyin pay-per-call); the skill adds duration bucketing, median views, opening-subtitle reading and comment clustering into a local report.",
+    "summary_v": 2,
+    "tags": [
+      "viral-topic",
+      "xiaohongshu",
+      "douyin",
+      "content-creation",
+      "tiktok"
+    ],
+    "track": "skills",
+    "url": "https://github.com/lonely-dance-lab/viral-topic-distill"
+  },
   "looplj/axonhub": {
     "category": "models",
     "created_at": "2025-09-09",
