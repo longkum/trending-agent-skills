@@ -14613,6 +14613,28 @@
     "track": "ai",
     "url": "https://github.com/NopeCHALLC/nopecha-extension"
   },
+  "Norman-bury/research-writing-skill": {
+    "category": "research",
+    "created_at": "2026-03-04",
+    "description": "科研写作助手 (Research Writing Assistant)",
+    "first_seen": "2026-12-22",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-22",
+    "stars": 3809,
+    "summary": "科研写作助手 skill：把论文写作做成基于自有知识库、带门禁校验的工程化协作系统，覆盖去 AI 味、科研绘图、学术润色、综述写法与审稿回复，从单段改写/中译英到整篇小论文、多章硕博大论文、独立综述与开题中期全流程；面向本科生、硕博研究生与科研人员。",
+    "summary_en": "A research-writing assistant skill that turns paper writing into a knowledge-base-driven, gate-checked engineering workflow: de-AI-flavor rewriting, scientific figure drawing, academic polishing, review-article writing and reviewer responses, from single-paragraph edits and Chinese-to-English translation to full papers, multi-chapter theses, standalone reviews and proposal/midterm reports. Aimed at undergraduates, graduate students and researchers.",
+    "summary_v": 2,
+    "tags": [
+      "research-writing",
+      "academic-writing",
+      "paper-writing",
+      "thesis",
+      "writing-assistant"
+    ],
+    "track": "skills",
+    "url": "https://github.com/Norman-bury/research-writing-skill"
+  },
   "NousResearch/hermes-agent": {
     "category": "learn",
     "created_at": "2025-07-22",
@@ -35388,6 +35410,28 @@
     "track": "skills",
     "url": "https://github.com/diet103/claude-code-infrastructure-showcase"
   },
+  "diffusionstudio/editor": {
+    "category": "media",
+    "created_at": "2026-07-07",
+    "description": "The VS Code of video editing, built for agents.",
+    "first_seen": "2026-12-22",
+    "gain_7d": 0,
+    "homepage": "https://diffusion.studio",
+    "last_refreshed": "2026-12-22",
+    "stars": 3693,
+    "summary": "Diffusion Studio：为 Agent 设计的视频编辑器（YC F24），用 Codex、Claude Code、OpenCode 或 Pi 剪视频，桌面端（macOS/Windows）做精修；每次编辑都落成真实代码，Agent 始终看到最新版，另有无头模式。能剪辑、去语气词、加字幕、调色、做动效与渲染，也做长视频切片改竖屏、视频摘要与场景检索。",
+    "summary_en": "Diffusion Studio, a video editor built for agents (YC F24): edit with Codex, Claude Code, OpenCode or Pi and refine in a full desktop app (macOS/Windows). Every edit is written to real code so the agent always sees the latest version; a headless mode is available. Handles cutting, filler-word removal, subtitles, color, animation and rendering, plus clipping long videos for social and video summarization/scene search.",
+    "summary_v": 2,
+    "tags": [
+      "video-editing",
+      "video-editor",
+      "motion-graphics",
+      "clipping",
+      "subtitles"
+    ],
+    "track": "ai",
+    "url": "https://github.com/diffusionstudio/editor"
+  },
   "digitalsamba/agent-video-toolkit": {
     "category": "media",
     "created_at": "2025-12-09",
@@ -38637,6 +38681,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/fahniazz/claude-shorts-skills"
+  },
+  "fahniazz/shorts-studio-skills": {
+    "category": "media",
+    "created_at": "2026-11-18",
+    "description": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
+    "first_seen": "2026-12-22",
+    "gain_7d": 0,
+    "homepage": "https://www.youtube.com/@UntoldAnimationYT",
+    "last_refreshed": "2026-12-22",
+    "stars": 1019,
+    "summary": "竖屏短视频 Agent skills 包（Claude Code / Codex / Gemini CLI）：在本机用 Remotion + three.js 渲染 3D 动画故事短片、逐词同步字幕、Minecraft 故事脚本与代码驱动的 Minecraft 剧情视频，附 Minecraft 渲染引擎；不用 AI 视频生成模型，画面全在本机渲染，面向 YouTube Shorts/TikTok/Reels。",
+    "summary_en": "Agent skills for vertical shorts (Claude Code, Codex, Gemini CLI): render 3D animated story shorts, word-synced captions, Minecraft short scripts and code-driven Minecraft story videos locally with Remotion and three.js, including the Minecraft render engine. No AI video generator is used; every frame renders on your own PC, targeting YouTube Shorts, TikTok and Reels.",
+    "summary_v": 2,
+    "tags": [
+      "youtube-shorts",
+      "remotion",
+      "animation",
+      "minecraft",
+      "captions"
+    ],
+    "track": "skills",
+    "url": "https://github.com/fahniazz/shorts-studio-skills"
   },
   "fallow-rs/fallow": {
     "category": "coding",
@@ -48681,6 +48747,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/kunal-kushwaha/Competitive-Programming-Resources"
+  },
+  "kurbaitaev/ghost-editor": {
+    "category": "media",
+    "created_at": "2026-09-24",
+    "description": "ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with Codex.",
+    "first_seen": "2026-12-22",
+    "gain_7d": 0,
+    "homepage": "https://ghost-editor.dev",
+    "last_refreshed": "2026-12-22",
+    "stars": 1483,
+    "summary": "Claude Code / Codex 口播剪辑 skill：把手机拍的真人口播原片（反复重录的长素材）剪成 1080×1920 竖屏成片，自动挑每句最好的一遍、去停顿、加字幕与场景音效，内置 21 种风格，在本机渲染；剪前先出逐切点审批页供确认，成片带停顿/音量/字幕/B-roll 自检。MIT 开源，面向 TikTok/Reels/Shorts 创作者。",
+    "summary_en": "A Claude Code / Codex talking-head editing skill: turns a raw phone recording full of retakes into a finished 1080x1920 vertical reel, picking the best take of each line, cutting pauses, adding captions, scenes and sound, in 21 built-in styles rendered locally on your Mac. It shows an approval page with a frame at every cut first, then self-checks pauses, levels, caption size and B-roll. MIT-licensed, aimed at TikTok/Reels/Shorts creators.",
+    "summary_v": 2,
+    "tags": [
+      "video-editing",
+      "talking-head",
+      "short-form-video",
+      "captions",
+      "tiktok"
+    ],
+    "track": "skills",
+    "url": "https://github.com/kurbaitaev/ghost-editor"
   },
   "kyegomez/OpenMythos": {
     "category": "other",
@@ -76431,6 +76519,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/zenstory-ai/novel-to-game"
+  },
+  "zenstory-ai/oh-story": {
+    "category": "marketing",
+    "created_at": "2026-04-22",
+    "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+    "first_seen": "2026-12-22",
+    "gain_7d": 0,
+    "homepage": "https://zenstory.ai/zh/oh-story",
+    "last_refreshed": "2026-12-22",
+    "stars": 9650,
+    "summary": "网文写作 skill 包（14 个 skill，适配 Claude Code / Codex 等编程 Agent）：扫榜选材、拆解爆款、大纲细纲、长短篇连载、伏笔追踪、去 AI 味与封面生成一条龙；用文件系统当记忆，设定/大纲/正文/追踪分目录保存，换会话可续写。注：库内已有其 claudecode/dsh 变体仓，此为本体仓。",
+    "summary_en": "A web-novel writing skill pack (14 skills for Claude Code, Codex and similar coding agents): trending-list scanning, hit deconstruction, outlines, long/short serial writing, foreshadowing tracking, de-AI-flavor rewriting and cover generation in one workflow. It uses the filesystem as memory, storing settings, outlines, chapters and tracking state in separate folders so writing resumes across sessions. Note: its claudecode/dsh variant repos are already in the library; this is the main repo.",
+    "summary_v": 2,
+    "tags": [
+      "web-novel",
+      "novel-writing",
+      "creative-writing",
+      "ai-writing",
+      "fiction-writing"
+    ],
+    "track": "skills",
+    "url": "https://github.com/zenstory-ai/oh-story"
   },
   "zenstory-ai/oh-story-claudecode": {
     "category": "design",
