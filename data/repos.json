@@ -2196,6 +2196,28 @@
     "track": "skills",
     "url": "https://github.com/AgriciDaniel/claude-seo"
   },
+  "AgriciDaniel/claude-shorts": {
+    "category": "media",
+    "created_at": "2026-02-16",
+    "description": "Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping",
+    "first_seen": "2026-12-23",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-23",
+    "stars": 948,
+    "summary": "Claude Code 长转短视频 skill：10 步交互流水线把长视频切成竖屏短片——faster-whisper 逐词转录、自动识别口播/录屏/播客、Claude 按钩子与情绪等 5 维给 8–12 个候选片段打分、人工选段后按词边界与音频静音吸附切点，Remotion 渲染 1080×1920 带动画字幕成片，录屏类带光标跟踪平移，面向 Shorts/TikTok/Reels。",
+    "summary_en": "A Claude Code longform-to-shortform skill: a 10-step interactive pipeline that turns long videos into vertical clips - faster-whisper word-level transcription, auto-detection of talking-head/screen-recording/podcast, Claude scoring 8-12 candidate segments on five dimensions (hook, coherence, emotion, value density, payoff), human segment approval, cut points snapped to word boundaries and audio silences, then Remotion rendering at 1080x1920 with animated captions and cursor-tracking pan for screen recordings, targeting Shorts/TikTok/Reels.",
+    "summary_v": 2,
+    "tags": [
+      "claude-code-skill",
+      "content-creation",
+      "short-form-video",
+      "remotion",
+      "captions"
+    ],
+    "track": "skills",
+    "url": "https://github.com/AgriciDaniel/claude-shorts"
+  },
   "AgriciDaniel/claude-youtube": {
     "category": "marketing",
     "created_at": "2026-03-05",
@@ -19538,6 +19560,28 @@
     "track": "skills",
     "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
   },
+  "Tenney95/AI-Canvas-tauri": {
+    "category": "media",
+    "created_at": "2026-05-27",
+    "description": "AI画布、AI短剧创作工具：免费、轻量的无限画布，支持短剧剧本、角色管理、分镜、图像/视频生成和短剧剪辑，集成 ComfyUI、Agent、MCP。Free AI canvas and short drama maker.",
+    "first_seen": "2026-12-23",
+    "gain_7d": 0,
+    "homepage": "https://tenney95.github.io/AI-Canvas-tauri/",
+    "last_refreshed": "2026-12-23",
+    "stars": 504,
+    "summary": "AI 画布与 AI 短剧创作桌面工具（Tauri 2，本地优先）：无限画布上编排文本/图像/视频/音频/分镜节点，支持短剧剧本、角色与资产管理、图像/视频生成和短剧剪辑，集成 ComfyUI、对话 Agent 与 MCP；一部剧拆成剧集与分集画布、角色库整部共用。注：当前为 source-available 许可，作者称星数达 10k 后转 MIT。",
+    "summary_en": "An AI canvas and AI short-drama creation desktop app (Tauri 2, local-first): arrange text, image, video, audio and storyboard nodes on an infinite canvas, with short-drama screenwriting, character/asset management, image and video generation and short-drama editing, integrating ComfyUI, a chat agent and MCP. A series splits into episode canvases sharing one character library. Note: currently source-available; the author says it switches to MIT at 10k stars.",
+    "summary_v": 2,
+    "tags": [
+      "ai-short-drama",
+      "infinite-canvas",
+      "comfyui",
+      "storyboard",
+      "video-generation"
+    ],
+    "track": "ai",
+    "url": "https://github.com/Tenney95/AI-Canvas-tauri"
+  },
   "TensorBlock/awesome-mcp-servers": {
     "category": "mcp",
     "created_at": "2025-04-04",
@@ -20720,6 +20764,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/Vexa-ai/vexa"
+  },
+  "VideoAIGuard/plugin": {
+    "category": "media",
+    "created_at": "2025-03-24",
+    "description": "面向 B 站、抖音与小红书的 AI 内容治理浏览器扩展：AI 文案评分标注、十万级外部黑名单与社区共享评论屏蔽池",
+    "first_seen": "2026-12-23",
+    "gain_7d": 0,
+    "homepage": "https://vag.xiaobaozi.cn/",
+    "last_refreshed": "2026-12-23",
+    "stars": 856,
+    "summary": "面向 B 站、抖音与小红书的 AI 内容治理浏览器扩展（GPL-2.0，Chrome/Edge/Firefox）：结合标题、简介与字幕给视频文案打 AI 感评分并在卡片与播放页标注，无字幕视频可选用 Groq Whisper 转录音频再分析；疑似 AI 评论一键折叠，另有十万级外部黑名单与社区共享评论屏蔽池。",
+    "summary_en": "An AI content-governance browser extension for Bilibili, Douyin and Xiaohongshu (GPL-2.0, Chrome/Edge/Firefox): scores how AI-generated a video's script looks from its title, description and subtitles and labels it on cards and the watch page, optionally transcribing audio with Groq Whisper when there are no subtitles. Suspected AI comments fold in one click, backed by a 100k-scale external blocklist and a community-shared comment block pool.",
+    "summary_v": 2,
+    "tags": [
+      "ai-content-detection",
+      "bilibili",
+      "douyin",
+      "xiaohongshu",
+      "browser-extension"
+    ],
+    "track": "skills",
+    "url": "https://github.com/VideoAIGuard/plugin"
   },
   "VikashLoomba/copilot-mcp": {
     "category": "mcp",
@@ -36444,6 +36510,28 @@
     ],
     "track": "ai",
     "url": "https://github.com/dromara/liteflow"
+  },
+  "dsd2077/CyberVerse": {
+    "category": "media",
+    "created_at": "2026-04-18",
+    "description": "Self hosted, real-time digital human agent platform. Build voice-first AI agents with WebRTC, persona memory, tools, RAG, and optional digital-human video.",
+    "first_seen": "2026-12-23",
+    "gain_7d": 0,
+    "homepage": "https://www.cyberverse.cc",
+    "last_refreshed": "2026-12-23",
+    "stars": 2175,
+    "summary": "自托管实时数字人 Agent 平台（GPL-3.0）：一张照片生成会说话的数字人，WebRTC 实时语音交互，带人格记忆、工具调用、RAG 与口型同步，可接 Vidu 云端 API 免本地 GPU；定位语音优先的 AI 伙伴/助手，也可用于数字人口播与直播场景。",
+    "summary_en": "A self-hosted real-time digital-human agent platform (GPL-3.0): one photo becomes a talking digital human with WebRTC voice interaction, persona memory, tool use, RAG and lip-sync, optionally via the Vidu cloud API so no local GPU is needed. Positioned as a voice-first AI companion/assistant, also usable for digital-human presenting and livestreaming.",
+    "summary_v": 2,
+    "tags": [
+      "digital-human",
+      "talking-avatar",
+      "voice-agent",
+      "lip-sync",
+      "webrtc"
+    ],
+    "track": "ai",
+    "url": "https://github.com/dsd2077/CyberVerse"
   },
   "dsh-market/dsh-market": {
     "category": "agent",
