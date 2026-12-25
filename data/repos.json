@@ -11137,6 +11137,29 @@
     "track": "ai",
     "url": "https://github.com/KhazP/vibe-coding-prompt-template"
   },
+  "Kianzzz/xilo-opus-video": {
+    "category": "media",
+    "created_at": "2026-09-28",
+    "description": "用 Claude Opus 5.5 写代码做视频：先给三个方案和预览，确认后逐帧渲染成片 | Canvas / WebGL / Three.js / Remotion / HyperFrames | Claude Code Skill",
+    "first_seen": "2026-12-25",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-25",
+    "stars": 502,
+    "summary": "用代码做视频的 Claude Code Skill（MIT）：输入想法、文章、产品网址、代码库或参考视频，先给三个差异化方案及关键帧或 2–4 秒预览，确认后写成可复用的 brief.md，再逐镜头制作、逐镜头出静帧自检并渲染 MP4；技术栈含 Canvas、WebGL、Three.js、Remotion、HyperFrames 与 Manim，配乐由代码合成。",
+    "summary_en": "A Claude Code skill for making videos with code (MIT): give it an idea, article, product URL, codebase or reference video and it first proposes three deliberately different concepts with keyframes or 2-4 second previews; after approval it writes a reusable brief.md, builds shot by shot with still-frame self-checks, and renders an MP4. Stack includes Canvas, WebGL, Three.js, Remotion, HyperFrames and Manim, with code-synthesized music.",
+    "summary_v": 2,
+    "tags": [
+      "claude-code-skill",
+      "remotion",
+      "code-video",
+      "motion-graphics",
+      "hyperframes"
+    ],
+    "topics": [],
+    "track": "skills",
+    "url": "https://github.com/Kianzzz/xilo-opus-video"
+  },
   "Kiln-AI/Kiln": {
     "category": "rag",
     "created_at": "2024-07-23",
@@ -23078,6 +23101,37 @@
     "track": "skills",
     "url": "https://github.com/adhikasp/mcp-client-cli"
   },
+  "adhiprib/humanizer-indonesia": {
+    "category": "skills",
+    "created_at": "2026-10-24",
+    "description": "Membuat tulisan AI lebih luwes dan enak dibaca, bukan untuk mengelabui deteksi AI",
+    "first_seen": "2026-12-25",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-25",
+    "stars": 503,
+    "summary": "印尼语 AI 文本润色的 Claude skill（MIT，v1.7.3）：去除堆叠的名物化、过量连接词、均匀句式与英文直译痕迹，让文本回到作者语气，也可审计其他模型改过的稿件，支持自定义 voice preset；明确声明不为绕过 AI 检测而作、不承诺检测分数，产出是待人工编辑的草稿。",
+    "summary_en": "A Claude skill for editing Indonesian AI-written text (MIT, v1.7.3): removes stacked nominalizations, excess connectors, uniform sentence rhythm and English calques so the text returns to the author's voice, can audit drafts edited by other models, and supports custom voice presets. Explicitly not built to evade AI detectors and promises no detector score; the output is a draft for human editing.",
+    "summary_v": 2,
+    "tags": [
+      "humanizer",
+      "ai-writing",
+      "claude-skill",
+      "academic-writing",
+      "indonesian"
+    ],
+    "topics": [
+      "academic-writing",
+      "ai-writing",
+      "bahasa-indonesia",
+      "claude",
+      "claude-skill",
+      "humanizer",
+      "indonesian"
+    ],
+    "track": "skills",
+    "url": "https://github.com/adhiprib/humanizer-indonesia"
+  },
   "adithya-s-k/manim_skill": {
     "category": "skills",
     "created_at": "2026-01-22",
@@ -28496,6 +28550,28 @@
     ],
     "track": "skills",
     "url": "https://github.com/bahayonghang/academic-writing-skills"
+  },
+  "bangtutorial/bang-motion": {
+    "category": "media",
+    "created_at": "2026-09-05",
+    "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
+    "first_seen": "2026-12-25",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-25",
+    "stars": 3943,
+    "summary": "把 AI 编码 agent 变成动态设计师的 agent skill（MIT，兼容 Claude Code、Codex、Gemini CLI 与 Cursor）：做片头、宣传片、产品演示、动态排字与七种讲解片风格，输出单个 index.html、播放像视频而非幻灯片；含卡通角色动画、代码合成音效，并可导出为可编辑的 After Effects 合成。",
+    "summary_en": "An agent skill that turns an AI coding agent into a motion designer (MIT; works with Claude Code, Codex, Gemini CLI and Cursor): openers, promos, product demos, kinetic typography and seven explainer styles, delivered as a single index.html that plays like video, not slides. Includes cartoon-character animation, code-synthesized sound effects, and export to an editable After Effects comp.",
+    "summary_v": 2,
+    "tags": [
+      "motion-graphics",
+      "kinetic-typography",
+      "explainer-video",
+      "agent-skill"
+    ],
+    "topics": [],
+    "track": "skills",
+    "url": "https://github.com/bangtutorial/bang-motion"
   },
   "basicmachines-co/basic-memory": {
     "category": "other",
@@ -34954,6 +35030,36 @@
     ],
     "track": "ai",
     "url": "https://github.com/decolua/9router"
+  },
+  "deenukhan/animation-styles": {
+    "category": "media",
+    "created_at": "2026-11-10",
+    "description": "39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every style, ready to retell with your own story.",
+    "first_seen": "2026-12-25",
+    "gain_7d": 0,
+    "homepage": "https://www.instagram.com/neuraltech.ai",
+    "last_refreshed": "2026-12-25",
+    "stars": 500,
+    "summary": "Claude Code 动画风格 skill（MIT）：39 种全部用代码（SVG 与 canvas、Remotion 渲染）绘制的动画风格——白板、粉笔板、水彩、浮世绘、像素画、默片等，同一支 5 秒短片以 39 种风格各重绘一遍；给它自己的故事即可按选定风格出 MP4，不使用图像或视频生成模型。",
+    "summary_en": "A Claude Code animation-styles skill (MIT): 39 animation styles drawn entirely in code (SVG and canvas, rendered with Remotion) - whiteboard, chalkboard, watercolour, ukiyo-e, pixel art, silent film and more - with the same 5-second film redrawn in every style. Give Claude your own story and it retells it in the chosen style as an MP4, with no image or video generation models involved.",
+    "summary_v": 2,
+    "tags": [
+      "animation",
+      "remotion",
+      "claude-skill",
+      "motion-graphics",
+      "svg"
+    ],
+    "topics": [
+      "animation",
+      "claude-code",
+      "claude-skill",
+      "motion-graphics",
+      "remotion",
+      "svg"
+    ],
+    "track": "skills",
+    "url": "https://github.com/deenukhan/animation-styles"
   },
   "deeplethe/solid-glass": {
     "category": "other",
@@ -52794,6 +52900,44 @@
     "track": "skills",
     "url": "https://github.com/maziyarpanahi/openmed"
   },
+  "mcncarl/yichen-skills": {
+    "category": "marketing",
+    "created_at": "2026-02-11",
+    "description": "公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving, transcription and publishing. For Claude Code and Codex. Personal non-commercial use.",
+    "first_seen": "2026-12-25",
+    "gain_7d": 0,
+    "homepage": "https://yichen.ai/products/skills/",
+    "last_refreshed": "2026-12-25",
+    "stars": 5600,
+    "summary": "面向 Claude Code、Codex 等 agent 的 9 个独立 skills 加 1 个 Codex plugin：公众号文章读取并存为 Markdown、抖音与小红书收藏导出、公开链接内容归档、音视频转文字与字幕、X Articles 草稿上传，另含微信、企业微信与 QQ 本地数据查找；个人非商业使用免费，商用需事先书面许可。",
+    "summary_en": "Nine standalone skills and one Codex plugin for Claude Code, Codex and compatible agents: read WeChat official-account articles into Markdown, export Douyin and Xiaohongshu favorites, archive public links, transcribe audio/video with timestamps or subtitles, and upload X Articles drafts, plus local WeChat, WeCom and QQ data lookup. Free for personal non-commercial use; commercial use needs prior written permission.",
+    "summary_v": 2,
+    "tags": [
+      "agent-skills",
+      "xiaohongshu",
+      "douyin",
+      "wechat-official-account",
+      "transcription"
+    ],
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "automation",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "creator-tools",
+      "douyin",
+      "mcp",
+      "speech-to-text",
+      "transcription",
+      "wechat-official-account",
+      "xiaohongshu"
+    ],
+    "track": "skills",
+    "url": "https://github.com/mcncarl/yichen-skills"
+  },
   "mcp-use/mcp-use": {
     "category": "mcp",
     "created_at": "2025-03-28",
@@ -68332,6 +68476,48 @@
     ],
     "track": "ai",
     "url": "https://github.com/swjybky/deepwrite"
+  },
+  "synvia-corp/Open-Higgsfield": {
+    "category": "media",
+    "created_at": "2026-12-04",
+    "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+    "first_seen": "2026-12-25",
+    "gain_7d": 0,
+    "homepage": "https://videorouter.sh/open-higgsfield/docs",
+    "last_refreshed": "2026-12-25",
+    "stars": 734,
+    "summary": "Higgsfield 的免费开源替代（MIT）：一个应用做 AI 图像、视频、音频与成品短片，接入 240 多个模型（Seedance、Kling、Veo、FLUX、Wan、MiniMax 等），带 Ads 与 Shorts 制作工作室、CLI 与 MCP；可在浏览器、桌面端或 Docker 自托管，自填模型服务商 key 或用自己的 GPU 跑模型。",
+    "summary_en": "A free, open-source alternative to Higgsfield (MIT): make AI images, videos, audio and finished clips with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax and more), with Ads and Shorts production studios plus CLI and MCP. Runs in the browser, as a desktop app or via Docker self-hosting, using your own provider key or your own GPU.",
+    "summary_v": 2,
+    "tags": [
+      "ai-video",
+      "text-to-video",
+      "video-generation",
+      "higgsfield-alternative",
+      "mcp"
+    ],
+    "topics": [
+      "ai-agent",
+      "ai-video",
+      "fastapi",
+      "flux",
+      "generative-ai",
+      "higgsfield",
+      "higgsfield-alternative",
+      "image-generation",
+      "kling",
+      "mcp",
+      "open-higgsfield",
+      "open-source",
+      "seedance",
+      "self-hosted",
+      "text-to-image",
+      "text-to-video",
+      "video-generation",
+      "wan"
+    ],
+    "track": "ai",
+    "url": "https://github.com/synvia-corp/Open-Higgsfield"
   },
   "syrizelink/OpenFic": {
     "category": "marketing",
