@@ -10651,6 +10651,42 @@
     "track": "skills",
     "url": "https://github.com/JuliusBrussee/caveman"
   },
+  "JuneYaooo/awesome-ai-media-cn": {
+    "category": "media",
+    "created_at": "2026-04-19",
+    "description": "AI 视频制作与自媒体运营工具精选合集 — 涵盖一键生成、文生视频、多平台分发、字幕翻译等 150+ 开源项目，每周更新。",
+    "first_seen": "2026-12-27",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-27",
+    "stars": 500,
+    "summary": "AI 视频制作与自媒体运营工具中文精选合集（CC0，每周更新）：按一键视频生成、文生视频模型、自媒体运营、社媒爬虫与竞品分析、字幕本地化、AI 短剧、视频分析笔记、数字人、编程式视频与视频编辑库分类，收录 150 多个开源项目并标注星数。",
+    "summary_en": "A Chinese curated list of AI video-production and self-media operations tools (CC0, updated weekly): 150+ open-source projects sorted into one-click video generation, text-to-video models, self-media operations, social scraping and competitor analysis, subtitle localization, AI short drama, video analysis notes, digital humans, programmatic video and video-editing libraries, each with its star count.",
+    "summary_v": 2,
+    "tags": [
+      "awesome-list",
+      "ai-video",
+      "short-video",
+      "social-media",
+      "content-creation"
+    ],
+    "topics": [
+      "ai-video",
+      "automation",
+      "awesome",
+      "awesome-list",
+      "content-creation",
+      "short-video",
+      "social-media",
+      "subtitle-generation",
+      "text-to-video",
+      "tiktok",
+      "video-editing",
+      "video-generation"
+    ],
+    "track": "ai",
+    "url": "https://github.com/JuneYaooo/awesome-ai-media-cn"
+  },
   "JuneYaooo/gpt-image2-ppt-skills": {
     "category": "productivity",
     "created_at": "2026-04-19",
@@ -25312,6 +25348,29 @@
     ],
     "track": "ai",
     "url": "https://github.com/alfredxw/denova"
+  },
+  "ali2000hos/persian-writing": {
+    "category": "marketing",
+    "created_at": "2026-07-17",
+    "description": "Professional Persian (Farsi) writing & RTL documents skill for any AI — نگارش فارسی حرفه‌ای برای هوش مصنوعی",
+    "first_seen": "2026-12-27",
+    "gain_7d": 0,
+    "homepage": "https://github.com/ali2000hos/persian-writing/releases/latest",
+    "last_refreshed": "2026-12-27",
+    "stars": 536,
+    "summary": "面向任意 AI 的专业波斯语（Farsi）写作与 RTL 文档 skill（MIT）：修两类毛病——一眼假的机器波斯语腔调（滥用正式套语、三段式排比、破折号）和排版翻车（左对齐的 RTL、半空格断裂、阿拉伯字母混入）；含语域识别、10 类报告、英波互译规则、词库查询、本地化与拼写检查，配 Vazirmatn 与 Lalezar 字体。",
+    "summary_en": "A professional Persian (Farsi) writing and RTL-documents skill for any AI (MIT): fixes prose that screams machine Persian (stock formalisms, rule-of-three triads, em dashes) and documents that betray the text (left-aligned RTL, broken half-spaces, Arabic letterforms). Covers register detection, ten report types, EN-FA translation rules, lexicon lookup, localization and spelling checks, with Vazirmatn and Lalezar fonts.",
+    "summary_v": 2,
+    "tags": [
+      "persian-writing",
+      "rtl",
+      "writing-skill",
+      "translation",
+      "localization"
+    ],
+    "topics": [],
+    "track": "skills",
+    "url": "https://github.com/ali2000hos/persian-writing"
   },
   "aliasrobotics/cai": {
     "category": "agent",
@@ -41675,6 +41734,37 @@
     "track": "skills",
     "url": "https://github.com/glitternetwork/pinme"
   },
+  "gmidave/ai-motion-studio": {
+    "category": "media",
+    "created_at": "2026-12-17",
+    "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
+    "first_seen": "2026-12-27",
+    "gain_7d": 0,
+    "homepage": "https://x.com/GMIDave",
+    "last_refreshed": "2026-12-27",
+    "stars": 629,
+    "summary": "把 Codex、Claude Code 或 Cursor 变成动态图形、3D、特效、剪辑与音频工作室的工具包（工具包 MIT）：不打包 38 个开源工具本体，而是给 agent 一层统一控制面——路由规则、6 个独立 skills（动态图形、3D/CAD、AI 视频与高斯泼溅、剪辑导出、字幕、语音音频）、分档安装器、HyperFrames/Remotion/Three.js/Manim 等起步模板、母版与自动字幕流水线脚本，另带 Blender MCP 配置。",
+    "summary_en": "A toolkit that turns Codex, Claude Code or Cursor into a motion-graphics, 3D, VFX, editing and audio studio (toolkit MIT): instead of vendoring 38 open-source tools, it gives the coding agent one control plane - routing rules, six standalone skills (motion graphics, 3D/CAD, AI video and Gaussian splatting, editing/export, captions, voice/audio), a profile-based installer, starter templates for HyperFrames, Remotion, Three.js and Manim, mastering and auto-caption pipeline scripts, and a Blender MCP config.",
+    "summary_v": 2,
+    "tags": [
+      "motion-graphics",
+      "remotion",
+      "video-editing",
+      "coding-agents",
+      "manim"
+    ],
+    "topics": [
+      "ai",
+      "coding-agents",
+      "manim",
+      "motion-graphics",
+      "remotion",
+      "threejs",
+      "video-editing"
+    ],
+    "track": "skills",
+    "url": "https://github.com/gmidave/ai-motion-studio"
+  },
   "gnipbao/story-to-handdrawn-video": {
     "category": "skills",
     "created_at": "2026-07-21",
@@ -46910,6 +47000,42 @@
     ],
     "track": "skills",
     "url": "https://github.com/jeecgboot/JeecgBoot"
+  },
+  "jeffstric/ZJT": {
+    "category": "media",
+    "created_at": "2026-03-04",
+    "description": "Open-source, AI-agent-driven platform that turns a marketing brief into finished video — script, storyboard, and synthesis, with video cloning, brand-IP consistency, and batch A/B creative",
+    "first_seen": "2026-12-27",
+    "gain_7d": 0,
+    "homepage": "http://ailive.perseids.cn",
+    "last_refreshed": "2026-12-27",
+    "stars": 516,
+    "summary": "智剧通：AI 智能体驱动的营销内容制作平台，8 个专家智能体协同把营销 brief 做成品牌视频、营销短片与短剧——剧本创作、无限画布多宫格分镜、视频合成，含视频克隆、品牌 IP 一致性与批量 A/B 创意；支持 10 多种 LLM 切换、团队协作与 Docker 部署，浏览器端开箱即用。",
+    "summary_en": "ZJT (Zhijutong), an AI-agent-driven marketing-content platform: eight specialist agents turn a marketing brief into brand videos, marketing shorts and short dramas - script writing, infinite-canvas multi-panel storyboarding and video synthesis, with video cloning, brand-IP consistency and batch A/B creative. Supports 10+ switchable LLMs, team collaboration and Docker deployment, ready to use in the browser.",
+    "summary_v": 2,
+    "tags": [
+      "ai-video",
+      "short-drama",
+      "storyboard",
+      "multi-agent",
+      "video-generation"
+    ],
+    "topics": [
+      "ai",
+      "ai-video",
+      "ai-video-generator",
+      "docker",
+      "llm",
+      "multi-agent",
+      "opensource",
+      "short-drama",
+      "short-film",
+      "storyboard",
+      "storytelling",
+      "video-generation"
+    ],
+    "track": "ai",
+    "url": "https://github.com/jeffstric/ZJT"
   },
   "jeremylongshore/tons-of-skills-marketplace": {
     "category": "agent",
