@@ -8839,6 +8839,32 @@
     "track": "skills",
     "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models"
   },
+  "HanyuanWang/LiveStream-Agent-Studio": {
+    "category": "media",
+    "created_at": "2026-08-22",
+    "description": "面向抖音直播电商的 Windows 本地 AI Agent Studio，贯通主播发现、直播洞察、直播复盘与短视频内容编导的统一智能工作流。",
+    "first_seen": "2026-12-28",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-28",
+    "stars": 1963,
+    "summary": "面向抖音直播电商的 Windows 本地优先 AI Agent 工作台（MIT，v0.2.0-beta）：主播发现（读蝉妈妈榜单/主播页生成结构化达人拆解）、直播拆解（录屏转秒级时间戳逐字稿并导出 Excel）、直播复盘（逐字稿对齐分钟级流量数据，分析话术阶段与进出/停留/互动/商品点击，输出 Excel/Word 报告）、短视频内容编导，统一入口沉淀榜单、录屏、逐字稿与脚本资产。",
+    "summary_en": "A local-first Windows AI agent workspace for Douyin livestream commerce teams (MIT, v0.2.0-beta): creator discovery (structured creator breakdowns from Chanmama rankings/pages), livestream breakdown (recordings to second-level timestamped transcripts exported to Excel), live review (transcripts aligned with minute-level traffic data to analyse speech stages vs entries, dwell, engagement and product clicks, with Excel/Word reports) and short-form video planning in one interface.",
+    "summary_v": 2,
+    "tags": [
+      "douyin",
+      "livestream",
+      "speech-to-text"
+    ],
+    "topics": [
+      "ai-agent",
+      "douyin",
+      "livestream",
+      "speech-to-text"
+    ],
+    "track": "ai",
+    "url": "https://github.com/HanyuanWang/LiveStream-Agent-Studio"
+  },
   "Hao0321/Editkin": {
     "category": "media",
     "created_at": "2026-09-23",
@@ -61881,6 +61907,50 @@
     "track": "skills",
     "url": "https://github.com/pengxiaoan/autocad-dwg-redraw-skill"
   },
+  "perfectgf/lora-dataset-studio": {
+    "category": "design",
+    "created_at": "2026-07-05",
+    "description": "Free local AI studio for images and video: create and edit images, make video clips, upscale, remove backgrounds, build datasets and train LoRAs with Krea 2, FLUX, Qwen-Image 2.1, Z-Image, SDXL and MiniMax H3. One browser tab, ComfyUI-powered, no node graph, self-hosted.",
+    "first_seen": "2026-12-28",
+    "gain_7d": 0,
+    "homepage": "https://perfectgf.github.io/lora-dataset-studio/",
+    "last_refreshed": "2026-12-28",
+    "stars": 579,
+    "summary": "免费本地 AI 图片与视频工作室（ComfyUI 驱动、无节点图、浏览器单页自托管）：文生图/图生视频、图片编辑、放大、去背景，用 Krea 2、FLUX、Qwen-Image 2.1、Z-Image、SDXL、MiniMax H3 等模型；可从一张人像建训练数据集、自动打标并训练/对比 LoRA，另有 16 个公开插件（机位、360 全景、去背景、数据集制作、云训练等），部分高级插件为 Patreon 会员专属。",
+    "summary_en": "A free local AI studio for images and video (ComfyUI-powered, no node graph, one browser tab, self-hosted): text-to-image and image-to-video, image editing, upscaling and background removal with Krea 2, FLUX, Qwen-Image 2.1, Z-Image, SDXL and MiniMax H3. Builds training datasets from a single portrait, auto-captions and trains/compares LoRAs, with 16 public plugins (camera angles, 360 panorama, background removal, dataset forge, cloud training); some advanced plugins are Patreon-member only.",
+    "summary_v": 2,
+    "tags": [
+      "comfyui",
+      "lora-training",
+      "image-to-video",
+      "video-generation",
+      "dataset-preparation"
+    ],
+    "topics": [
+      "background-removal",
+      "comfyui",
+      "dataset-preparation",
+      "flux",
+      "generative-ai",
+      "image-captioning",
+      "image-editing",
+      "image-generation",
+      "image-to-video",
+      "image-upscaling",
+      "krea",
+      "lora",
+      "lora-training",
+      "qwen-image",
+      "sdxl",
+      "self-hosted",
+      "stable-diffusion",
+      "text-to-image",
+      "video-generation",
+      "z-image"
+    ],
+    "track": "ai",
+    "url": "https://github.com/perfectgf/lora-dataset-studio"
+  },
   "pexoai/pexo-skills": {
     "category": "media",
     "created_at": "2026-03-04",
@@ -74803,6 +74873,28 @@
     ],
     "track": "ai",
     "url": "https://github.com/winfunc/opcode"
+  },
+  "winkxiaoxing/WinkNovel": {
+    "category": "marketing",
+    "created_at": "2026-07-20",
+    "description": "AI 辅助长篇网文创作工作台：问卷立项 → 大纲规划 → 多智能体按章写作与世界状态维护。",
+    "first_seen": "2026-12-28",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-28",
+    "stars": 526,
+    "summary": "AI 辅助中文长篇网文创作本地工作台（MIT）：问卷立项→大纲规划→多智能体按章写作与世界状态维护；书架按卷/章管理正文、人物、世界设定、关系与伏笔，规划/写作/审查/润色可编排成可复用工作流（画布节点），AI 连接自配的 OpenAI 兼容服务，数据与密钥存本机、可分类导出备份。",
+    "summary_en": "A local AI-assisted workbench for long-form Chinese web novels (MIT): questionnaire-based project setup, outline planning, then multi-agent chapter-by-chapter writing with world-state tracking. Manages volumes/chapters, characters, world settings, relationships and foreshadowing, with reusable canvas workflows for planning, writing, review and polishing; AI connects to a self-configured OpenAI-compatible service, data and keys stay local with categorised backup export.",
+    "summary_v": 2,
+    "tags": [
+      "novel-writing",
+      "chinese-novel",
+      "writing-workbench",
+      "multi-agent"
+    ],
+    "topics": [],
+    "track": "ai",
+    "url": "https://github.com/winkxiaoxing/WinkNovel"
   },
   "withkynam/vibecode-pro-max-kit": {
     "category": "coding",
