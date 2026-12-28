@@ -1557,6 +1557,50 @@
     "track": "skills",
     "url": "https://github.com/Abilityai/trinity"
   },
+  "AbrahamPaulJ/nightmare-mobile": {
+    "category": "media",
+    "created_at": "2026-09-07",
+    "description": "Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Z-Image and Qwen Image on-device and offline on the Snapdragon NPU. Text to image, image editing, inpainting, LoRA, ControlNet, ComfyUI-style nodes, plus Wan 2.2 and MiniMax H3 video and AI music. Free, no account. Public source, non-commercial licence.",
+    "first_seen": "2026-12-29",
+    "gain_7d": 0,
+    "homepage": "https://abrahampaulj.github.io/nightmare-mobile/",
+    "last_refreshed": "2026-12-29",
+    "stars": 563,
+    "summary": "安卓端本地 AI 图片、视频与音乐生成应用（免费、无账号、离线运行）：在骁龙 NPU 上跑 SD1.5、SDXL、FLUX.2、Qwen Image 等 60+ 现成模型，触屏版 ComfyUI 式节点，支持文生图、图片编辑、修复、LoRA、ControlNet；Wan 2.2 生成 5 秒短视频、MiniMax H3 生成带语音音效的视频片段，另可生成歌曲，非商业许可。",
+    "summary_en": "A free Android app for on-device AI image, video and music generation, fully offline: runs 60+ ready models (SD 1.5, SDXL, FLUX.2, Qwen Image and more) on the Snapdragon NPU with touch-friendly ComfyUI-style nodes, covering text-to-image, image editing, inpainting, LoRA and ControlNet. Wan 2.2 makes 5-second clips and MiniMax H3 makes clips with speech, sound and music; songs can be generated too. Non-commercial licence.",
+    "summary_v": 2,
+    "tags": [
+      "text-to-video",
+      "video-generation",
+      "android",
+      "on-device-ai",
+      "stable-diffusion"
+    ],
+    "topics": [
+      "ai-image-generator",
+      "android",
+      "android-app",
+      "comfyui",
+      "flux",
+      "image-generation",
+      "inpainting",
+      "local-ai",
+      "mobile-ai",
+      "music-generation",
+      "npu",
+      "offline-ai",
+      "on-device-ai",
+      "qualcomm",
+      "sdxl",
+      "snapdragon",
+      "stable-diffusion",
+      "stable-diffusion-android",
+      "text-to-image",
+      "text-to-video"
+    ],
+    "track": "ai",
+    "url": "https://github.com/AbrahamPaulJ/nightmare-mobile"
+  },
   "AbubakrChan/product-launch-motion": {
     "category": "media",
     "created_at": "2026-07-27",
@@ -39428,6 +39472,46 @@
     "track": "skills",
     "url": "https://github.com/farion1231/cc-switch"
   },
+  "farrashaykar/not-just-x": {
+    "category": "marketing",
+    "created_at": "2026-12-28",
+    "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+    "first_seen": "2026-12-29",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-29",
+    "stars": 633,
+    "summary": "去 AI 味 / humanizer skill（MIT，Claude Code 插件）：检测文本里机器味习惯、解释原因并改写得像真人，保留事实与语气；覆盖散文、文案、产品页、简历、论文、代码注释、UI 文案与文档，支持英文、印尼语与中文（beta），纯 Markdown 参考加小型 Node 脚本、零依赖，不需要前沿模型。",
+    "summary_en": "An anti-slop and humanizer skill (MIT, Claude Code plugin): finds habits that make text sound machine-made, explains why, and rewrites it to read like a careful person wrote it while keeping facts and voice. Covers prose, captions, product pages, career documents, papers, code comments, UI strings and documentation, in English, Indonesian and Mandarin (beta); plain Markdown references plus small Node scripts, zero dependencies, no frontier model required.",
+    "summary_v": 2,
+    "tags": [
+      "humanizer",
+      "ai-writing",
+      "anti-slop",
+      "chinese",
+      "claude-skills"
+    ],
+    "topics": [
+      "agent-skills",
+      "ai-writing",
+      "anti-slop",
+      "chinese",
+      "claude-code-plugin",
+      "claude-skills",
+      "developer-tools",
+      "humanizer",
+      "indonesian",
+      "mandarin",
+      "mcp",
+      "multilingual",
+      "nlp",
+      "prompt-engineering",
+      "skill",
+      "ux-writing"
+    ],
+    "track": "skills",
+    "url": "https://github.com/farrashaykar/not-just-x"
+  },
   "fastrepl/anarlog": {
     "category": "media",
     "created_at": "2024-12-09",
@@ -45119,6 +45203,31 @@
     ],
     "track": "ai",
     "url": "https://github.com/hypit-ai/hypit"
+  },
+  "hzwer/WritingAIPaper": {
+    "category": "research",
+    "created_at": "2024-09-13",
+    "description": "AutoResearch Skills",
+    "first_seen": "2026-12-29",
+    "gain_7d": 0,
+    "homepage": "",
+    "last_refreshed": "2026-12-29",
+    "stars": 4243,
+    "summary": "AI 会议论文写作手册与 AutoResearch Skills 集（MIT）：手册讲如何找核心想法、构建论证并让证据可检验；配套 skills 覆盖读论文、研究洞察、新颖性检查、粗稿、实验设计与审计、论断-证据核查、引用核查、去 AI 腔、论文压缩与 rebuttal，可复制为 SKILL.md 装入 agent，含中文版 skills 与指南。",
+    "summary_en": "A handbook on writing AI conference papers plus a set of AutoResearch skills (MIT): the handbook covers finding the core idea, building an argument and making evidence testable, while the skills cover paper reading, research insight, novelty checks, rough first drafts, experiment design and audit, claim-evidence and citation checks, reducing AI tone, paper compression and rebuttals. Each skill installs as a SKILL.md in an agent; Chinese skills and guide included.",
+    "summary_v": 2,
+    "tags": [
+      "paper-writing",
+      "research",
+      "writing"
+    ],
+    "topics": [
+      "ai",
+      "paper",
+      "writing"
+    ],
+    "track": "skills",
+    "url": "https://github.com/hzwer/WritingAIPaper"
   },
   "i18next/i18next-cli": {
     "category": "other",
