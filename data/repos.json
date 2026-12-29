@@ -26272,6 +26272,45 @@
     "track": "skills",
     "url": "https://github.com/ancoleman/ai-design-components"
   },
+  "andrew-babo/gflow4ai": {
+    "category": "coding",
+    "created_at": "2026-12-29",
+    "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+    "first_seen": "2026-12-30",
+    "gain_7d": 0,
+    "homepage": "https://gflow4ai.andrewbabo.com",
+    "last_refreshed": "2026-12-30",
+    "stars": 2062,
+    "summary": "免费开源 Windows 创作工作室（MIT，公开 beta）：把自己的 Google Flow 账号变成提示词框+持久队列+本地素材库，让 Claude、ChatGPT、Cursor 或任意 MCP/REST agent 用它生成图片和视频；一个 profile 对应一个 Google 账号、各自独立 Chrome，任务重启不丢，成品自动下载到本地。非 Google 官方产品，自动化使用账号的风险自担。",
+    "summary_en": "A free, open-source Windows creative studio (MIT, public beta) that turns your own Google Flow accounts into a prompt box, a durable queue and a local library, letting Claude, ChatGPT, Cursor or any MCP or REST agent create images and videos with it. One profile equals one Google account with its own Chrome; jobs survive restarts and finished media downloads to disk. Not an official Google product; automating your account is at your own risk.",
+    "summary_v": 2,
+    "tags": [
+      "video-generation",
+      "google-flow",
+      "veo",
+      "mcp-server",
+      "image-generation"
+    ],
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "cursor",
+      "desktop-app",
+      "electron",
+      "google-flow",
+      "image-generation",
+      "mcp",
+      "mcp-server",
+      "open-source",
+      "rest-api",
+      "veo",
+      "video-generation",
+      "windows"
+    ],
+    "track": "ai",
+    "url": "https://github.com/andrew-babo/gflow4ai"
+  },
   "andrew-babo/muse4ai": {
     "category": "media",
     "created_at": "2026-11-03",
