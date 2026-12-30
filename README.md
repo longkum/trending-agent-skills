@@ -4,13 +4,13 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2443 repos tracked**, Skills 1472, AI 971, Total stars 39,559,586, Updated 2026-12-31
+**2444 repos tracked**, Skills 1473, AI 971, Total stars 39,560,109, Updated 2026-12-31
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
 Raw data: [`data/repos.json`](data/repos.json)
 
-## Skills (1472)
+## Skills (1473)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -1346,6 +1346,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [pab1it0/prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server) | 527 | 2025-03-19 | An MCP server that enables AI agents and LLMs to query and analyze Prometheus metrics through standardized interfaces.<br>让 AI 智能体与 LLM 通过标准化接口查询与分析 Prometheus 指标的 MCP 服务器，面向运维与可观测性场景。 |
 | [givemotion/givemotion](https://github.com/givemotion/givemotion) | 524 | 2026-10-27 | Open-source MIT code-to-video engine: AI agents like Claude Code, Codex and Cursor write HTML/CSS motion graphics, inspect and fix their own frames, and render MP4s for launch videos, explainers, animated charts and vertical shorts; zero npm dependencies.<br>开源 MIT 代码转视频引擎：让 Claude Code、Codex、Cursor 等 AI agent 用 HTML/CSS 写动效、自己检查预览帧并渲染 MP4，做发布视频、讲解、动态图表与竖屏短视频，零 npm 依赖。 |
 | [JungHoonGhae/tossinvest-cli](https://github.com/JungHoonGhae/tossinvest-cli) | 523 | 2026-03-11 | An unofficial Toss Securities CLI and MCP that brings 30+ features not in the official API to the terminal and to AI assistants.<br>托斯证券（Toss Securities）非官方 CLI 与 MCP：在终端与 AI 中使用官方 API 之外的 30+ 功能，面向韩国股票投资者与开发者。 |
+| [paipiange2/easygame](https://github.com/paipiange2/easygame) | 523 | 2026-12-26 | An AI mini-game multi-platform publishing skill (formerly ai-minigame-publisher, MIT): installed into agents such as Claude Code, Codex or Cursor, it one-click or selectively publishes AI mini-games to 17 platforms including Douyin, Bilibili, Xiaohongshu, YouTube Playables, TapTap and WeChat mini-games. It ships a local visual studio with 400+ OpenGame templates for zero-code reskinning and playtesting, QR-code or API-key login, and optional LLM-based one-sentence remixing of gameplay.<br>AI 小游戏多平台一键发布 skill（原 ai-minigame-publisher，MIT）：装到 Claude Code、Codex、Cursor 等 agent 后，可把 AI 小游戏一键或勾选发布到抖音、B站、小红书、YouTube Playables、TapTap、微信小游戏等 17 个平台；自带本地可视化工作台，内置 400+ OpenGame 模板可零代码改皮试玩，扫码或填 Key 登录，可选接大模型一句话二创改玩法。 |
 | [emiliaprotocol/emilia-protocol](https://github.com/emiliaprotocol/emilia-protocol) | 521 | 2026-03-13 | An authority control plane for autonomous work: EMILIA Gate enforces finite, customer-owned mandates at protected executor boundaries, while the open protocol keeps evidence verifiable.<br>自主工作的权限控制平面：EMILIA Gate 在受保护的执行边界强制执行客户自有的有限授权，开放协议保证证据可验证，面向需要给 AI 智能体上权限与审计枷锁的团队。 |
 | [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) | 520 | 2026-11-29 | A 57-line agent skill for coding agents making short films and motion pieces from a brief: custom renderers, synthesized audio on the same clock, zero video frameworks, zero templates.<br>57 行的 Agent Skill：给编程 Agent 用的短片制作技能，一句提示进、成片出，自带渲染器与同钟合成音频，不用视频框架和模板。 |
 | [lonely-dance-lab/viral-topic-distill](https://github.com/lonely-dance-lab/viral-topic-distill) | 520 | 2026-12-10 | Viral-topic distillation as a web app plus an Agent skill: collects viral posts, benchmark channels/accounts and hot comments across YouTube, TikTok, Reddit, X, Xiaohongshu and Douyin for one niche, then distills 10 evidence-backed content topics; paste a viral link to replicate its format. Data comes via the Monid API (YouTube/TikTok/Reddit free, X/Xiaohongshu/Douyin pay-per-call); the skill adds duration bucketing, median views, opening-subtitle reading and comment clustering into a local report.<br>爆款选题蒸馏（网页版 + Agent skill）：搜集 YouTube、TikTok、Reddit、X、小红书、抖音一个赛道的爆款、对标频道/账号和热评，蒸馏出 10 个带依据的选题；看中的爆款粘贴链接可复刻同款。数据走 Monid 接口（YouTube/TikTok/Reddit 免费，X/小红书/抖音按次付费），skill 版另做时长分类、播放中位数、爆款开头字幕与热评归类，生成本地报告。 |

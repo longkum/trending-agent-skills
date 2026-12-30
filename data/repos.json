@@ -61653,6 +61653,41 @@
     "track": "skills",
     "url": "https://github.com/pacifio/atlas"
   },
+  "paipiange2/easygame": {
+    "category": "marketing",
+    "created_at": "2026-12-26",
+    "description": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
+    "first_seen": "2026-12-31",
+    "gain_7d": 0,
+    "homepage": "https://paipiange2.github.io/easygame/",
+    "last_refreshed": "2026-12-31",
+    "stars": 523,
+    "summary": "AI 小游戏多平台一键发布 skill（原 ai-minigame-publisher，MIT）：装到 Claude Code、Codex、Cursor 等 agent 后，可把 AI 小游戏一键或勾选发布到抖音、B站、小红书、YouTube Playables、TapTap、微信小游戏等 17 个平台；自带本地可视化工作台，内置 400+ OpenGame 模板可零代码改皮试玩，扫码或填 Key 登录，可选接大模型一句话二创改玩法。",
+    "summary_en": "An AI mini-game multi-platform publishing skill (formerly ai-minigame-publisher, MIT): installed into agents such as Claude Code, Codex or Cursor, it one-click or selectively publishes AI mini-games to 17 platforms including Douyin, Bilibili, Xiaohongshu, YouTube Playables, TapTap and WeChat mini-games. It ships a local visual studio with 400+ OpenGame templates for zero-code reskinning and playtesting, QR-code or API-key login, and optional LLM-based one-sentence remixing of gameplay.",
+    "summary_v": 2,
+    "tags": [
+      "douyin",
+      "bilibili",
+      "minigame",
+      "youtube-playables",
+      "html5-game"
+    ],
+    "topics": [
+      "agent-skill",
+      "ai-agent",
+      "bilibili",
+      "claude-code",
+      "codex",
+      "douyin",
+      "html5-game",
+      "minigame",
+      "roblox",
+      "taptap",
+      "youtube-playables"
+    ],
+    "track": "skills",
+    "url": "https://github.com/paipiange2/easygame"
+  },
   "palmier-io/palmier-pro": {
     "category": "other",
     "created_at": "2026-04-07",
