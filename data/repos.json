@@ -20744,6 +20744,50 @@
     "track": "skills",
     "url": "https://github.com/UnderleveledBuilder/awesome-short-drama-skills"
   },
+  "UnderleveledBuilder/awesome-social-media-skills": {
+    "category": "marketing",
+    "created_at": "2026-10-19",
+    "description": "自媒体运营 Skill（技能包）精选：小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布和数据，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for social media: Xiaohongshu (RedNote), Douyin, WeChat, X, YouTube, TikTok and LinkedIn",
+    "first_seen": "2027-01-01",
+    "gain_7d": 0,
+    "homepage": null,
+    "last_refreshed": "2027-01-01",
+    "stars": 502,
+    "summary": "自媒体运营 skill 精选合集（CC0）：收录 390 个 skill 项目与 54 个 MCP 工具/开源平台，覆盖小红书、抖音、公众号、视频号、B站、X、YouTube、TikTok、LinkedIn，按全流程运营、文案创作、视觉制作、发布自动化、热点数据、账号增长分类；本身也可装成 social-media-skill-finder，让 agent 按账号类型挑 skill，支持 Claude Code、Codex、OpenClaw 等。",
+    "summary_en": "A curated collection of social-media operations skills (CC0): 390 skill projects plus 54 MCP tools and open-source platforms covering Xiaohongshu, Douyin, WeChat, Bilibili, X, YouTube, TikTok and LinkedIn, grouped by end-to-end operations, copywriting, visual production, publishing automation, trend/data analysis and account growth. It also installs as a social-media-skill-finder skill so an agent can pick skills by account type, and works with Claude Code, Codex and OpenClaw.",
+    "summary_v": 2,
+    "tags": [
+      "social-media",
+      "xiaohongshu",
+      "douyin",
+      "content-creator",
+      "rednote"
+    ],
+    "topics": [
+      "agent-skills",
+      "awesome",
+      "awesome-list",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "content-creator",
+      "douyin",
+      "linkedin",
+      "mcp",
+      "openclaw",
+      "rednote",
+      "social-media",
+      "social-media-marketing",
+      "tiktok",
+      "twitter",
+      "wechat",
+      "workbuddy",
+      "xiaohongshu",
+      "youtube"
+    ],
+    "track": "skills",
+    "url": "https://github.com/UnderleveledBuilder/awesome-social-media-skills"
+  },
   "Unstructured-IO/unstructured": {
     "category": "agent",
     "created_at": "2022-09-26",
@@ -55899,6 +55943,29 @@
     "track": "skills",
     "url": "https://github.com/miqdadbadjuber/anti-slop"
   },
+  "mirage-hq/Tesseract": {
+    "category": "media",
+    "created_at": "2026-09-16",
+    "description": "Tesseract by Mirage — CLI releases and agent skills for creating and editing videos.",
+    "first_seen": "2027-01-01",
+    "gain_7d": 0,
+    "homepage": "https://mirage.app/tesseract",
+    "last_refreshed": "2027-01-01",
+    "stars": 501,
+    "summary": "Mirage 出品的视频创作与剪辑套件：CLI 发布包加 agent skills，剪辑、动效与声音在同一个本地项目里完成，可在 ChatGPT（插件，含可选 MCP）、Claude、Codex、Cursor 中用提示词指挥时间线编辑、关键帧特效与配乐，支持 macOS/Windows/Linux，示例项目带 .tsrct 工程文件。",
+    "summary_en": "Tesseract by Mirage: CLI releases plus agent skills for creating and editing videos, with editing, motion and sound in one local project. Works in ChatGPT (plugin with optional MCP), Claude, Codex and Cursor, directing timeline edits, keyframed effects and music by prompt; runs on macOS, Windows and Linux, with example projects shipping .tsrct project files.",
+    "summary_v": 2,
+    "tags": [
+      "video-editing",
+      "agent-skills",
+      "motion",
+      "cli",
+      "mcp"
+    ],
+    "topics": [],
+    "track": "skills",
+    "url": "https://github.com/mirage-hq/Tesseract"
+  },
   "mistralai/mistral-inference": {
     "category": "other",
     "created_at": "2023-09-27",
@@ -65662,6 +65729,36 @@
     ],
     "track": "skills",
     "url": "https://github.com/s1dashu/ip-as-logo-skill"
+  },
+  "s1dashu/video-director": {
+    "category": "media",
+    "created_at": "2026-07-31",
+    "description": "An agent skill that makes product films for your software: real UI shot in 3D, with voice-over, music and editing. 让 Agent 给你的软件拍宣传片",
+    "first_seen": "2027-01-01",
+    "gain_7d": 0,
+    "homepage": null,
+    "last_refreshed": "2027-01-01",
+    "stars": 957,
+    "summary": "给软件拍宣传片的 agent skill（MIT，npx skills add 安装）：装进 Claude Code、Codex 后，agent 负责写稿、截图、打光、运镜、配音、配乐与剪辑，交出成片；支持 3D 界面片（真实界面当实物拍、摄像机由全景推到特写，需 Blender）与平面界面片（Node/Python/Chrome/ffmpeg，配乐音效由代码生成），旁白、音乐、画面踩拍。",
+    "summary_en": "An agent skill that makes product films for your software (MIT, install via npx skills add): inside Claude Code or Codex, the agent writes the script, captures the real interface, lights and moves a virtual camera, adds voice-over and music, and edits the final cut. It offers a 3D interface film mode (needs Blender) and a flat interface film mode (Node.js, Python, Chrome, ffmpeg), with narration, music and picture cut to the beat.",
+    "summary_v": 2,
+    "tags": [
+      "video-production",
+      "animated-video",
+      "storytelling",
+      "visual-journalism"
+    ],
+    "topics": [
+      "agent-skill",
+      "animated-video",
+      "codex-skill",
+      "storytelling",
+      "video-director",
+      "video-production",
+      "visual-journalism"
+    ],
+    "track": "skills",
+    "url": "https://github.com/s1dashu/video-director"
   },
   "sakuraoxo-clio/weiyu-vibevideo-skills": {
     "category": "media",
