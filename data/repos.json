@@ -2778,6 +2778,47 @@
     "track": "ai",
     "url": "https://github.com/Anil-matcha/Open-Generative-AI"
   },
+  "Anil-matcha/Seedance-2.6-API": {
+    "category": "media",
+    "created_at": "2023-05-06",
+    "description": "Seedance 2.6 API: Python guide for text, image, first/last frame and reference to video, video edit and extend via MuAPI",
+    "first_seen": "2027-01-02",
+    "gain_7d": 0,
+    "homepage": "https://muapi.ai/seedance-2.6",
+    "last_refreshed": "2027-01-02",
+    "stars": 1081,
+    "summary": "Seedance 2.6 API 的 Python 开发者指南（MIT，经 MuAPI 接入）：六个端点覆盖文生视频、图生视频、首尾帧、参考生视频、视频编辑与视频延长，生成 4–30 秒、720p/1080p/4K、带原生音频，异步提交轮询；README 附按秒计价表与示例代码，homepage 指向 muapi.ai/seedance-2.6。",
+    "summary_en": "Python developer guide for the Seedance 2.6 API via MuAPI (MIT): six endpoints covering text-to-video, image-to-video, first/last frame, reference-to-video, video edit and video extend, generating 4-30 second clips at 720p, 1080p or 4K with native audio over an async submit-and-poll workflow. The README includes per-second pricing and example code; homepage at muapi.ai/seedance-2.6.",
+    "summary_v": 2,
+    "tags": [
+      "ai-video",
+      "seedance",
+      "text-to-video",
+      "video-generation",
+      "muapi"
+    ],
+    "topics": [
+      "ai-video",
+      "ai-video-generation",
+      "bytedance",
+      "generative-ai",
+      "image-to-video",
+      "muapi",
+      "python",
+      "python-sdk",
+      "seedance",
+      "seedance-2-6",
+      "seedance-2-6-api",
+      "seedance-2-6-release-date",
+      "seedance-2-6-specs",
+      "seedance-api",
+      "text-to-video",
+      "video-api",
+      "video-generation"
+    ],
+    "track": "ai",
+    "url": "https://github.com/Anil-matcha/Seedance-2.6-API"
+  },
   "Anil-matcha/Seedance-3-API": {
     "category": "media",
     "created_at": "2023-05-05",
@@ -57174,6 +57215,37 @@
     ],
     "track": "skills",
     "url": "https://github.com/mromidev/claude-animated-shorts"
+  },
+  "mromidev/claude-blender-skills": {
+    "category": "media",
+    "created_at": "2026-10-25",
+    "description": "Free Claude skills for realistic Blender animations: full workflows + the real scripts behind my YouTube videos",
+    "first_seen": "2027-01-02",
+    "gain_7d": 0,
+    "homepage": null,
+    "last_refreshed": "2027-01-02",
+    "stars": 501,
+    "summary": "免费 Claude skills 做写实 Blender 动画（MIT）：3 个 skill 分别是夜间 FPV 无人机穿越城市、超写实森林驾车、雪夜电影短片，均附作者 YouTube 视频背后的完整工作流与真实脚本；装进 Claude Code 后说想法即可，agent 负责规划、建模、打光、动画与 Cycles 渲染，需 Blender 4.4+ 与 GPU。",
+    "summary_en": "Free Claude skills for realistic Blender animations (MIT): three skills covering a night FPV drone shot through a city, an ultra-realistic forest drive, and a snowy-night cinematic short film, each with the full workflow and real scripts behind the author's YouTube videos. Install into Claude Code, describe your idea, and the agent plans, builds, lights, animates and renders in Cycles; needs Blender 4.4+ and a GPU.",
+    "summary_v": 2,
+    "tags": [
+      "blender",
+      "3d-animation",
+      "claude-skills",
+      "blender-python",
+      "cycles"
+    ],
+    "topics": [
+      "3d-animation",
+      "blender",
+      "blender-python",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "cycles"
+    ],
+    "track": "skills",
+    "url": "https://github.com/mromidev/claude-blender-skills"
   },
   "msitarzewski/agency-agents": {
     "category": "agent",

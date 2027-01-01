@@ -4,13 +4,13 @@
 >
 > 每日追踪 GitHub 趋势榜上的 **AI agent skills** 与 **AI 热门仓库**：新上榜即收录，star 数每日刷新，附中英双语主页概括。
 
-**2451 repos tracked**, Skills 1476, AI 975, Total stars 39,683,706, Updated 2027-01-02
+**2453 repos tracked**, Skills 1477, AI 976, Total stars 39,685,288, Updated 2027-01-02
 
 📖 **Live catalog / 在线图鉴**: https://longkum.github.io/trending-agent-skills/
 
 Raw data: [`data/repos.json`](data/repos.json)
 
-## Skills (1476)
+## Skills (1477)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -1382,6 +1382,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | 501 | 2026-10-26 | Agent workflow plugin for next-gen video creation, working with Claude Code, Codex, DeepSeek Harness and others.<br>面向下一代视频创作的 agent 工作流插件，可接入 Claude Code、Codex、DeepSeek Harness 等做视频生成。 |
 | [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) | 501 | 2026-11-04 | AI agent skills for YouTube research: find working niches, validate ideas, mine competitors and comments, audit channel monetization — a six-role YouTube agency in skill form, for Claude Code, Codex, Cursor and more.<br>YouTube 研究类 AI agent 技能集：找爆款赛道、验证选题、竞品与评论挖掘、频道变现审计等，相当于六人 YouTube 运营团队，支持 Claude Code、Codex、Cursor。 |
 | [mirage-hq/Tesseract](https://github.com/mirage-hq/Tesseract) | 501 | 2026-09-16 | Tesseract by Mirage: CLI releases plus agent skills for creating and editing videos, with editing, motion and sound in one local project. Works in ChatGPT (plugin with optional MCP), Claude, Codex and Cursor, directing timeline edits, keyframed effects and music by prompt; runs on macOS, Windows and Linux, with example projects shipping .tsrct project files.<br>Mirage 出品的视频创作与剪辑套件：CLI 发布包加 agent skills，剪辑、动效与声音在同一个本地项目里完成，可在 ChatGPT（插件，含可选 MCP）、Claude、Codex、Cursor 中用提示词指挥时间线编辑、关键帧特效与配乐，支持 macOS/Windows/Linux，示例项目带 .tsrct 工程文件。 |
+| [mromidev/claude-blender-skills](https://github.com/mromidev/claude-blender-skills) | 501 | 2026-10-25 | Free Claude skills for realistic Blender animations (MIT): three skills covering a night FPV drone shot through a city, an ultra-realistic forest drive, and a snowy-night cinematic short film, each with the full workflow and real scripts behind the author's YouTube videos. Install into Claude Code, describe your idea, and the agent plans, builds, lights, animates and renders in Cycles; needs Blender 4.4+ and a GPU.<br>免费 Claude skills 做写实 Blender 动画（MIT）：3 个 skill 分别是夜间 FPV 无人机穿越城市、超写实森林驾车、雪夜电影短片，均附作者 YouTube 视频背后的完整工作流与真实脚本；装进 Claude Code 后说想法即可，agent 负责规划、建模、打光、动画与 Cycles 渲染，需 Blender 4.4+ 与 GPU。 |
 | [boraoztunc/skills](https://github.com/boraoztunc/skills) | 500 | 2026-03-30 | Claude Code skills collection for copywriting (Ogilvy principles, copy editing, de-AI-ing prose), SEO, landing and pricing pages, plus frontend design and animation skills, some curated from other open-source skill repos.<br>Claude Code 技能合集：文案（Ogilvy 广告法、文案写作与校对、去 AI 味）、SEO、落地页与定价页，另含前端设计与动效技能，部分为精选收录的开源技能。 |
 | [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles) | 500 | 2026-11-10 | A Claude Code animation-styles skill (MIT): 39 animation styles drawn entirely in code (SVG and canvas, rendered with Remotion) - whiteboard, chalkboard, watercolour, ukiyo-e, pixel art, silent film and more - with the same 5-second film redrawn in every style. Give Claude your own story and it retells it in the chosen style as an MP4, with no image or video generation models involved.<br>Claude Code 动画风格 skill（MIT）：39 种全部用代码（SVG 与 canvas、Remotion 渲染）绘制的动画风格——白板、粉笔板、水彩、浮世绘、像素画、默片等，同一支 5 秒短片以 39 种风格各重绘一遍；给它自己的故事即可按选定风格出 MP4，不使用图像或视频生成模型。 |
 | [duyunzhoudyz/dyz-med-paper-skills](https://github.com/duyunzhoudyz/dyz-med-paper-skills) | 500 | 2026-11-01 | 32 medical writing and research Agent Skills for Chinese doctors and medical graduate students: PubMed literature search, biostatistics, Chinese/English manuscript writing, journal selection, submission and revision, for Claude Code and Codex.<br>面向中国医生与医学研究生的医学论文写作 Agent Skills：32 个技能覆盖 PubMed 文献检索、统计分析、中英论文写作、选刊投稿与审稿修回，适用于 Claude Code 与 Codex。 |
@@ -1491,7 +1492,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [cactus-compute/needle](https://github.com/cactus-compute/needle) | 18 | 2026-02-24 | Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.<br>面向手机、可穿戴设备、智能家居、机器人等微型设备的自动化基础模型：2-bit 量化、仅 8–29 MB，支持工具调用、语音识别、结构化抽取与向量嵌入。 |
 | [Anil-matcha/open-agent-connector](https://github.com/Anil-matcha/open-agent-connector) | 3 | 2024-06-06 | An open-source, self-hosted alternative to Composio, Nango, Merge.dev and Arcade.dev for AI agent integrations, running GitHub, Slack, Hacker News and custom HTTP actions over MCP or REST, for developers self-hosting an agent integration gateway.<br>开源自托管的 AI Agent 集成平台，对标 Composio、Nango、Merge.dev 与 Arcade.dev，通过 MCP 或 REST 运行 GitHub、Slack、Hacker News 与自定义 HTTP 操作，适合自建 Agent 集成网关的开发者。 |
 
-## AI (975)
+## AI (976)
 
 | Repository | ★ Stars | Created | Summary |
 |---|---:|---|---|
@@ -2378,6 +2379,7 @@ Raw data: [`data/repos.json`](data/repos.json)
 | [powerlive-io/bili-shadowreplay](https://github.com/powerlive-io/bili-shadowreplay) | 1,163 | 2023-04-08 | Live-streaming clip tool for Bilibili, Douyin, TikTok and more: AI summarizes live content and recommends highlight clips, with local subtitle recognition and auto-clipping, finishing edit-to-publish in minutes.<br>多平台直播边录边剪工具：B 站/抖音/TikTok 等直播 AI 总结内容并推荐精彩片段，本地字幕识别、自动切片，几分钟内完成剪辑投稿。 |
 | [jipraks/yt-short-clipper](https://github.com/jipraks/yt-short-clipper) | 1,123 | 2026-01-15 | Windows desktop app turning long YouTube videos into 9:16 clips with AI highlights, face-tracking reframe and word-by-word captions.<br>Windows 桌面应用 Cuplik：把 YouTube 长视频切成 9:16 短片，AI 找高光、人脸跟踪竖屏重构、逐字字幕。 |
 | [looplj/reveric](https://github.com/looplj/reveric) | 1,102 | 2026-10-22 | Reveric: an agent-native desktop workbench for AI novels and short dramas, from writing to finished video, with an infinite canvas.<br>幻界：agent 原生的 AI 小说与短剧桌面创作工作台，从写小说一路做到成片，带无限画布。 |
+| [Anil-matcha/Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,081 | 2023-05-06 | Python developer guide for the Seedance 2.6 API via MuAPI (MIT): six endpoints covering text-to-video, image-to-video, first/last frame, reference-to-video, video edit and video extend, generating 4-30 second clips at 720p, 1080p or 4K with native audio over an async submit-and-poll workflow. The README includes per-second pricing and example code; homepage at muapi.ai/seedance-2.6.<br>Seedance 2.6 API 的 Python 开发者指南（MIT，经 MuAPI 接入）：六个端点覆盖文生视频、图生视频、首尾帧、参考生视频、视频编辑与视频延长，生成 4–30 秒、720p/1080p/4K、带原生音频，异步提交轮询；README 附按秒计价表与示例代码，homepage 指向 muapi.ai/seedance-2.6。 |
 | [alfredxw/denova](https://github.com/alfredxw/denova) | 1,071 | 2026-05-19 | An all-in-one AI workbench for novel writing and role-playing with built-in agents, skills, subagents, image generation and versioning.<br>小说写作与 AI 角色扮演一体化创作平台，内置 agents、skills、子 agent 协作、图像生成和版本管理。 |
 | [yuanbw2025/storyforge](https://github.com/yuanbw2025/storyforge) | 1,061 | 2026-04-13 | StoryForge: AI novel-writing workshop for planning, writing and stepping into your own stories, with a multilingual interface.<br>故事熔炉 StoryForge：AI 小说创作工作台，帮助作者构思、写作并沉浸式走进自己的故事，提供多语言界面。 |
 | [Blizaine/Maestro](https://github.com/Blizaine/Maestro) | 1,048 | 2026-07-08 | All-in-one local AI video, image and music studio built on WanGP; director mode plans music videos and short films from one prompt, with a multi-track editor.<br>本地一体化 AI 视频、图片、音乐工作室，基于 WanGP 管线，导演模式可从一句提示规划整支 MV 或短片，带多轨编辑器，通过 Pinokio 安装。 |
